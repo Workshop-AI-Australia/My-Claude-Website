@@ -7,6 +7,11 @@
  * - at most 2 views a week, 30 days quiet after "No thanks" or close,
  *   never again once someone clicks into the form or arrives from the newsletter
  * - never on /for/, /floor-ready/, /proposals/ or /privacy/
+ * - never during a visit that landed with utm_medium=email (council and partner emails link to
+ *   the homepage and /workshops/, and those readers are judging a workshop; added 30 Nov 2026)
+ * GA4 events (30 Nov 2026): popup_view when it shows, newsletter_form_start on the first click into
+ * Substack's email box. The signup itself happens inside Substack's frame, which tells this page
+ * nothing, so count signups in Substack. Preview mode sends no events.
  * Add ?popup=preview to any page to see it straight away, ?popup=reset to clear your state.
  * Loaded on every page by _src/build.py (the subscribe:start block). */
 (function () {
@@ -22,7 +27,7 @@
   var EMBED = 'https://workshopai.substack.com/embed';
   var EXCLUDE = [/^\/for\//i, /^\/floor-ready\//i, /^\/proposals\//i, /^\/privacy\//i];
   var DAY = 864e5, NEW_DAYS = 7, MAX_VIEWS = 2, WINDOW_DAYS = 7, QUIET_DAYS = 30;
-  var KEY = 'wai_newsletter', PV_KEY = 'wai_pv';
+  var KEY = 'wai_newsletter', PV_KEY = 'wai_pv', EMAIL_KEY = 'wai_email_visit';
   // Substack's form sits vertically centred in a 320px frame. A 114px window from 176px down
   // shows the email box and terms (not Substack's header) at every width from 300px up.
   var FRAME_H = 320, CROP_TOP = 176, VIEW_H = 114;
@@ -38,11 +43,16 @@
     try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* storage blocked */ }
   }
   if (mode === 'reset') {
-    try { localStorage.removeItem(KEY); sessionStorage.removeItem(PV_KEY); } catch (e) { /* ignore */ }
+    try { localStorage.removeItem(KEY); sessionStorage.removeItem(PV_KEY); sessionStorage.removeItem(EMAIL_KEY); } catch (e) { /* ignore */ }
   }
 
   var preview = mode === 'preview';
   if (!preview && EXCLUDE.some(function (r) { return r.test(location.pathname); })) return;
+
+  function track(name, extra) {
+    if (preview || typeof window.gtag !== 'function') return;
+    try { window.gtag('event', name, extra || {}); } catch (e) { /* analytics blocked */ }
+  }
 
   var st = load();
   if (!st.first) st.first = now;
@@ -50,6 +60,15 @@
   // Arriving from the newsletter means they already subscribe.
   if (/substack/i.test(document.referrer) || /substack/i.test(params.get('utm_source') || '')) st.done = now;
   save(st);
+
+  // A visit that lands from an email link stays popup-free for the whole visit, including the
+  // pages they click through to (those URLs no longer carry the tag).
+  var fromEmail = /^e-?mail$/i.test(params.get('utm_medium') || '');
+  try {
+    if (fromEmail) sessionStorage.setItem(EMAIL_KEY, '1');
+    else fromEmail = sessionStorage.getItem(EMAIL_KEY) === '1';
+  } catch (e) { /* storage blocked: the tag on this page still counts */ }
+  if (!preview && fromEmail) return;
 
   var pv = 0;
   try { pv = (parseInt(sessionStorage.getItem(PV_KEY), 10) || 0) + 1; sessionStorage.setItem(PV_KEY, pv); } catch (e) { pv = 1; }
@@ -64,7 +83,7 @@
 
   var phone = window.matchMedia('(max-width: 640px)');
   var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
-  var shown = false, root, lastFocus, loadedAt = now;
+  var shown = false, started = false, trigger = '', root, lastFocus, loadedAt = now;
 
   var CSS = [
     '.wai-sub{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(15,23,27,.74);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;transition:opacity .25s ease}',
@@ -120,17 +139,20 @@
   function onBlur() {
     setTimeout(function () {
       if (root && document.activeElement && document.activeElement.tagName === 'IFRAME' && root.contains(document.activeElement)) {
+        if (!started) { started = true; track('newsletter_form_start', { popup_trigger: trigger }); }
         st.done = Date.now(); save(st);
         var n = root.querySelector('.wai-sub-no'); if (n) n.textContent = 'Close';
       }
     }, 0);
   }
 
-  function show() {
+  function show(why) {
     if (shown) return;
     shown = true;
+    trigger = why || 'preview';
     detach();
     if (!preview) { st.views.push(Date.now()); save(st); }
+    track('popup_view', { popup_trigger: trigger, popup_layout: phone.matches ? 'sheet' : 'centred' });
 
     if (!document.getElementById('wai-sub-css')) {
       var style = el('style'); style.id = 'wai-sub-css'; style.textContent = CSS;
@@ -191,9 +213,9 @@
     var max = doc.scrollHeight - window.innerHeight;
     return window.scrollY > 150 && max > 0 && window.scrollY / max >= 0.5;
   }
-  function onScroll() { if (scrolledHalf()) show(); }
+  function onScroll() { if (scrolledHalf()) show('scroll'); }
   function onLeave(e) {
-    if (!e.relatedTarget && e.clientY <= 0 && Date.now() - loadedAt > 4000) show();
+    if (!e.relatedTarget && e.clientY <= 0 && Date.now() - loadedAt > 4000) show('exit_intent');
   }
   function detach() {
     window.removeEventListener('scroll', onScroll);
@@ -201,8 +223,8 @@
   }
 
   function start() {
-    if (preview) { show(); return; }
-    if (pv >= 2) { setTimeout(show, 2500); return; }
+    if (preview) { show('preview'); return; }
+    if (pv >= 2) { setTimeout(function () { show('second_page'); }, 2500); return; }
     window.addEventListener('scroll', onScroll, { passive: true });
     if (finePointer.matches && !phone.matches) document.addEventListener('mouseout', onLeave);
   }
