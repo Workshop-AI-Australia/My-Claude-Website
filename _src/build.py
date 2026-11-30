@@ -826,7 +826,7 @@ WORKSHOP_VIDEO = {
     "duration": "PT53S",
     "seconds": 53,
     "size": "3.7 MB",
-    "uploaded": "2026-11-19",
+    "uploaded": "2026-11-19T15:51:53+11:00",  # ISO 8601 with timezone, as Google requires
 }
 WORKSHOPS_TITLE = "AI workshops for councils and business networks | Workshop AI"
 WORKSHOPS_DESCRIPTION = ("A hands-on, two-hour AI workshop for council business programs, chambers and "
