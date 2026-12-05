@@ -13,6 +13,10 @@ client_permission: na
 
 In 2023 and 2024 the [hottest new job title](https://time.com/6272103/ai-prompt-engineer-job/) was prompt engineer. The thesis was that it took real expertise to grab AI by the horns and wrestle it into doing what you wanted. That meant methodical, structured, well-thought-out prompts. Prompts the layperson could never dream of.
 
+![AI-generated two-panel comic strip. Left panel: a relaxed man on an armchair phones his mum and says Hey Mum, how you going? His smiling mum, at her kitchen table with a cup of tea, replies Good, love! Get home OK? Right panel: the same man in a shirt and tie at a desk, reading from an enormously long scroll that spills across the floor, says Act as my mother. I am Keith, born 1988, by you. I am enquiring about your current situation. His mum, looking baffled, replies Keith?!](assets/photo-01.jpg)
+
+*AI-generated illustration.*
+
 It wasn't even a prompt specialist. It was an engineer: someone who constructed sentences with thought, precision and science.
 
 At the end of 2026, I don't think I'm going out on a limb to say the prompt engineer is dead. [Korn Ferry](https://www.kornferry.com/insights/this-week-in-leadership/the-hottest-job-of-the-year-goes-cold), a recruitment and consulting firm, even said that prompt engineers are "about as much in demand as zeppelin pilots".
