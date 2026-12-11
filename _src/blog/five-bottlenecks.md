@@ -13,7 +13,7 @@ client_permission: na
 
 AI changes everything. It doesn't just make things faster or more efficient. I believe it is the most transformative technology we are likely to see in our generation, and it will change how every business runs.
 
-![AI-generated comic of a tennis match on an Australian court. An office worker with a lanyard hits an email envelope over the net, saying Does Tuesday work? A tradie in hi-vis lunges to return another, saying How about Thursday arvo? Envelopes fly back and forth under a scoreboard reading Emails: 14, Meetings booked: 0, while a lone spectator dozes in the stands.](assets/photo-01.jpg)
+![AI-generated comic of a frazzled office worker at his desk, typing with one finger on a small laptop crammed with tabs and showing a loading wheel, beside an overflowing inbox tray and a cobwebbed stack of reports. Without looking, he tips a bucket of clocks and watches out the open window onto the street below, where a passer-by looks up in surprise. He says Flat out today!](assets/photo-01.jpg)
 
 *AI-generated illustration.*
 
@@ -50,7 +50,7 @@ We have all heard that multitasking is a false economy. But even doing one task 
 
 Here is a rule of thumb: if anyone on your team works on just a laptop screen by default, they are pouring time out the window.
 
-Studies have shown real improvements when more screen space is added. [Microsoft Research](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/interact2003-productivitylargedisplays.pdf) found people finished multi-application office tasks about 9% faster on a large display, and 14 of its 15 participants preferred it. A [University of Utah study](https://www.researchgate.net/publication/285773035_Productivity_and_multi-screen_computer_displays) of document and spreadsheet editing found multi-screen setups were faster and had fewer errors. (Both had skin in the game: Microsoft makes software for big screens, and the Utah study was funded by NEC, a monitor maker.)
+Studies have shown real improvements when more screen space is added. [Microsoft Research](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/interact2003-productivitylargedisplays.pdf) found people finished multi-application office tasks about 9% faster on a large display, and 14 of its 15 participants preferred it. A [University of Utah study](https://www.researchgate.net/publication/285773035_Productivity_and_multi-screen_computer_displays) of document and spreadsheet editing found multi-screen setups were faster and had fewer errors.
 
 ### 3. Are you redlining your computer?
 
@@ -79,13 +79,15 @@ Try these steps to free up your RAM. You might find instead that your computer i
 
 How much time do you spend going back and forth with people trying to lock in a meeting time? Probably too much. In [Calendly's survey](https://calendly.com/resources/guides/state-of-scheduling-report) of US and UK workers, one in four said they spend three to four hours a week on scheduling. (Calendly sells scheduling software, so take that with a grain of salt.)
 
+![AI-generated comic of a tennis match on an Australian court. An office worker with a lanyard hits an email envelope over the net, saying Does Tuesday work? A tradie in hi-vis lunges to return another, saying How about Thursday arvo? Envelopes fly back and forth under a scoreboard reading Emails: 14, Meetings booked: 0, while a lone spectator dozes in the stands.](assets/photo-02.jpg)
+
+*AI-generated illustration.*
+
 Both Google and Microsoft let you share a link that shows your availability, so people can book a time that suits them. Instead of asking "does X time work?" or "what suits you next week?", you can follow it with "if not, here is my availability, book a time that suits you."
 
 This puts the onus on the other person to make the decision, and gives them enough information to find a time that works for both of you.
 
-![Justin's Google Calendar booking page for a 30 minute meeting on Google Meet, in Melbourne time. A December 2026 calendar sits beside a week view, with bookable times such as 10:30am, 12:00pm and 4:30pm shown as buttons for each available day.](assets/shot-01.png)
-
-*My booking page in Google Calendar. No email tennis required.*
+[Have a look to see how mine works.](https://calendar.app.google/iQw9ABrXvZKirnJe9)
 
 **In Google Calendar** (Google calls it an [appointment schedule](https://support.google.com/calendar/answer/10729749)):
 
@@ -109,7 +111,7 @@ For this to work, your calendar needs to be in order. Block out the times you do
 
 ### 5. Does it even need doing?
 
-If you're a decision-maker in the business, a lot of what you do is driven by the needs of your colleagues and customers, and you have a finely tuned radar for what's important.
+If you're a decision-maker in the business, a lot of what you do is driven by the needs of your colleagues and customers, and you likely have a finely tuned radar for what's important.
 
 However, people in your organisation will have been given tasks at a point in time when they were relevant. That relevance may have drifted, yet the task still gets done.
 
