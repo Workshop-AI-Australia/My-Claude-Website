@@ -13,15 +13,15 @@ client_permission: na
 
 AI changes everything. It doesn't just make things faster or more efficient. I believe it is the most transformative technology we are likely to see in our generation, and it will change how every business runs.
 
-![AI-generated comic of a frazzled office worker at his desk, typing with one finger on a small laptop crammed with tabs and showing a loading wheel, beside an overflowing inbox tray and a cobwebbed stack of reports. Without looking, he tips a bucket of clocks and watches out the open window onto the street below, where a passer-by looks up in surprise. He says Flat out today!](assets/photo-01.jpg)
-
-*AI-generated illustration.*
-
 Your customers may be bots. The person doing the selling may not be human. How an order is placed and scheduled may not involve a person at all, and that's before we get to AI and robotics doing the actual job.
 
 So AI is much more than a way of doing the same thing faster. However, doing the same thing slower when it could be done faster doesn't make a lot of sense.
 
 Most of the business owners I speak to are looking at AI for exactly that: speed. It doesn't touch the sides of what AI can do, but I can absolutely see why they start there, and it's a gateway to a truly AI-enabled business.
+
+![AI-generated comic of a calm business owner on a step stool in a tidy office, tightening a joint on a long copper pipe with a shifting spanner. Two joints already fixed have tags hanging from them. Further along, clocks and pocket watches drip from two leaking joints into a bucket on the floor.](assets/photo-01.jpg)
+
+*AI-generated illustration.*
 
 Below are five easy ways to increase throughput and team productivity. You'll notice a lot of them have nothing to do with AI. Even if you bring AI in, your work still has to squeeze through these bottlenecks, and they'll need fixing at some point. Let's dig in.
 
