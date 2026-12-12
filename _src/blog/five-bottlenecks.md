@@ -33,7 +33,7 @@ When I go into offices, I often see typing much slower than that, and it compoun
 
 It also means extra context doesn't make it into the prompts or emails being written. So not only does the work slow down, the quality drops too.
 
-A [Stanford study](https://hci.stanford.edu/research/speech/paper.html) found speaking into a phone was about three times faster than typing on its keyboard, with fewer errors. (Baidu, whose speech recognition was being tested, was a co-author.)
+A [Stanford study](https://hci.stanford.edu/research/speech/paper.html) found speaking into a phone was about three times faster than typing on its keyboard, with fewer errors.
 
 There are plenty of voice-to-text tools now, at different prices:
 
