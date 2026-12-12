@@ -3,7 +3,7 @@ title: Looking for efficiencies with AI? Start with these five steps
 slug: five-bottlenecks
 status: pack-ready
 publish_date: 2026-12-11
-description: Before you look for efficiencies with AI, fix five bottlenecks that slow every business down. Typing, screens, slow computers, scheduling and unneeded work.
+description: Most business owners look to AI for speed. Start with these five easy steps. Many have nothing to do with AI, and each one frees up time for your team.
 hero: assets/img-01.png
 client_named: no
 client_permission: na
