@@ -356,6 +356,8 @@ FOOTER = f"""<footer>
       <a href="/ai-for-project-contractors/">Project contractors</a>
       <a href="/ai-agents/">AI agents</a>
       <a href="/simpro-ai/">Simpro and AI</a>
+      <a href="/xero-ai/">Xero and AI</a>
+      <a href="/microsoft-365-ai/">Microsoft 365 and AI</a>
       <a href="/ai-in-melbournes-west/">Melbourne's west</a>
     </div>
     <p>{ORG['legal_name']} &middot; ABN {ORG['abn']} &middot; Hobsons Bay, Melbourne &middot; AI that works for your business</p>
@@ -680,6 +682,13 @@ SOURCE_NAMES = {
     "helpguide.simprogroup.com": "Simpro help guide",
     "developer.simprogroup.com": "Simpro developer documentation",
     "simprogroup.com": "Simpro",
+    "central.xero.com": "Xero Central",
+    "xero.com": "Xero",
+    "blog.xero.com": "Xero Blog",
+    "developer.xero.com": "Xero Developer",
+    "devblog.xero.com": "Xero Developer Blog",
+    "support.claude.com": "Claude Help Centre",
+    "claude.com": "Claude",
     "marketplace.simprogroup.com": "Simpro Marketplace",
     "zapier.com": "Zapier",
     "viasocket.com": "viaSocket",
