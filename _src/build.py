@@ -170,7 +170,8 @@ CSS = """
   a{color:inherit}
   .logo-img{display:inline-flex;align-items:center;text-decoration:none;line-height:0;background:var(--navy);border-radius:10px;padding:10px 18px}
   .logo-img img{display:block;height:30px;width:auto}
-  .nav{position:sticky;top:0;z-index:50;background:rgba(242,244,243,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  /* Solid header: a see-through, blurred header repaints the text under it on every scroll frame, which can look like a shake. */
+  .nav{position:sticky;top:0;z-index:50;background:rgb(242,244,243);border-bottom:1px solid var(--line)}
   .nav-in{max-width:920px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
   @media(min-width:720px){.nav-in{padding:16px 40px}}
   .nav-links{display:none;gap:22px;font-size:14.5px;font-weight:500}
@@ -356,6 +357,8 @@ FOOTER = f"""<footer>
       <a href="/ai-for-project-contractors/">Project contractors</a>
       <a href="/ai-agents/">AI agents</a>
       <a href="/simpro-ai/">Simpro and AI</a>
+      <a href="/xero-ai/">Xero and AI</a>
+      <a href="/microsoft-365-ai/">Microsoft 365 and AI</a>
       <a href="/ai-in-melbournes-west/">Melbourne's west</a>
     </div>
     <p>{ORG['legal_name']} &middot; ABN {ORG['abn']} &middot; Hobsons Bay, Melbourne &middot; AI that works for your business</p>
@@ -680,6 +683,13 @@ SOURCE_NAMES = {
     "helpguide.simprogroup.com": "Simpro help guide",
     "developer.simprogroup.com": "Simpro developer documentation",
     "simprogroup.com": "Simpro",
+    "central.xero.com": "Xero Central",
+    "xero.com": "Xero",
+    "blog.xero.com": "Xero Blog",
+    "developer.xero.com": "Xero Developer",
+    "devblog.xero.com": "Xero Developer Blog",
+    "support.claude.com": "Claude Help Centre",
+    "claude.com": "Claude",
     "marketplace.simprogroup.com": "Simpro Marketplace",
     "zapier.com": "Zapier",
     "viasocket.com": "viaSocket",
@@ -735,6 +745,16 @@ def build_topic_pages():
         related = "\n".join(
             f'<a href="/{o["slug"]}/">{e(o["short"])}</a>' for o in PAGES if o is not pg)
         content = secs + faqs
+        src_items = page_sources(content)
+        # Pages that cite nothing get no Sources section at all.
+        sources_section = f"""<section id="sources">
+  <h2><span class="num">Sources</span>Where these facts come from</h2>
+  <p class="sources">Rules and figures on this page were checked against these sources in {pg.get('checked', 'October 2026')}. Rules change, so check the source before relying on them.</p>
+  <ul class="sources">
+{src_items}
+  </ul>
+</section>
+""" if src_items.strip() else ""
         body = f"""{nav(path)}
 <header class="page-hero">
   <div class="wrap">
@@ -767,14 +787,7 @@ def build_topic_pages():
 <a href="/facts/">Company facts</a>
   </nav>
 </section>
-<section id="sources">
-  <h2><span class="num">Sources</span>Where these facts come from</h2>
-  <p class="sources">Rules and figures on this page were checked against these sources in {pg.get('checked', 'October 2026')}. Rules change, so check the source before relying on them.</p>
-  <ul class="sources">
-{page_sources(content)}
-  </ul>
-</section>
-</main>
+{sources_section}</main>
 """
         nodes = [
             {"@type": "FAQPage", "@id": f"{url}#webpage", "url": url, "name": pg["h1"],

@@ -117,6 +117,18 @@ ZAPIER_AROFLO = ("https://zapier.com/templates/details/"
 
 
 # ---------------------------------------------------------------------------
+XERO_CLAUDE_HELP = "https://central.xero.com/0/article/Connect-Xero-using-the-Xero-connector-in-Claude"
+XERO_CLAUDE_PAGE = "https://www.xero.com/my/ai-in-accounting/claude/"
+XERO_ANTHROPIC_PR = "https://www.xero.com/us/media-releases/xero-and-anthropic-collaborate/"
+XERO_CLAUDE_LIVE_PR = "https://www.xero.com/us/media-releases/xero-delivers-claude-integration-to-advance-ai-powered-financial-intelligence/"
+XERO_CHATGPT_BLOG = "https://blog.xero.com/product-updates/claude-for-small-business-chatgpt-ai-integrations-launch/"
+XERO_REMOTE_MCP = "https://developer.xero.com/documentation/guides/remote-mcp/overview/"
+XERO_REMOTE_MCP_GA = "https://devblog.xero.com/the-xero-remote-mcp-is-now-generally-available-06008f6ab2a7"
+CLAUDE_M365_CONNECT = "https://support.claude.com/en/articles/15183774-connect-to-microsoft-365"
+CLAUDE_M365_SETUP = "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector"
+CLAUDE_M365_ORG = "https://claude.com/docs/connectors/microsoft/365-setup"
+CLAUDE_M365_WRITE = "https://claude.com/changelog/microsoft-365-connector-write-tools"
+
 PAGES = [
 
 # ============================================================== HVAC
@@ -773,6 +785,130 @@ PAGES = [
 ],
 },
 
+
+# ============================================================== Xero and AI
+{
+"slug": "xero-ai",
+"checked": "December 2026",
+"short": "Xero and AI",
+"audience": "trade, construction and logistics businesses that run their accounts on Xero",
+"title": "Using AI with Xero: JAX, Claude, ChatGPT and job costing | Workshop AI",
+"description": ("Can AI work with your Xero data? Yes. A plain guide to Xero's own AI (JAX), the Xero connector "
+                "for Claude, the ChatGPT plugin, Xero's official MCP server, what to ask, and how a trade "
+                "business gets job costing out of it."),
+"eyebrow": "Xero and AI",
+"h1": "Using AI with Xero",
+"lede": ("Yes, AI can work with your Xero data, and Xero now supports it officially. There are three routes: "
+         "Xero's own assistant inside Xero, a connector that lets Claude or ChatGPT answer questions from your "
+         "books, and a developer route for custom agents. Which one you need depends on whether you want "
+         "answers, or work done."),
+"sections": [
+("three-routes", "The options", "Three ways AI reaches your Xero data", f"""
+<ul>
+<li><strong>JAX, inside Xero.</strong> JAX (Just Ask Xero) is {L(XERO_ANTHROPIC_PR, "Xero's own AI assistant")}. It works inside Xero on Xero's own tasks.</li>
+<li><strong>The Xero connector for Claude, and the ChatGPT plugin.</strong> Xero's integration with Claude {L(XERO_CLAUDE_LIVE_PR, 'went live in May 2026')}, and its {L(XERO_CHATGPT_BLOG, 'ChatGPT plugin followed in September 2026')}. You {L(XERO_CLAUDE_HELP, 'connect Xero from inside Claude')} and ask questions in plain English. Xero says the Claude connector is {L(XERO_CLAUDE_PAGE, 'free to add and read-only at launch')}: it answers questions and can't change your books.</li>
+<li><strong>Xero's MCP server, for custom agents.</strong> Xero runs an {L(XERO_REMOTE_MCP, 'official hosted MCP server')}, {L(XERO_REMOTE_MCP_GA, 'generally available since October 2026')}, which lets an AI agent read and write accounting data in an organisation that has approved it, using Xero's normal sign-in and permissions. This is the route for an agent that does work, not just answers.</li>
+</ul>
+<p>Products change quickly. Check the linked Xero pages for what each route can do today.</p>
+"""),
+("what-to-ask", "Once it's connected", "What a trade business should ask", """
+<ul>
+<li>Who owes us money, how old is it, and who should we chase this week?</li>
+<li>Which supplier bills are due in the next fortnight, and can we cover them?</li>
+<li>What did we spend on equipment hire last quarter, by supplier and by job?</li>
+<li>Which jobs have costs coded to them but no invoice raised?</li>
+<li>How does this month's wages bill compare with the same month last year?</li>
+</ul>
+<p>The answers are only as good as the coding. If bills and wages aren't tracked against jobs, AI can tell you what the business spent, but it can't tell you which job spent it.</p>
+"""),
+("job-costing", "The real prize", "Job costing and profitability from Xero", """
+<p>Most owners we speak with want one thing from their accounts: to see what each job is really costing while it's still running. Xero holds the bills, the payroll and the invoices. The budget usually lives in a spreadsheet or a job system.</p>
+<p>A bounded agent can bring the two together every week: read the costs from Xero, compare them with the budget, and report each job's position with the reasons. The figures come from Xero and your budget rules. AI explains them and flags what to check. See <a href="/ai-agents/">how we build agents</a> and <a href="/ai-for-project-contractors/">AI for project contractors</a>.</p>
+<p>Getting there usually starts with tidying how costs are coded, using tracking categories or a job reference on every bill. That part isn't glamorous, and nothing else works without it.</p>
+"""),
+("safely", "Starting safely", "Four rules before you connect your books", """
+<ul>
+<li><strong>Start read-only.</strong> Let AI answer questions for a few weeks before anything is allowed to create or change a record.</li>
+<li><strong>Use business accounts.</strong> Connect Xero to a business AI plan under a named person's login, not a shared or personal one.</li>
+<li><strong>Keep a person on payments.</strong> AI can prepare a bill run or a batch of invoices. A person approves it.</li>
+<li><strong>Tell your accountant or bookkeeper.</strong> They'll want to know what is connected, and they can help fix the coding.</li>
+</ul>
+"""),
+],
+"faqs": [
+("xero-claude", "Can Claude read our Xero data?",
+ f"""<p>Yes. Xero provides a connector for Claude that you {L(XERO_CLAUDE_HELP, 'turn on from inside Claude')}, then ask questions about your organisation in plain English. Xero describes it as {L(XERO_CLAUDE_PAGE, 'read-only at launch')}, so it can answer but can't change your books.</p>"""),
+("xero-chatgpt", "Can ChatGPT read our Xero data?",
+ f"""<p>Yes. Xero's {L(XERO_CHATGPT_BLOG, 'plugin for ChatGPT went live in September 2026')}, so Xero data can be used inside ChatGPT.</p>"""),
+("xero-write", "Can AI create invoices or bills in Xero?",
+ f"""<p>Through Xero's {L(XERO_REMOTE_MCP, 'official MCP server')}, an agent can read and write accounting data in an organisation that has approved it. We'd start any agent on drafts that a person approves, and keep payments with a person.</p>"""),
+("xero-job-costing", "Can AI give us live job costing from Xero?",
+ """<p>Yes, if costs are coded to jobs. AI reads bills, payroll and invoices from Xero, compares them with your budgets and reports each job every week. If costs aren't coded to jobs yet, that comes first.</p>"""),
+("xero-jax-or-claude", "Should we use JAX, or connect Xero to Claude?",
+ """<p>Both have a place. JAX is built into Xero for Xero's own tasks. Connecting Xero to Claude is useful when the answer needs more than your accounts: your emails, your job folders, your budget sheets and your job system alongside the numbers.</p>"""),
+("xero-cost", "What does it cost to set this up?",
+ """<p>Workshop AI's Claude for Owners is A$1,500 and Claude for Business is A$2,500, both fixed price, and both include connecting your everyday tools. Custom builds, such as weekly job costing from Xero, are quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.</p>"""),
+],
+},
+
+# ============================================================== Microsoft 365 and AI
+{
+"slug": "microsoft-365-ai",
+"checked": "December 2026",
+"short": "Microsoft 365 and AI",
+"audience": "trade, construction and logistics businesses that run on Microsoft 365 and Outlook",
+"title": "Using AI with Microsoft 365 and Outlook: Copilot and Claude | Workshop AI",
+"description": ("How a trade or logistics business on Microsoft 365 uses AI: Copilot inside Outlook and Excel, "
+                "Claude connected to Outlook, OneDrive, SharePoint and Teams, what your IT provider has to "
+                "approve, and how to start safely."),
+"eyebrow": "Microsoft 365 and AI",
+"h1": "Using AI with Microsoft 365 and Outlook",
+"lede": ("If your business runs on Outlook, Excel and a shared drive, you already have most of what AI needs. "
+         "You have two main choices: Microsoft's own Copilot inside the Office apps, and an assistant such as "
+         "Claude connected to your mail and files. Many businesses end up using both, for different jobs."),
+"sections": [
+("two-choices", "The options", "Copilot inside Office, or Claude connected to it", f"""
+<ul>
+<li><strong>Microsoft 365 Copilot.</strong> Copilot is Microsoft's assistant inside Outlook, Word, Excel and Teams. It suits work that starts and ends in those apps, such as summarising a long email thread or drafting a reply. It's licensed per person through your Microsoft plan.</li>
+<li><strong>Claude with the Microsoft 365 connector.</strong> Claude's connector lets it {L(CLAUDE_M365_CONNECT, 'search and work with Outlook email and calendar, OneDrive, SharePoint and Teams')}, and is available on every Claude plan. It suits work that crosses systems, such as checking an email against a job folder, your accounts and your job system in one go.</li>
+</ul>
+<p>We set up whichever fits the job. Data stays inside your own Microsoft 365 account either way.</p>
+"""),
+("permissions", "Who can see what", "How access works with Claude", f"""
+<p>Each person connects their own work account, and Claude {L(CLAUDE_M365_ORG, "can reach or change only what that person's Microsoft 365 account can already reach or change")}. A project manager's Claude sees the project manager's mailbox and folders, not the director's.</p>
+<p>For a business, an owner adds the connector in Claude and {L(CLAUDE_M365_SETUP, 'a Microsoft administrator approves it')}. If you have an outside IT provider, they're usually the administrator, so we bring them in at the start.</p>
+<p>Reading comes first. {L(CLAUDE_M365_WRITE, 'Write tools')}, which let Claude draft and send email, manage calendar events and create or update files, are a separate setting that your administrator chooses to turn on.</p>
+"""),
+("what-it-does", "In practice", "What this does for a trade or logistics office", """
+<ul>
+<li><strong>Finds things.</strong> "What did we agree with the builder about the roof access?" is answered from the email thread and the job folder, with a link to the source.</li>
+<li><strong>Sorts the inbox.</strong> Work orders, purchase orders, quote requests and supplier invoices are recognised and filed against the right job.</li>
+<li><strong>Keeps a shared mailbox honest.</strong> An end-of-day list of what is still unanswered, and who picked up what.</li>
+<li><strong>Works from Excel.</strong> Budget sheets, rate cards and run sheets in Excel can be read, checked and updated by rule, without replacing them.</li>
+<li><strong>Prepares the day.</strong> Tomorrow's meetings, the emails that need a reply and the documents behind them, in one summary.</li>
+</ul>
+"""),
+("folders", "Getting ready", "Tidy folders beat clever tools", """
+<p>AI finds things far more reliably when every job folder is laid out the same way. If your jobs already follow one structure, you're most of the way there. If they don't, agreeing one and applying it to new jobs is the cheapest improvement you can make.</p>
+<p>For years of existing files, we build an index agent that refreshes an index of your folders each day, so the assistant goes straight to the right document. See <a href="/ai-agents/">the agents we've built</a>.</p>
+"""),
+],
+"faqs": [
+("claude-outlook", "Can Claude read our Outlook email and files?",
+ f"""<p>Yes. Claude's Microsoft 365 connector {L(CLAUDE_M365_CONNECT, 'covers Outlook email and calendar, OneDrive, SharePoint and Teams')}. Each person connects their own work account and Claude sees only what that person can already see.</p>"""),
+("claude-send-email", "Can Claude send emails from Outlook for us?",
+ f"""<p>Only if your administrator turns on {L(CLAUDE_M365_WRITE, 'write tools')}. We leave them off to begin with, then turn on drafting before sending, and keep a person approving anything that goes to a customer.</p>"""),
+("copilot-or-claude", "Should we use Copilot or Claude?",
+ """<p>Use Copilot for work that lives inside Outlook, Word, Excel and Teams. Use Claude when the job needs your accounts, job system or other tools as well, or when you want an agent built around a specific workflow. They work side by side, and we set up both.</p>"""),
+("it-provider", "Does our IT provider need to be involved?",
+ f"""<p>Yes, briefly. A Microsoft administrator has to {L(CLAUDE_M365_SETUP, 'approve the connector')} for the business and choose which permissions to allow. We prepare what they need so it takes one short session.</p>"""),
+("m365-data-safe", "Is it safe to connect our mailboxes and files?",
+ """<p>It's safe when it's set up deliberately: business plans with data protections, each person signing in as themselves, read access first, and written rules for client information. Every Workshop AI setup includes those.</p>"""),
+("m365-cost", "What does it cost to set this up?",
+ """<p>Workshop AI's Claude for Business is A$2,500, fixed price, and covers set-up for your team, the Microsoft 365 connection, AI standards and two team sessions. Custom builds on top are quoted as fixed-price projects, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.</p>"""),
+],
+},
+
 # ============================================================== AI agents
 {
 "slug": "ai-agents",
@@ -780,7 +916,7 @@ PAGES = [
 "audience": "trade, construction and logistics businesses that want a custom AI agent",
 "title": "AI agents for trade, construction and logistics businesses | Workshop AI",
 "description": ("What an AI agent is, what a bounded agent does, the agents Workshop AI has built for "
-                "HVAC, building and transport businesses, what they cost and where a person stays in charge."),
+                "HVAC and transport businesses, what they cost and where a person stays in charge."),
 "eyebrow": "Custom AI agents",
 "h1": "AI agents for trade, construction and logistics businesses",
 "lede": ("An AI agent is software that does a defined job for you, start to finish, using your own systems: "
@@ -804,7 +940,6 @@ PAGES = [
 ("agents-we-have-built", "Real work", "Agents we've built", """
 <ul>
 <li><strong>Work orders into jobs, for Mattick Air.</strong> Mattick Air is a Melbourne commercial air conditioning business. Work orders arrived by email all day in a dozen formats and were retyped into the job system by hand. The agent reads every work order and sets the job up ready to go, and a person confirms it. See <a href="/ai-for-hvac/">AI for HVAC</a>.</li>
-<li><strong>Finding the right file, for Rice Group.</strong> Rice Group is a regional New South Wales builder with years of project folders. An index agent refreshes an index of those folders every day, so when someone asks Claude a question it goes to the right document and doesn't guess. See <a href="/ai-for-construction/">AI for construction</a>.</li>
 <li><strong>Run sheets into driver pay, for a container transport business.</strong> In Melbourne's west, driver run sheets are costed against the business's own rate rules each week, subcontractor pay is worked out, and anything that doesn't fit the rules is listed for a person to review before the bills are raised. See <a href="/ai-for-logistics/">AI for logistics</a>.</li>
 <li><strong>Manifests into bookings and bills, for a distribution business.</strong> Customer manifests arrive by email. Each one is read, priced by pallet and carton from that customer's rates, and turned into billing lines and a customer email. Anything that can't be checked is held for a person.</li>
 </ul>
@@ -956,6 +1091,17 @@ PAGES = [
 
 # Titles for the sources list at the foot of each page
 SOURCE_TITLES = {
+    XERO_CLAUDE_HELP: "Connect Xero to Claude",
+    XERO_CLAUDE_PAGE: "Get clear answers on your Xero finances from Claude",
+    XERO_ANTHROPIC_PR: "Xero and Anthropic collaborate (27 March 2026)",
+    XERO_CLAUDE_LIVE_PR: "Xero delivers Claude integration (12 May 2026)",
+    XERO_CHATGPT_BLOG: "Xero in Claude for Small Business and ChatGPT (16 September 2026)",
+    XERO_REMOTE_MCP: "Developer Remote MCP overview",
+    XERO_REMOTE_MCP_GA: "The Xero Remote MCP is now generally available (13 October 2026)",
+    CLAUDE_M365_CONNECT: "Connect to Microsoft 365",
+    CLAUDE_M365_SETUP: "Set up the Microsoft 365 connector",
+    CLAUDE_M365_ORG: "Set up Microsoft 365 for your organization",
+    CLAUDE_M365_WRITE: "Microsoft 365 connector write tools",
     ARC_RTA: "Refrigerant Trading Authorisation FAQs",
     ARC_CONDITIONS: "Conditions of authorisation",
     VIC_COOLING: "Cooling tower risk management plans: legal responsibilities",

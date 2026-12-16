@@ -4,14 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI agents for trade, construction and logistics businesses | Workshop AI</title>
-<meta name="description" content="What an AI agent is, what a bounded agent does, the agents Workshop AI has built for HVAC, building and transport businesses, what they cost and where a person stays in charge." />
+<meta name="description" content="What an AI agent is, what a bounded agent does, the agents Workshop AI has built for HVAC and transport businesses, what they cost and where a person stays in charge." />
 <link rel="canonical" href="https://workshopai.com.au/ai-agents/" />
 <link rel="icon" type="image/png" href="/favicon.png" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Workshop AI" />
 <meta property="og:locale" content="en_AU" />
 <meta property="og:title" content="AI agents for trade, construction and logistics businesses | Workshop AI" />
-<meta property="og:description" content="What an AI agent is, what a bounded agent does, the agents Workshop AI has built for HVAC, building and transport businesses, what they cost and where a person stays in charge." />
+<meta property="og:description" content="What an AI agent is, what a bounded agent does, the agents Workshop AI has built for HVAC and transport businesses, what they cost and where a person stays in charge." />
 <meta property="og:url" content="https://workshopai.com.au/ai-agents/" />
 <meta property="og:image" content="https://workshopai.com.au/assets/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -54,7 +54,8 @@
   a{color:inherit}
   .logo-img{display:inline-flex;align-items:center;text-decoration:none;line-height:0;background:var(--navy);border-radius:10px;padding:10px 18px}
   .logo-img img{display:block;height:30px;width:auto}
-  .nav{position:sticky;top:0;z-index:50;background:rgba(242,244,243,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  /* Solid header: a see-through, blurred header repaints the text under it on every scroll frame, which can look like a shake. */
+  .nav{position:sticky;top:0;z-index:50;background:rgb(242,244,243);border-bottom:1px solid var(--line)}
   .nav-in{max-width:920px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
   @media(min-width:720px){.nav-in{padding:16px 40px}}
   .nav-links{display:none;gap:22px;font-size:14.5px;font-weight:500}
@@ -397,7 +398,7 @@
    "@id": "https://workshopai.com.au/ai-agents/#webpage",
    "url": "https://workshopai.com.au/ai-agents/",
    "name": "AI agents for trade, construction and logistics businesses",
-   "description": "What an AI agent is, what a bounded agent does, the agents Workshop AI has built for HVAC, building and transport businesses, what they cost and where a person stays in charge.",
+   "description": "What an AI agent is, what a bounded agent does, the agents Workshop AI has built for HVAC and transport businesses, what they cost and where a person stays in charge.",
    "isPartOf": {
     "@id": "https://workshopai.com.au/#website"
    },
@@ -557,7 +558,6 @@
 
 <ul>
 <li><strong>Work orders into jobs, for Mattick Air.</strong> Mattick Air is a Melbourne commercial air conditioning business. Work orders arrived by email all day in a dozen formats and were retyped into the job system by hand. The agent reads every work order and sets the job up ready to go, and a person confirms it. See <a href="/ai-for-hvac/">AI for HVAC</a>.</li>
-<li><strong>Finding the right file, for Rice Group.</strong> Rice Group is a regional New South Wales builder with years of project folders. An index agent refreshes an index of those folders every day, so when someone asks Claude a question it goes to the right document and doesn't guess. See <a href="/ai-for-construction/">AI for construction</a>.</li>
 <li><strong>Run sheets into driver pay, for a container transport business.</strong> In Melbourne's west, driver run sheets are costed against the business's own rate rules each week, subcontractor pay is worked out, and anything that doesn't fit the rules is listed for a person to review before the bills are raised. See <a href="/ai-for-logistics/">AI for logistics</a>.</li>
 <li><strong>Manifests into bookings and bills, for a distribution business.</strong> Customer manifests arrive by email. Each one is read, priced by pallet and carton from that customer's rates, and turned into billing lines and a customer email. Anything that can't be checked is held for a person.</li>
 </ul>
@@ -628,18 +628,13 @@
 <a href="/servicem8-ai/">ServiceM8 and AI</a>
 <a href="/tradify-ai/">Tradify and AI</a>
 <a href="/aroflo-ai/">AroFlo and AI</a>
+<a href="/xero-ai/">Xero and AI</a>
+<a href="/microsoft-365-ai/">Microsoft 365 and AI</a>
 <a href="/ai-for-roofing-sheetmetal/">Roofing and sheetmetal</a>
 <a href="/ai-for-project-contractors/">Project contractors</a>
 <a href="/ai-for-tradies/">All questions answered</a>
 <a href="/facts/">Company facts</a>
   </nav>
-</section>
-<section id="sources">
-  <h2><span class="num">Sources</span>Where these facts come from</h2>
-  <p class="sources">Rules and figures on this page were checked against these sources in October 2026. Rules change, so check the source before relying on them.</p>
-  <ul class="sources">
-
-  </ul>
 </section>
 </main>
 <footer>
@@ -663,6 +658,8 @@
       <a href="/ai-for-project-contractors/">Project contractors</a>
       <a href="/ai-agents/">AI agents</a>
       <a href="/simpro-ai/">Simpro and AI</a>
+      <a href="/xero-ai/">Xero and AI</a>
+      <a href="/microsoft-365-ai/">Microsoft 365 and AI</a>
       <a href="/ai-in-melbournes-west/">Melbourne's west</a>
     </div>
     <p>Workshop AI Pty Ltd &middot; ABN 63 698 704 915 &middot; Hobsons Bay, Melbourne &middot; AI that works for your business</p>
