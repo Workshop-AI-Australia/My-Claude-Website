@@ -83,7 +83,8 @@
   /* The header is fixed, not sticky, so that shrinking it on scroll does not change the page height. When it was sticky, the shrink moved the page under the reader and made the header flicker near the top. */
   body{padding-top:101px}
   @media(min-width:720px){body{padding-top:115px}}
-  .nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(242,244,243,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  /* Solid header: a see-through, blurred header repaints the text under it on every scroll frame, which can look like a shake. */
+  .nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgb(242,244,243);border-bottom:1px solid var(--line)}
   .nav-in{max-width:920px;margin:0 auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;transition:padding .25s ease}
   @media(min-width:720px){.nav-in{padding:26px 40px}}
   .nav .tag-logo{padding:13px 24px;gap:13px;border-radius:12px;transition:padding .25s ease,border-radius .25s ease,gap .25s ease}

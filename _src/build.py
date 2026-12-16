@@ -170,7 +170,8 @@ CSS = """
   a{color:inherit}
   .logo-img{display:inline-flex;align-items:center;text-decoration:none;line-height:0;background:var(--navy);border-radius:10px;padding:10px 18px}
   .logo-img img{display:block;height:30px;width:auto}
-  .nav{position:sticky;top:0;z-index:50;background:rgba(242,244,243,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  /* Solid header: a see-through, blurred header repaints the text under it on every scroll frame, which can look like a shake. */
+  .nav{position:sticky;top:0;z-index:50;background:rgb(242,244,243);border-bottom:1px solid var(--line)}
   .nav-in{max-width:920px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
   @media(min-width:720px){.nav-in{padding:16px 40px}}
   .nav-links{display:none;gap:22px;font-size:14.5px;font-weight:500}

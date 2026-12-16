@@ -916,7 +916,7 @@ PAGES = [
 "audience": "trade, construction and logistics businesses that want a custom AI agent",
 "title": "AI agents for trade, construction and logistics businesses | Workshop AI",
 "description": ("What an AI agent is, what a bounded agent does, the agents Workshop AI has built for "
-                "HVAC, building and transport businesses, what they cost and where a person stays in charge."),
+                "HVAC and transport businesses, what they cost and where a person stays in charge."),
 "eyebrow": "Custom AI agents",
 "h1": "AI agents for trade, construction and logistics businesses",
 "lede": ("An AI agent is software that does a defined job for you, start to finish, using your own systems: "
@@ -940,7 +940,6 @@ PAGES = [
 ("agents-we-have-built", "Real work", "Agents we've built", """
 <ul>
 <li><strong>Work orders into jobs, for Mattick Air.</strong> Mattick Air is a Melbourne commercial air conditioning business. Work orders arrived by email all day in a dozen formats and were retyped into the job system by hand. The agent reads every work order and sets the job up ready to go, and a person confirms it. See <a href="/ai-for-hvac/">AI for HVAC</a>.</li>
-<li><strong>Finding the right file, for Rice Group.</strong> Rice Group is a regional New South Wales builder with years of project folders. An index agent refreshes an index of those folders every day, so when someone asks Claude a question it goes to the right document and doesn't guess. See <a href="/ai-for-construction/">AI for construction</a>.</li>
 <li><strong>Run sheets into driver pay, for a container transport business.</strong> In Melbourne's west, driver run sheets are costed against the business's own rate rules each week, subcontractor pay is worked out, and anything that doesn't fit the rules is listed for a person to review before the bills are raised. See <a href="/ai-for-logistics/">AI for logistics</a>.</li>
 <li><strong>Manifests into bookings and bills, for a distribution business.</strong> Customer manifests arrive by email. Each one is read, priced by pallet and carton from that customer's rates, and turned into billing lines and a customer email. Anything that can't be checked is held for a person.</li>
 </ul>
