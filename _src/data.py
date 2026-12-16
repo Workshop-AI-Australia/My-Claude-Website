@@ -449,8 +449,9 @@ THEMES = [
 
 ("who-owns-it",
  "Who owns what Workshop AI builds for us?",
- """<p>You do. What we build for your business is yours: the agents, automations, instructions and documents, and all of your data. It's set up in your own accounts, under your own logins, so it keeps running whether or not you keep working with us.</p>
-<p>We agree what \"done\" means in writing before a build starts, and the price is fixed against that.</p>"""),
+ """<p>Your data, your business rules, your documents and your accounts stay yours. Nothing about that changes when we work together.</p>
+<p>What we build for you is licensed to you to use in your business once it's paid for. Workshop AI keeps its own methods, tools and reusable components, which is how we can build quickly and keep prices fixed. We don't share your data, rules or confidential information with anyone else.</p>
+<p>If you need to own a build outright, for example because your own know-how is built into it, tell us at the start and we'll agree it in writing before work begins.</p>"""),
 
 ("ongoing-support",
  "Does Workshop AI look after what it builds once it's live?",

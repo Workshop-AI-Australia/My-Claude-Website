@@ -455,7 +455,7 @@ def build_facts():
         ("Based in", f"{ORG['base']} (postcode {ORG['postcode']})"),
         ("Service area", f"In person across greater Melbourne and regional Victoria. Home ground is Melbourne's west, including {suburbs}, and we travel to businesses in Melbourne's east and south-east and to regional centres such as Ballarat. Remote delivery anywhere in Australia. "
                          f'See <a href="/ai-in-melbournes-west/">Melbourne\'s west</a>.'),
-        ("Ownership", "Clients own what is built for them: the agents, automations, instructions and documents, and all of their data, set up in the client's own accounts. The definition of done is agreed in writing before a build starts."),
+        ("Ownership", "Clients keep ownership of their data, business rules, documents and accounts. Builds are licensed to the client for use in its business once paid for. Workshop AI keeps its own methods, tools and reusable components. Outright ownership of a build can be agreed in writing before work starts."),
         ("Support", "Ongoing support is available after hand-over and is optional, quoted separately. There is no lock-in, and nothing built depends on a subscription to Workshop AI."),
         ("Prices", "Once-off fixed prices from A$1,500. Custom builds quoted as a fixed price per build, with most first builds between A$5,000 and A$20,000. All prices in AUD, excluding GST."),
         ("Contact", f'<a href="mailto:{ORG["email"]}">{ORG["email"]}</a> &middot; '
