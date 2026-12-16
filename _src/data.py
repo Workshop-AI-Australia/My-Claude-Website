@@ -447,12 +447,6 @@ THEMES = [
  """<p>Workshop AI is based in Hobsons Bay in Melbourne's western suburbs, close to Altona, Williamstown, Newport, Laverton and the western industrial areas.</p>
 <p>We visit businesses in person across greater Melbourne, east and west, and in regional Victoria, including Ballarat. We deliver remotely anywhere in Australia.</p>"""),
 
-("who-owns-it",
- "Who owns what Workshop AI builds for us?",
- """<p>Your data, your business rules, your documents and your accounts stay yours. Nothing about that changes when we work together.</p>
-<p>What we build for you is licensed to you to use in your business once it's paid for. Workshop AI keeps its own methods, tools and reusable components, which is how we can build quickly and keep prices fixed. We don't share your data, rules or confidential information with anyone else.</p>
-<p>If you need to own a build outright, for example because your own know-how is built into it, tell us at the start and we'll agree it in writing before work begins.</p>"""),
-
 ("ongoing-support",
  "Does Workshop AI look after what it builds once it's live?",
  """<p>Yes, if you want us to. Once a build is handed over and your team is trained, you can run it yourselves, or we can stay on to support it, fix things when your other software changes, and build the next piece.</p>
