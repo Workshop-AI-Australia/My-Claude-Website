@@ -53,6 +53,7 @@ INDUSTRIES = [
     "Electrical",
     "Construction and building",
     "Logistics and transport",
+    "Roofing and sheetmetal",
     "Drafting and surveying",
     "Hospitality and other service businesses",
 ]

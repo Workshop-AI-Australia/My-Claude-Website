@@ -352,6 +352,9 @@ FOOTER = f"""<footer>
       <a href="/ai-for-electrical/">AI for electrical</a>
       <a href="/ai-for-construction/">AI for construction</a>
       <a href="/ai-for-logistics/">AI for logistics</a>
+      <a href="/ai-for-roofing-sheetmetal/">AI for roofing</a>
+      <a href="/ai-for-project-contractors/">Project contractors</a>
+      <a href="/ai-agents/">AI agents</a>
       <a href="/simpro-ai/">Simpro and AI</a>
       <a href="/ai-in-melbournes-west/">Melbourne's west</a>
     </div>
@@ -435,6 +438,7 @@ INDUSTRY_LINKS = {
     "Electrical": '<a href="/ai-for-electrical/">Electrical</a>',
     "Construction and building": '<a href="/ai-for-construction/">Construction and building</a>',
     "Logistics and transport": '<a href="/ai-for-logistics/">Logistics and transport</a>',
+    "Roofing and sheetmetal": '<a href="/ai-for-roofing-sheetmetal/">Roofing and sheetmetal</a>',
 }
 
 

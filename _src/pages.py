@@ -366,17 +366,26 @@ PAGES = [
 "short": "Logistics and transport",
 "audience": "logistics, freight, transport and warehousing businesses",
 "title": "AI for logistics and transport businesses, Melbourne | Workshop AI",
-"description": ("How freight, transport and warehousing businesses use AI for booking emails, proof of "
-                "delivery and invoice checks, surcharge capture, customer updates and Chain of "
-                "Responsibility records."),
+"description": ("How container transport, freight, distribution and warehousing businesses use AI: run sheet "
+                "costing and driver pay, manifests into bookings and bills, shared inboxes, reports from "
+                "systems with no API, and Chain of Responsibility records. With real examples."),
 "eyebrow": "AI for logistics and transport",
 "h1": "AI for logistics and transport businesses",
 "lede": ("In transport and logistics, AI is strongest on the paperwork and messages around the freight: "
-         "booking requests from email, proof of delivery checks against invoices, surcharges that never "
-         "get billed, customer updates, and the records you need for Chain of Responsibility. Routing and "
-         "dispatch decisions are better left to dedicated software and your people."),
+         "costing run sheets and working out driver and subcontractor pay, turning emailed manifests into "
+         "bookings and bills, keeping a shared inbox under control, and getting reports out of systems that "
+         "won't send them on their own. Routing and dispatch decisions are better left to dedicated software "
+         "and your people."),
 "sections": [
-("where-time-goes", "Where the time goes", "Five office jobs AI handles well in logistics", f"""
+("what-we-have-built", "Real work", "What we've built for transport businesses", """
+<ul>
+<li><strong>Run sheets into driver and subcontractor pay.</strong> For a container transport and warehousing business in Melbourne's west, driver run sheets are costed each week against the business's own rate card and rules. Subcontractor pay is worked out, jobs that don't fit a rule are listed on a review page for a person, and the bills are prepared for the accounting system. The rules are the business's own, written down with the person who used to hold them in their head.</li>
+<li><strong>Manifests into bookings and bills.</strong> For a Melbourne distribution business, customer manifests arrive by email in each customer's own layout. Each is read, priced by pallet and carton from that customer's rates, and turned into billing lines and a customer email. Anything that can't be checked against the manifest is held for a person.</li>
+<li><strong>A shared inbox with an owner for every email.</strong> A transport inbox handled by several people needs a record of who picked up what. An end-of-day sweep lists what is still unanswered, so nothing waits overnight unnoticed.</li>
+</ul>
+<p>These are bounded agents: one job each, with a person approving anything that pays someone or goes to a customer. See <a href="/ai-agents/">how we build agents</a>.</p>
+"""),
+("where-time-goes", "Where the time goes", "Five more office jobs AI handles well in logistics", f"""
 <ul>
 <li><strong>Bookings from email.</strong> Booking requests arrive as emails, spreadsheets and PDFs. AI reads them, sets up the booking in your transport management system for a person to confirm, and asks the customer for anything missing.</li>
 <li><strong>Proof of delivery against invoices.</strong> AI checks that every delivered job has a POD attached and that the invoice matches what was delivered, then lists the exceptions for a person to chase.</li>
@@ -391,18 +400,29 @@ PAGES = [
 <p>For dangerous goods, the {L(ADG_VIC, 'ADG Code applies in Victoria')} under regulations administered by WorkSafe Victoria. AI can check transport documents against your checklist before the load leaves. It doesn't replace your dangerous goods training or your responsibility.</p>
 <p>This is general information, not legal advice.</p>
 """),
-("first-project", "A sensible first project", "Find the unbilled surcharges", """
+("container-transport", "Wharf cartage and 3PL", "Container transport and warehousing", """
+<p>Container carriers work to terminal time slots, free-time windows and empty returns, with penalties when a slot is missed or a box sits too long. Much of that work still runs on people watching screens and inboxes at night and on weekends.</p>
+<p>AI is useful around the booking systems: reading delivery requests and notes, checking which containers are ready, preparing the next day's slot plan for a person to book, and sending the end-of-shift report. For a 3PL, the same approach covers receipts, orders and storage charges that arrive as emails and spreadsheets.</p>
+"""),
+("first-project", "A sensible first project", "Cost one week of run sheets", """
 <div class="card">
-<p>Run AI across the last three months of completed jobs, PODs and driver notes, and list every job where waiting time, a tail lift, a futile pick-up or a redelivery was recorded but not invoiced. Then run the same check every week.</p>
-<p>It uses data you already have, and the answer is a dollar figure, which makes it a fair test of whether AI deserves more of your time.</p>
+<p>Take one past week of run sheets and your rate card. Write the pay and charge rules down with the person who knows them, have AI cost the week, and compare the result with what was actually paid and billed.</p>
+<p>It uses data you already have, the answer is in dollars, and the differences show you where the rules are unclear. Finding unbilled surcharges, such as waiting time and futile pick-ups, works the same way.</p>
 </div>
 """),
 ("software", "Systems", "Works with the transport software you already run", """
-<p>Systems sold to Australian transport and logistics businesses include CartonCloud, MachShip, Transvirtual and Teletrac Navman, usually alongside Xero or MYOB for accounts. AI reads from and writes to these where they allow it, and connects them to the inboxes where the work actually arrives.</p>
+<p>Systems sold to Australian transport and logistics businesses include CartonCloud, MachShip, Transvirtual, FreightTracker and Teletrac Navman, usually alongside Xero or MYOB for accounts and Microsoft 365 for email. AI reads from and writes to these where they allow it, and connects them to the inboxes where the work actually arrives.</p>
+<p>Many transport systems are older and have no open way in. That doesn't stop the work. Where there's no connection, we use the reports, exports and emails the system already produces, and keep everything inside your own Microsoft 365 or Google account.</p>
 <p>Based in the west? Workshop AI is in Hobsons Bay, next to the western freight precincts. See <a href="/ai-in-melbournes-west/">AI help in Melbourne's west</a>.</p>
 """),
 ],
 "faqs": [
+("run-sheet-costing", "Can AI cost driver run sheets and work out subcontractor pay?",
+ """<p>Yes. This is work we've built. The pay and charge rules are written down with the person who knows them, each run sheet is costed against those rules, and anything that doesn't fit is listed for a person to review before anyone is paid. Start with one past week and compare the result with what was actually paid.</p>"""),
+("tms-no-api", "Our transport system has no API. Can AI still help?",
+ """<p>Usually, yes. AI can work from the reports and exports your system already produces and from the emails it sends, and can schedule reports the system won't schedule itself. It's slower to set up than a direct connection, and it needs checks that tell you when a report fails to arrive.</p>"""),
+("shared-inbox", "Can AI manage a shared transport inbox?",
+ """<p>It can keep it accountable. AI can sort incoming email by type, show who has picked up what, and list anything still unanswered at the end of the day. Replies that commit the business, such as prices or delivery times, should still be written or approved by a person.</p>"""),
 ("route-planning", "Can AI plan our routes?",
  """<p>That's usually a job for dedicated routing and dispatch software, which is built for it. AI is more useful around it: reading bookings in, updating customers, checking PODs and reporting on what went wrong.</p>"""),
 ("bookings-into-tms", "Can AI read booking emails into our transport management system?",
@@ -412,7 +432,7 @@ PAGES = [
 ("unbilled-surcharges", "Can AI find surcharges we forgot to bill?",
  """<p>Yes, and it's a good first project. AI compares driver notes and POD comments with invoices and lists jobs where waiting time, tail lifts, futile pick-ups or redeliveries were recorded but not charged.</p>"""),
 ("logistics-cost", "What does it cost to start using AI in a logistics business?",
- """<p>Workshop AI's Claude for Owners starts at A$1,500 and Claude for Business at A$2,500, both fixed price. Custom builds, such as a weekly surcharge check or booking reader connected to your systems, are scoped and quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.</p>"""),
+ """<p>Workshop AI's Claude for Owners starts at A$1,500 and Claude for Business at A$2,500, both fixed price. Custom builds, such as run sheet costing or a manifest reader connected to your systems, are scoped and quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.</p>"""),
 ],
 },
 
@@ -750,6 +770,185 @@ PAGES = [
  f"""<p>It can be, if the build syncs changes on a schedule and works from a copy rather than calling AroFlo every time someone asks a question. Pulling years of history at once may need spreading over several days. The {L(AROFLO_API_DOCS, 'limits')} also cap requests at one a second.</p>"""),
 ("aroflo-ai-cost", "What does it cost to connect AI to AroFlo?",
  """<p>It depends on the route. AroFlo lists its Lightning features in its plans, ready-made connectors charge their own subscriptions or usage fees, and a custom build costs what it takes to build and run. With Workshop AI, custom builds are scoped and quoted as a fixed-price project (most first builds land between A$5,000 and A$20,000), excluding GST.</p>"""),
+],
+},
+
+# ============================================================== AI agents
+{
+"slug": "ai-agents",
+"short": "AI agents",
+"audience": "trade, construction and logistics businesses that want a custom AI agent",
+"title": "AI agents for trade, construction and logistics businesses | Workshop AI",
+"description": ("What an AI agent is, what a bounded agent does, the agents Workshop AI has built for "
+                "HVAC, building and transport businesses, what they cost and where a person stays in charge."),
+"eyebrow": "Custom AI agents",
+"h1": "AI agents for trade, construction and logistics businesses",
+"lede": ("An AI agent is software that does a defined job for you, start to finish, using your own systems: "
+         "reading the work order and setting up the job, costing the run sheets, finding the right file. "
+         "Workshop AI builds custom agents around how your business already works. We don't sell an "
+         "off-the-shelf agent, because no two businesses run the same way."),
+"sections": [
+("what-an-agent-is", "Plain terms", "What an AI agent is, and isn't", """
+<p>A chat assistant such as Claude or ChatGPT answers when you ask. An agent goes a step further: it's given a job, the information it needs and a set of rules, and it does the job without being asked each time. It might run every time an email arrives, at the end of every day or every Monday morning.</p>
+<p>An agent isn't a robot employee and it isn't magic. It's only as good as the data it can see and the rules it has been given. An agent pointed at messy data produces confident mess, which is why agents sit at level four of <a href="/#levels">our five-level path</a>, after the tools are set up and connected.</p>
+"""),
+("bounded-agents", "How we build them", "Bounded agents: one job, on rails", """
+<p>Every agent we build is a bounded agent. That means three things.</p>
+<ul>
+<li><strong>One job.</strong> Each agent does one defined piece of work, with a written definition of done. A second job is a second agent.</li>
+<li><strong>Limited reach.</strong> It can read and write only what that job needs. Access starts read-only.</li>
+<li><strong>A person on the trigger.</strong> Anything that spends money, changes a price or goes to a customer is approved by a person.</li>
+</ul>
+<p>Trust is earned in three steps. First the agent only alerts a person. Then it prepares a draft for a person to approve. Only when the drafts have been right for long enough does it act on its own, and only on the steps you choose.</p>
+"""),
+("agents-we-have-built", "Real work", "Agents we've built", """
+<ul>
+<li><strong>Work orders into jobs, for Mattick Air.</strong> Mattick Air is a Melbourne commercial air conditioning business. Work orders arrived by email all day in a dozen formats and were retyped into the job system by hand. The agent reads every work order and sets the job up ready to go, and a person confirms it. See <a href="/ai-for-hvac/">AI for HVAC</a>.</li>
+<li><strong>Finding the right file, for Rice Group.</strong> Rice Group is a regional New South Wales builder with years of project folders. An index agent refreshes an index of those folders every day, so when someone asks Claude a question it goes to the right document and doesn't guess. See <a href="/ai-for-construction/">AI for construction</a>.</li>
+<li><strong>Run sheets into driver pay, for a container transport business.</strong> In Melbourne's west, driver run sheets are costed against the business's own rate rules each week, subcontractor pay is worked out, and anything that doesn't fit the rules is listed for a person to review before the bills are raised. See <a href="/ai-for-logistics/">AI for logistics</a>.</li>
+<li><strong>Manifests into bookings and bills, for a distribution business.</strong> Customer manifests arrive by email. Each one is read, priced by pallet and carton from that customer's rates, and turned into billing lines and a customer email. Anything that can't be checked is held for a person.</li>
+</ul>
+"""),
+("what-agents-should-not-do", "Limits", "What we don't hand to an agent", """
+<ul>
+<li><strong>Making up numbers.</strong> Your rules and your accounting system work out the figures. The agent explains them, flags what looks wrong and suggests what to check.</li>
+<li><strong>Final prices and approvals.</strong> An agent can draft a quote from your price book. A person sends it.</li>
+<li><strong>Licensed or safety decisions.</strong> Certificates, sign-offs and the response to a failed test belong to the licensed person.</li>
+<li><strong>Jobs nobody can describe.</strong> If the team can't explain how the work is done today, an agent won't work it out for them. We map the job first.</li>
+</ul>
+"""),
+("agent-systems", "Systems", "Agents work inside the software you already run", """
+<p>We build on Claude and connect agents to the systems where the work already lives: Xero and MYOB, Microsoft 365 and Outlook, Google Workspace, spreadsheets, and job systems such as <a href="/simpro-ai/">Simpro</a>, <a href="/servicem8-ai/">ServiceM8</a> and <a href="/aroflo-ai/">AroFlo</a>. Where a system has no way in, we work from the reports, exports and emails it already produces.</p>
+"""),
+],
+"faqs": [
+("off-the-shelf-agents", "Do you sell ready-made AI agents?",
+ """<p>No. Workshop AI builds each agent around one business's own workflow, rules and systems. Ready-made agents suit generic jobs such as answering the phone. The jobs that cost a trade or transport business real money are usually specific to how that business runs, and a generic agent doesn't fit them.</p>"""),
+("agent-cost", "How much does a custom AI agent cost?",
+ """<p>Each agent is quoted as a fixed price before work starts, against a written definition of done. Most first builds land between A$5,000 and A$20,000, excluding GST. The running cost afterwards is the AI subscription your team already uses plus any hosting, which we set out in the quote.</p>"""),
+("agent-without-a-person", "Can an AI agent run without a person checking it?",
+ """<p>For some steps, yes, once it has earned it. We start every agent on alerts only, move it to drafts a person approves, and let it act alone only on steps where a mistake is cheap and easy to undo. Money, prices and messages to customers stay with a person.</p>"""),
+("agent-vs-automation", "What's the difference between an AI agent and ordinary automation?",
+ """<p>Ordinary automation follows fixed steps and breaks when the input changes shape. An agent can read things that arrive in different formats, such as emails, PDFs and photos, and still do the job. Most of what we build is a mix: fixed rules for the calculations, and AI for the reading and writing around them.</p>"""),
+("agent-which-first", "Which job should our first agent do?",
+ """<p>Pick a job that happens every day or every week, follows rules the team can explain, and costs money when it slips. Good first agents read incoming work, check one set of records against another, or chase something that is overdue. We'll tell you in a free chat if your business needs its data connected first.</p>"""),
+],
+},
+
+# ============================================================== Roofing and sheetmetal
+{
+"slug": "ai-for-roofing-sheetmetal",
+"short": "Roofing and sheetmetal",
+"audience": "roofing, roof plumbing and sheetmetal fabrication businesses",
+"title": "AI for roofing and sheetmetal businesses, Melbourne | Workshop AI",
+"description": ("How roofing, roof plumbing and sheetmetal businesses in Victoria use AI for plan take-offs and "
+                "quotes, flashing and material orders, scheduling and timesheets, job costing with Xero, and "
+                "compliance certificates."),
+"eyebrow": "AI for roofing and sheetmetal",
+"h1": "AI for roofing and sheetmetal businesses",
+"lede": ("A roofing business quotes from plans, orders metal to the millimetre and makes or loses its margin "
+         "on labour and wastage. AI helps most in the office around that work: drafting take-offs and quotes "
+         "for an estimator to check, turning a won job into flashing and material orders, and showing what "
+         "each job is really costing while it's still running."),
+"sections": [
+("where-time-goes", "Where the time goes", "Five office jobs AI handles well in roofing and sheetmetal", f"""
+<ul>
+<li><strong>Take-offs and quotes.</strong> AI reads the roof plan and specification and drafts the take-off: sheet lengths, flashings, gutters, downpipes and fixings. Your estimator checks it against the drawings and prices it from your own rates. Test it on jobs you've already quoted before you trust it on a live one.</li>
+<li><strong>Flashing and material orders.</strong> Once a job is won, the same take-off becomes the cutting list for the folder and the order for the supplier, without anyone retyping it. Sketches and site measures sent from a phone can be turned into a clean flashing order for a person to confirm.</li>
+<li><strong>Scheduling and timesheets.</strong> Crews, weather and site access change daily. AI can draft tomorrow's run from the job list, send each crew what they need, and collect hours against each job from a text or a voice note.</li>
+<li><strong>Job costing.</strong> Hours, supplier invoices in Xero and metal used are compared with what was quoted, job by job, every week, so an overrun shows up while there is still time to act.</li>
+<li><strong>The inbox.</strong> Builder emails, plan revisions, purchase orders and variation requests are sorted against the right job, with the changes between plan revisions pointed out.</li>
+</ul>
+"""),
+("rules", "The rules AI helps you keep", "Compliance certificates and work at height", f"""
+<p>In Victoria, roofing (stormwater) is one of the {L(BPC_CLASSES, 'classes of plumbing work')}, so the {L(BPC_CERTS, 'compliance certificate rules')} apply to roof plumbing jobs over $750 including materials, labour and GST. AI can flag which finished jobs need a certificate and pre-fill the details. Only the licensed practitioner can issue and lodge it.</p>
+<p>Roofing almost always carries a risk of a fall of more than two metres, which makes it high-risk construction work that needs a {L(WORKSAFE_SWMS, 'safe work method statement')}. AI can draft a SWMS from your template for the site in front of you, and flag when the job has changed enough that it needs reviewing. The people doing the work still have to review it and work to it.</p>
+<p>This is general information, not legal advice.</p>
+"""),
+("fabrication", "In the workshop", "Sheetmetal ordering and material use", """
+<p>If you fold your own flashings or run a sheetmetal shop alongside the roofing crews, the paperwork between the two is where time goes: orders arriving as photos and hand sketches, cutting lists typed up twice, and coil bought job by job.</p>
+<p>AI can read incoming orders into one consistent cutting list, group work by material and colour so coil is used across jobs, and tell you what stock a week's orders will need. Working out the best cutting pattern for a sheet is a job for dedicated nesting software. AI's part is getting clean, complete orders into it.</p>
+"""),
+("first-project", "A sensible first project", "Test the take-off against jobs you've already won", """
+<div class="card">
+<p>Take ten jobs you quoted last year. Give AI the same plans your estimator had and compare its take-off with what you quoted and what you actually used.</p>
+<p>You'll know within a fortnight how close it gets, which roof types it handles well and where your estimator still needs to do it by hand. It costs little and it uses jobs where you already know the answer.</p>
+</div>
+"""),
+("software", "Systems", "Works with what you already run", """
+<p>Most roofing businesses we speak with run on Xero, Outlook or Gmail, spreadsheets and a shared drive of plans, sometimes with a job system such as <a href="/simpro-ai/">Simpro</a> or <a href="/aroflo-ai/">AroFlo</a>. You don't need to change any of it to start. AI connects to what's there.</p>
+<p>We come to you: Workshop AI visits businesses in person across Melbourne, including the eastern and south-eastern suburbs, and regional Victoria.</p>
+"""),
+],
+"faqs": [
+("roof-takeoff", "Can AI do a roof take-off from plans?",
+ """<p>It can draft one. AI reads the roof plan, sections and specification and lists sheet lengths, flashings, gutters and downpipes for your estimator to check. Accuracy depends on the quality of the drawings and the type of roof, so test it against past jobs first and keep a person checking every take-off.</p>"""),
+("roof-quote", "Can AI write our roofing quotes?",
+ """<p>Yes, as drafts. From a checked take-off and your own rates, AI builds the quote in your format with your standard inclusions, exclusions and terms. A person checks the price and sends it.</p>"""),
+("sheetmetal-optimisation", "Can AI cut down sheetmetal wastage?",
+ """<p>Indirectly. AI gets orders into one clean cutting list and groups them by material and colour, which lets you plan coil across jobs. The cutting pattern itself is better left to nesting software built for it.</p>"""),
+("roof-job-costing", "Can AI show live job costing from Xero?",
+ """<p>Yes, if costs are coded to jobs. AI reads supplier bills and payroll from Xero, compares them with the quote and reports each job's position every week. If bills aren't coded to jobs yet, fixing that is the first step.</p>"""),
+("roofing-cost", "What does it cost to start using AI in a roofing business?",
+ """<p>Workshop AI's Claude for Owners starts at A$1,500 and Claude for Business at A$2,500, both fixed price. Custom builds, such as a take-off and quoting agent or weekly job costing from Xero, are scoped and quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.</p>"""),
+],
+},
+
+# ============================================================== Project contractors
+{
+"slug": "ai-for-project-contractors",
+"short": "Project contractors",
+"audience": "mechanical, electrical, fire, hydraulic and other subcontractors on commercial construction projects",
+"title": "AI for mechanical and commercial project contractors | Workshop AI",
+"description": ("How mechanical, electrical, fire and hydraulic subcontractors use AI on commercial projects: "
+                "tender read-outs, budgets against actuals, labour hours, equipment hire, variations, "
+                "progress claims and site reports."),
+"eyebrow": "AI for project contractors",
+"h1": "AI for mechanical and commercial project contractors",
+"lede": ("If you win work by tender and deliver it over months, your risk sits in the gap between the budget "
+         "and what the job is really costing. AI can watch that gap every day across every job: hours against "
+         "the allowance, hire still on site, variations done but not approved, and claims that don't cover costs."),
+"sections": [
+("where-time-goes", "Where the money leaks", "Six checks AI can run on every job", f"""
+<ul>
+<li><strong>Tender read-out.</strong> AI reads the tender documents and lists the scope, exclusions, key dates, special conditions and anything unusual, so the estimator starts from a summary and not from page one.</li>
+<li><strong>Budget against actuals.</strong> Purchase orders, supplier bills and payroll from your accounting system are compared with the job budget, line by line, every week.</li>
+<li><strong>Labour hours.</strong> Hours used against hours allowed, by stage, with a plain warning when a job is on track to run over.</li>
+<li><strong>Equipment hire.</strong> Scissor lifts, booms and cranes are easy to order and easy to forget. AI matches each hire order to its off-hire and tells the project manager what is still on site and what it's costing each day.</li>
+<li><strong>Variations.</strong> Work done before a variation is approved is money at risk. AI keeps a register of what has been requested, priced, approved and built, and chases the ones that are open.</li>
+<li><strong>Progress claims.</strong> AI drafts each month's claim from the job data and checks whether the claim, after retention, covers what the job has cost so far.</li>
+</ul>
+"""),
+("sop", "Getting paid", "Payment claims under security of payment", f"""
+<p>In Victoria, the Building and Plumbing Commission sets out {L(SOP_CLAIM, 'how to make a payment claim')} under the security of payment Act and {L(SOP_RESPOND, 'how a respondent must reply')}. Dates matter, and a claim or a payment schedule that goes out late can cost you the right to be paid or to dispute.</p>
+<p>AI can prepare each claim on time with the required details, keep a register of claims made and schedules received, and warn you before a deadline. Check every claim before it's served. This is general information, not legal advice.</p>
+"""),
+("rules-not-guesses", "How we build it", "Rules do the sums. AI explains them.", """
+<p>Job figures have to be right, so AI doesn't work them out by itself. The numbers come from your budget sheets and your accounting system, using rules you set. AI reads the result, explains why two figures differ, and tells the right person what to check.</p>
+<p>This is also how the knowledge in the owner's head gets into the business. The checks an experienced owner runs by instinct on a Monday morning are written down once and then run on every job, every day, so a project manager can act on them.</p>
+"""),
+("first-project", "A sensible first project", "The hire sweep", """
+<div class="card">
+<p>Every afternoon, AI checks the day's hire orders, invoices and emails against what has been off-hired, and sends the project manager a short list: what is on site, how long it has been there and what to send back.</p>
+<p>It needs only email and your accounts, it pays for itself the first time it catches a lift left on site, and it shows the team how a bounded agent works before anything bigger is built.</p>
+</div>
+"""),
+("software", "Systems", "Works with spreadsheets, Xero and Microsoft 365", """
+<p>Plenty of project contractors run on budget spreadsheets, Xero or MYOB, Outlook and a well-organised set of job folders, with no job management system at all. That's enough to start. AI connects to those and to the folders, and an index agent keeps track of where everything is. See <a href="/ai-agents/">the agents we've built</a>.</p>
+<p>If you tender through a portal or run <a href="/simpro-ai/">Simpro</a> or another job system, AI reads from those too.</p>
+"""),
+],
+"faqs": [
+("tender-readout", "Can AI read tender documents for us?",
+ """<p>Yes. AI reads the drawings list, specification and contract conditions and produces a read-out of scope, exclusions, dates and unusual terms. An estimator should still read anything the summary flags as unusual, and the pricing stays with your people.</p>"""),
+("job-profitability", "Can AI tell us which jobs are losing money?",
+ """<p>Yes, if costs are coded to jobs. AI compares budget with purchase orders, bills and payroll and reports each job's position every week, with the reasons. It can't fix source data that isn't there, so cost coding comes first.</p>"""),
+("hire-tracking", "Can AI track equipment hire so it doesn't get left on site?",
+ """<p>Yes, and it's a good first project. AI reads hire orders and invoices from email and accounts, matches them to off-hire confirmations and lists what is still out each day. It works best when hires are ordered by email, so there's a record to read.</p>"""),
+("no-job-system", "We run on spreadsheets. Do we need a job system first?",
+ """<p>No. Consistent job folders and budget sheets are enough to start, and many of the checks above can run on those plus your accounting system. If a job system would help later, you'll know exactly what you need from it.</p>"""),
+("project-contractor-cost", "What does it cost to start?",
+ """<p>Workshop AI's Claude for Business is A$2,500, fixed price, and gets the team set up and connected. Custom builds, such as a hire sweep or weekly job costing, are quoted as a fixed-price project with a written definition of done, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.</p>"""),
 ],
 },
 ]
