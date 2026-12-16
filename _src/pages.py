@@ -789,6 +789,7 @@ PAGES = [
 # ============================================================== Xero and AI
 {
 "slug": "xero-ai",
+"checked": "December 2026",
 "short": "Xero and AI",
 "audience": "trade, construction and logistics businesses that run their accounts on Xero",
 "title": "Using AI with Xero: JAX, Claude, ChatGPT and job costing | Workshop AI",
@@ -853,6 +854,7 @@ PAGES = [
 # ============================================================== Microsoft 365 and AI
 {
 "slug": "microsoft-365-ai",
+"checked": "December 2026",
 "short": "Microsoft 365 and AI",
 "audience": "trade, construction and logistics businesses that run on Microsoft 365 and Outlook",
 "title": "Using AI with Microsoft 365 and Outlook: Copilot and Claude | Workshop AI",

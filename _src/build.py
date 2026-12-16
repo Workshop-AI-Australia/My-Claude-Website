@@ -744,6 +744,16 @@ def build_topic_pages():
         related = "\n".join(
             f'<a href="/{o["slug"]}/">{e(o["short"])}</a>' for o in PAGES if o is not pg)
         content = secs + faqs
+        src_items = page_sources(content)
+        # Pages that cite nothing get no Sources section at all.
+        sources_section = f"""<section id="sources">
+  <h2><span class="num">Sources</span>Where these facts come from</h2>
+  <p class="sources">Rules and figures on this page were checked against these sources in {pg.get('checked', 'October 2026')}. Rules change, so check the source before relying on them.</p>
+  <ul class="sources">
+{src_items}
+  </ul>
+</section>
+""" if src_items.strip() else ""
         body = f"""{nav(path)}
 <header class="page-hero">
   <div class="wrap">
@@ -776,14 +786,7 @@ def build_topic_pages():
 <a href="/facts/">Company facts</a>
   </nav>
 </section>
-<section id="sources">
-  <h2><span class="num">Sources</span>Where these facts come from</h2>
-  <p class="sources">Rules and figures on this page were checked against these sources in {pg.get('checked', 'October 2026')}. Rules change, so check the source before relying on them.</p>
-  <ul class="sources">
-{page_sources(content)}
-  </ul>
-</section>
-</main>
+{sources_section}</main>
 """
         nodes = [
             {"@type": "FAQPage", "@id": f"{url}#webpage", "url": url, "name": pg["h1"],
