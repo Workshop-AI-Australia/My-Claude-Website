@@ -62,6 +62,21 @@ def plain(fragment):
 
 
 # ---------------------------------------------------------------- structured data
+def offer_price(num):
+    """Schema price fields for an Offer: a single price, a (min, max) range, or nothing."""
+    if num is None:
+        return {}
+    if isinstance(num, tuple):
+        lo, hi = num
+        return {"priceCurrency": "AUD",
+                "priceSpecification": {"@type": "PriceSpecification", "minPrice": lo,
+                                       "maxPrice": hi, "priceCurrency": "AUD",
+                                       "valueAddedTaxIncluded": False}}
+    return {"price": num, "priceCurrency": "AUD",
+            "priceSpecification": {"@type": "PriceSpecification", "price": num,
+                                   "priceCurrency": "AUD", "valueAddedTaxIncluded": False}}
+
+
 def org_node():
     return {
         "@type": ["Organization", "ProfessionalService"],
@@ -105,11 +120,7 @@ def org_node():
             "@type": "OfferCatalog", "name": "Workshop AI services",
             "itemListElement": [
                 {"@type": "Offer",
-                 # A service quoted per job (num is None) carries no price in the schema.
-                 **({"price": num, "priceCurrency": "AUD",
-                     "priceSpecification": {"@type": "PriceSpecification", "price": num,
-                                            "priceCurrency": "AUD", "valueAddedTaxIncluded": False}}
-                    if num is not None else {}),
+                 **offer_price(num),
                  "itemOffered": {"@type": "Service", "name": name, "description": summary,
                                  "provider": {"@id": ORG_ID}}}
                 for name, _p, num, _u, summary in SERVICES
@@ -444,7 +455,7 @@ def build_facts():
         ("Based in", f"{ORG['base']} (postcode {ORG['postcode']})"),
         ("Service area", f"In person anywhere around Melbourne, including {suburbs}. Remote delivery anywhere in Australia. "
                          f'See <a href="/ai-in-melbournes-west/">Melbourne\'s west</a>.'),
-        ("Prices", "Once-off fixed prices from A$1,500. Custom builds quoted as a fixed price per build. All prices in AUD, excluding GST."),
+        ("Prices", "Once-off fixed prices from A$1,500. Custom builds quoted as a fixed price per build, with most first builds between A$5,000 and A$20,000. All prices in AUD, excluding GST."),
         ("Contact", f'<a href="mailto:{ORG["email"]}">{ORG["email"]}</a> &middot; '
                     f'<a href="tel:{ORG["phone_intl"]}">{ORG["phone_display"]}</a> &middot; '
                     f'<a href="{ORG["booking_url"]}" rel="noopener" target="_blank">book a 30-minute chat</a>'),
