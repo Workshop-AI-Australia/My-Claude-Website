@@ -8,7 +8,7 @@ Workshop AI Pty Ltd, ABN 63 698 704 915. Founded 2026. Director: Justin Watts. B
 
 - [Home](https://workshopai.com.au/): what Workshop AI does, the five-level path, a client example and prices
 - [Company facts](https://workshopai.com.au/facts/): who Workshop AI is, who it serves, services, prices, people and service area
-- [AI for tradies: questions answered](https://workshopai.com.au/ai-for-tradies/): 58 answers on using AI in an Australian trade or service business
+- [AI for tradies: questions answered](https://workshopai.com.au/ai-for-tradies/): 60 answers on using AI in an Australian trade or service business
 - [AI workshops for councils and business networks](https://workshopai.com.au/workshops/): a hands-on, two-hour AI workshop for council business programs, chambers and business networks in Victoria
 
 ## Industry, local and Simpro pages
@@ -91,4 +91,6 @@ Workshop AI Pty Ltd, ABN 63 698 704 915. Founded 2026. Director: Justin Watts. B
 - [Is there government funding or free help for AI in a small business?](https://workshopai.com.au/ai-for-tradies/#government-help)
 - [What does Workshop AI do?](https://workshopai.com.au/ai-for-tradies/#what-is-workshop-ai)
 - [Where is Workshop AI based, and do you work outside Melbourne?](https://workshopai.com.au/ai-for-tradies/#where-based)
+- [Who owns what Workshop AI builds for us?](https://workshopai.com.au/ai-for-tradies/#who-owns-it)
+- [Does Workshop AI look after what it builds once it's live?](https://workshopai.com.au/ai-for-tradies/#ongoing-support)
 - [How does working with Workshop AI start?](https://workshopai.com.au/ai-for-tradies/#how-to-start)

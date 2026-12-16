@@ -43,7 +43,7 @@ ORG = {
                     "safely for owners and teams, maps how the business runs, and "
                     "builds custom AI agents and automations into the systems the "
                     "business already uses. Based in Hobsons Bay in Melbourne's west, "
-                    "in person across Melbourne and remote Australia-wide. Fixed "
+                    "in person across Melbourne and regional Victoria, and remote Australia-wide. Fixed "
                     "prices from A$1,500."),
 }
 
@@ -445,11 +445,21 @@ THEMES = [
 ("where-based",
  "Where is Workshop AI based, and do you work outside Melbourne?",
  """<p>Workshop AI is based in Hobsons Bay in Melbourne's western suburbs, close to Altona, Williamstown, Newport, Laverton and the western industrial areas.</p>
-<p>We visit businesses in person anywhere around Melbourne and deliver remotely anywhere in Australia.</p>"""),
+<p>We visit businesses in person across greater Melbourne, east and west, and in regional Victoria, including Ballarat. We deliver remotely anywhere in Australia.</p>"""),
+
+("who-owns-it",
+ "Who owns what Workshop AI builds for us?",
+ """<p>You do. What we build for your business is yours: the agents, automations, instructions and documents, and all of your data. It's set up in your own accounts, under your own logins, so it keeps running whether or not you keep working with us.</p>
+<p>We agree what \"done\" means in writing before a build starts, and the price is fixed against that.</p>"""),
+
+("ongoing-support",
+ "Does Workshop AI look after what it builds once it's live?",
+ """<p>Yes, if you want us to. Once a build is handed over and your team is trained, you can run it yourselves, or we can stay on to support it, fix things when your other software changes, and build the next piece.</p>
+<p>Support is optional and quoted separately. There's no lock-in, and nothing we build depends on a subscription to us.</p>"""),
 
 ("how-to-start",
  "How does working with Workshop AI start?",
- f"""<p>With a free 30-minute chat, in person around Melbourne or by video. We talk through how the business runs and tell you which of the five levels you're really on.</p>
+ f"""<p>With a free 30-minute chat, in person across Melbourne and regional Victoria, or by video. We talk through how the business runs and tell you which of the five levels you're really on.</p>
 <p>If there's a fit, we pick one real problem and fix it end to end before anything bigger is on the table. No lock-in. <a href="{ORG['booking_url']}" rel="noopener" target="_blank">Book a time</a>, email <a href="mailto:{ORG['email']}">{ORG['email']}</a> or call Justin on <a href="tel:{ORG['phone_intl']}">{ORG['phone_display']}</a>.</p>"""),
 ]),
 ]

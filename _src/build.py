@@ -453,8 +453,10 @@ def build_facts():
         ("Who it's for", "Australian tradies and trade, service and industrial businesses, typically 10 to 30 staff"),
         ("Industries", ", ".join(INDUSTRY_LINKS.get(i, i) for i in INDUSTRIES)),
         ("Based in", f"{ORG['base']} (postcode {ORG['postcode']})"),
-        ("Service area", f"In person anywhere around Melbourne, including {suburbs}. Remote delivery anywhere in Australia. "
+        ("Service area", f"In person across greater Melbourne and regional Victoria. Home ground is Melbourne's west, including {suburbs}, and we travel to businesses in Melbourne's east and south-east and to regional centres such as Ballarat. Remote delivery anywhere in Australia. "
                          f'See <a href="/ai-in-melbournes-west/">Melbourne\'s west</a>.'),
+        ("Ownership", "Clients own what is built for them: the agents, automations, instructions and documents, and all of their data, set up in the client's own accounts. The definition of done is agreed in writing before a build starts."),
+        ("Support", "Ongoing support is available after hand-over and is optional, quoted separately. There is no lock-in, and nothing built depends on a subscription to Workshop AI."),
         ("Prices", "Once-off fixed prices from A$1,500. Custom builds quoted as a fixed price per build, with most first builds between A$5,000 and A$20,000. All prices in AUD, excluding GST."),
         ("Contact", f'<a href="mailto:{ORG["email"]}">{ORG["email"]}</a> &middot; '
                     f'<a href="tel:{ORG["phone_intl"]}">{ORG["phone_display"]}</a> &middot; '
@@ -506,7 +508,7 @@ def build_facts():
 
 <section id="services">
   <h2><span class="num">Services and prices</span>Five ways to start</h2>
-  <p>Fixed prices, scoped up front, delivered in person around Melbourne or remotely anywhere in Australia. No lock-in and no open-ended hourly bills. All prices in AUD, excluding GST.</p>
+  <p>Fixed prices, scoped up front, delivered in person across Melbourne and regional Victoria, or remotely anywhere in Australia. No lock-in and no open-ended hourly bills. All prices in AUD, excluding GST.</p>
   <div class="table-scroll"><table class="facts stack">
     <thead><tr><th>Service</th><th>Price</th><th>Timing</th><th>What's included</th></tr></thead>
 {services}
@@ -626,7 +628,7 @@ def build_qa():
 {chr(10).join(sections)}
 <section id="ask">
   <h2><span class="num">Still wondering?</span>Ask us directly</h2>
-  <p>If your question isn't here, ask it in a free 30-minute chat, in person around Melbourne or by video. We'll tell you straight whether AI will help and where you'd start.</p>
+  <p>If your question isn't here, ask it in a free 30-minute chat, in person across Melbourne and regional Victoria, or by video. We'll tell you straight whether AI will help and where you'd start.</p>
   <div class="ctas"><a class="btn solid" href="{ORG['booking_url']}" target="_blank" rel="noopener">Book a free chat</a><a class="btn outline" href="mailto:{ORG['email']}">Email us</a><a class="btn outline" href="tel:{ORG['phone_intl']}">Call {ORG['phone_display']}</a></div>
 </section>
 </main>
@@ -748,7 +750,7 @@ def build_topic_pages():
 </section>
 <section id="work-with-us">
   <h2><span class="num">Working with Workshop AI</span>Fixed prices, one real problem first</h2>
-  <p>We start with a free 30-minute chat, in person around Melbourne or by video, then fix one real problem end to end before anything bigger is on the table. No lock-in. All prices in AUD, excluding GST.</p>
+  <p>We start with a free 30-minute chat, in person across Melbourne and regional Victoria, or by video, then fix one real problem end to end before anything bigger is on the table. No lock-in. All prices in AUD, excluding GST.</p>
   <div class="table-scroll"><table class="facts">
 {services}
   </table></div>

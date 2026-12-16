@@ -308,7 +308,7 @@
     "height": 260
    },
    "image": "https://workshopai.com.au/assets/og-image.png",
-   "description": "Workshop AI helps Australian tradies and trade and service businesses put AI to work: HVAC, plumbing, electrical, construction and logistics. It sets up AI tools such as Claude safely for owners and teams, maps how the business runs, and builds custom AI agents and automations into the systems the business already uses. Based in Hobsons Bay in Melbourne's west, in person across Melbourne and remote Australia-wide. Fixed prices from A$1,500.",
+   "description": "Workshop AI helps Australian tradies and trade and service businesses put AI to work: HVAC, plumbing, electrical, construction and logistics. It sets up AI tools such as Claude safely for owners and teams, maps how the business runs, and builds custom AI agents and automations into the systems the business already uses. Based in Hobsons Bay in Melbourne's west, in person across Melbourne and regional Victoria, and remote Australia-wide. Fixed prices from A$1,500.",
    "slogan": "AI that works for your business",
    "email": "info@workshopai.com.au",
    "telephone": "+61431254769",
@@ -606,7 +606,7 @@
       <a class="btn solid" href="#contact">Book a free chat</a>
       <a class="btn ghost" href="#principles">See how it works</a>
     </div>
-    <p class="hero-note">Based in Hobsons Bay, Melbourne&rsquo;s west &middot; We come to you &middot; No pitch, no jargon</p>
+    <p class="hero-note">Based in Hobsons Bay, Melbourne&rsquo;s west &middot; We come to you, across Melbourne and regional Victoria &middot; No pitch, no jargon</p>
     <div class="chips">
       <p class="chips-label">We work with</p>
       <div class="chip-row">
@@ -657,7 +657,7 @@
       <div class="prin">
         <div class="dot"></div>
         <h3>We build, not just advise.</h3>
-        <p>You don't get a slide deck and a handshake. You get working software in your business, doing a real job, with a clear definition of done.</p>
+        <p>You don't get a slide deck and a handshake. You get working software in your business, doing a real job, with a clear definition of done. What we build for you is yours.</p>
       </div>
       <div class="prin">
         <div class="dot"></div>
@@ -681,7 +681,7 @@
     <div class="steps">
       <div class="step"><div class="sn">1</div><h3>A chat, no pitch</h3><p>We come to you, talk through how the business runs, and tell you which step you're really on. No obligation, no slide deck.</p></div>
       <div class="step"><div class="sn">2</div><h3>Fix one real problem first</h3><p>We pick one headache and solve it end to end. You see a real result in your business before anything bigger is on the table.</p></div>
-      <div class="step"><div class="sn">3</div><h3>Build from there, at your pace</h3><p>Once you've seen it work, we keep going, one step at a time. No lock-in, no big upfront bet. Steady ground gained.</p></div>
+      <div class="step"><div class="sn">3</div><h3>Build from there, at your pace</h3><p>Once you've seen it work, we keep going, one step at a time. No lock-in, no big upfront bet. And if you'd like us to look after what we've built, we can.</p></div>
     </div>
   </section>
 
@@ -689,6 +689,15 @@
   <section class="reveal" id="levels">
     <h2><span class="num">The path</span>Five levels. Each one earns the next.</h2>
     <p class="intro">Every business climbs the same path with AI. Most try to skip to the exciting part and end up automating their own chaos. The five levels are Configure, Connect, Know, Act and Learn. Step through them below and watch the system build one layer at a time. The order is the whole point.</p>
+
+    <!-- All five levels as plain HTML for readers and crawlers without JavaScript. The stepper script hides this list once it is running. Keep the wording in step with the levels array in that script. -->
+    <ol class="levels-static" id="levelsStatic">
+      <li><strong>Configure.</strong> The right tools in place, used safely and the same way by everyone. Useful from day one. But each tool still sits on its own.</li>
+      <li><strong>Connect.</strong> The tools join up with the software you already run, and the business comes out of people&rsquo;s heads into one picture you can see and ask about. Nothing above this level pays off until it is crossed. Fragments become one business.</li>
+      <li><strong>Know.</strong> The business gains a memory of its own goals and a way to talk to the whole of it. It stops showing you what is happening and starts telling you where to push. Connect gives you sight. Know gives you direction.</li>
+      <li><strong>Act.</strong> With the whole picture in view and a direction set, bounded agents take defined work off your plate, each doing one job, on rails. The level most businesses reach for first. Out of order it just speeds up the mess. In order, it is what sets you apart.</li>
+      <li><strong>Learn.</strong> The system learns from its own record: what changed, what worked, what worked before. It keeps everything below it alive as your business changes. The only self-sustaining level, and the only one that becomes your own asset, built from a history no competitor holds.</li>
+    </ol>
 
     <div class="pathcard" id="pathCard">
       <div class="pc-progress" id="pcProgress">
@@ -814,7 +823,7 @@
  
     <p class="svc-eyebrow">Pricing</p>
     <h2 class="svc-title">Start small</h2>
-    <p class="svc-lede">Fixed price, scoped upfront, delivered in person around Melbourne or remotely anywhere in Australia. No lock-in, no open-ended hourly bills.</p>
+    <p class="svc-lede">Fixed price, scoped upfront, delivered in person across Melbourne and regional Victoria, or remotely anywhere in Australia. No lock-in, no open-ended hourly bills.</p>
  
     <div class="svc-grid">
  
@@ -1082,7 +1091,7 @@
     <h2><span class="num">Book a chat</span>No pitch. Just a conversation.</h2>
     <div class="contact-card">
       <h3>Tell us how the business runs.<br/>We'll tell you which step you're on.</h3>
-      <p>We come to you, anywhere around Melbourne. Thirty minutes, no obligation, no slide deck. Worst case, you walk away with a clearer picture of your own business.</p>
+      <p>We come to you, anywhere around Melbourne or regional Victoria. Thirty minutes, no obligation, no slide deck. Worst case, you walk away with a clearer picture of your own business.</p>
       <div class="contact-ctas">
         <a class="btn solid" href="mailto:info@workshopai.com.au">Email us</a>
         <a class="btn outline" href="https://calendar.app.google/vLCXuaZViuscaWe96" target="_blank" rel="noopener">Book a time</a>
@@ -1218,6 +1227,8 @@
   (function(){
     var card=document.getElementById('pathCard');
     if(!card)return;
+    var staticList=document.getElementById('levelsStatic');
+    if(staticList)staticList.hidden=true;
     var levels=[
       {n:1,title:'Configure',tag:'Discovery',key:false,here:false,
        lead:'The right tools in place, used safely and the same way by everyone.',
