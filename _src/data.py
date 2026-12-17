@@ -12,8 +12,8 @@ Rules for anything in this file:
 """
 
 SITE = "https://workshopai.com.au"
-UPDATED = "2026-12-16"            # ISO date, shown on the pages and in the sitemap
-UPDATED_HUMAN = "16 December 2026"
+UPDATED = "2026-12-17"            # ISO date, shown on the pages and in the sitemap
+UPDATED_HUMAN = "17 December 2026"
 GA_ID = "G-SB01RKTVMZ"           # Google Analytics 4, property "Workshop AI"
 INDEXNOW_KEY = "5724ab8cfb4b2553fdb524f346523338"  # served at /<key>.txt so Bing accepts our IndexNow pings
 
@@ -45,6 +45,12 @@ ORG = {
                     "business already uses. Based in Hobsons Bay in Melbourne's west, "
                     "in person across Melbourne and regional Victoria, and remote Australia-wide. Fixed "
                     "prices from A$1,500."),
+    # Our listing on the National AI Centre's AI Directory (live 17 Dec 2026). Describe it
+    # only as "listed on", never endorsed, certified or approved (NAIC stakeholder pack).
+    # No NAIC logo: its lockup carries the Commonwealth Coat of Arms.
+    "ai_directory_url": "https://aidirectory.industry.gov.au/organisation/workshop-ai-pty-ltd",
+    # Profiles that confirm who we are (Organization sameAs).
+    "same_as": ["https://aidirectory.industry.gov.au/organisation/workshop-ai-pty-ltd"],
 }
 
 INDUSTRIES = [

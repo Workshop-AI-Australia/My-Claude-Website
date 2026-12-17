@@ -84,6 +84,7 @@ def org_node():
         "name": ORG["name"],
         "legalName": ORG["legal_name"],
         "url": f"{SITE}/",
+        "sameAs": ORG["same_as"],
         "logo": {"@type": "ImageObject", "url": LOGO, "width": 1270, "height": 260},
         "image": OG_IMAGE,
         "description": ORG["description"],
@@ -239,6 +240,8 @@ CSS = """
   .qa .more{font-size:15px}
   .topic section > h3{margin-top:26px}
   footer p{font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:0.06em;color:var(--ink-faint);max-width:none;margin:0}
+  footer p.foot-listed a{color:var(--on-dark-soft);text-decoration:none;border-bottom:1px solid rgba(242,244,243,0.25)}
+  footer p.foot-listed a:hover{border-color:var(--amber)}
 """
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com" />\n'
@@ -361,6 +364,7 @@ FOOTER = f"""<footer>
       <a href="/microsoft-365-ai/">Microsoft 365 and AI</a>
       <a href="/ai-in-melbournes-west/">Melbourne's west</a>
     </div>
+    <p class="foot-listed"><a href="{ORG['ai_directory_url']}" target="_blank" rel="noopener">Listed on the National AI Centre's AI Directory</a></p>
     <p>{ORG['legal_name']} &middot; ABN {ORG['abn']} &middot; Hobsons Bay, Melbourne &middot; AI that works for your business</p>
   </div>
 </footer>
@@ -468,6 +472,7 @@ def build_facts():
                     f'<a href="tel:{ORG["phone_intl"]}">{ORG["phone_display"]}</a> &middot; '
                     f'<a href="{ORG["booking_url"]}" rel="noopener" target="_blank">book a 30-minute chat</a>'),
         ("Website", '<a href="/">workshopai.com.au</a>'),
+        ("Listed on", f'<a href="{ORG["ai_directory_url"]}" target="_blank" rel="noopener">the National AI Centre\'s AI Directory</a>'),
     ]
     glance = "\n".join(f"<tr><th scope=\"row\">{k}</th><td>{v}</td></tr>" for k, v in rows)
     services = "\n".join(
@@ -1142,7 +1147,7 @@ def build_llms(count):
 
 > {ORG['one_liner']}
 
-{ORG['legal_name']}, ABN {ORG['abn']}. Founded {ORG['founded']}. Director: Justin Watts. Based in {ORG['base']}. In person across Melbourne, remote Australia-wide. Contact: {ORG['email']}, {ORG['phone_display']}. Last updated {UPDATED_HUMAN}.
+{ORG['legal_name']}, ABN {ORG['abn']}. Founded {ORG['founded']}. Director: Justin Watts. Based in {ORG['base']}. In person across Melbourne, remote Australia-wide. Contact: {ORG['email']}, {ORG['phone_display']}. Listed on the National AI Centre's AI Directory: {ORG['ai_directory_url']}. Last updated {UPDATED_HUMAN}.
 
 ## Key pages
 
