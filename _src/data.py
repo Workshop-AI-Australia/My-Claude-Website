@@ -12,8 +12,8 @@ Rules for anything in this file:
 """
 
 SITE = "https://workshopai.com.au"
-UPDATED = "2026-12-17"            # ISO date, shown on the pages and in the sitemap
-UPDATED_HUMAN = "17 December 2026"
+UPDATED = "2026-12-18"            # ISO date, shown on the pages and in the sitemap
+UPDATED_HUMAN = "18 December 2026"
 GA_ID = "G-SB01RKTVMZ"           # Google Analytics 4, property "Workshop AI"
 INDEXNOW_KEY = "5724ab8cfb4b2553fdb524f346523338"  # served at /<key>.txt so Bing accepts our IndexNow pings
 
@@ -464,4 +464,80 @@ THEMES = [
  f"""<p>With a free 30-minute chat, in person across Melbourne and regional Victoria, or by video. We talk through how the business runs and tell you which of the five levels you're really on.</p>
 <p>If there's a fit, we pick one real problem and fix it end to end before anything bigger is on the table. No lock-in. <a href="{ORG['booking_url']}" rel="noopener" target="_blank">Book a time</a>, email <a href="mailto:{ORG['email']}">{ORG['email']}</a> or call Justin on <a href="tel:{ORG['phone_intl']}">{ORG['phone_display']}</a>.</p>"""),
 ]),
+]
+
+
+# ---------------------------------------------------------------------------
+# Home page questions. Shown on the home page and marked up as FAQPage there.
+# AI assistants send most of their visitors to the home page (GA4, Oct to Dec 2026),
+# so these answer the questions those visitors bring: what we do, whether we build,
+# who it's for, where we go, which software, cost, support and how to start.
+_QA = {qid: (q, ans) for _slug, _title, qs in THEMES for qid, q, ans in qs}
+
+
+_SYSTEMS = [t for t in TOOLS if t != "Claude"]
+
+
+def _price(name):
+    return next(p for n, p, *_ in SERVICES if n == name)
+
+
+HOME_FAQ = [
+("faq-what",
+ "What does Workshop AI do?",
+ """<p>Workshop AI puts AI to work in Australian trade, construction, industrial and logistics businesses. It sets up AI tools such as Claude safely for owners and teams, maps how the business really runs, and builds custom AI agents and automations into the systems the business already uses.</p>
+<p>It's based in Hobsons Bay, Melbourne, works in person across Melbourne and regional Victoria, and has fixed prices from A$1,500.</p>"""),
+
+("faq-agents",
+ "Does Workshop AI build custom AI agents, or just give advice?",
+ f"""<p>It builds them. Custom builds are AI agents and automations built into the job, file and accounting systems you already run, one defined piece at a time, each with a clear definition of done.</p>
+<p>Each build is quoted as a fixed price before work starts, and most first builds cost {_price('Custom Builds')}. See <a href="/ai-agents/">AI agents</a> for what a bounded agent does and the agents built so far.</p>"""),
+
+("faq-fit",
+ "What kind of business is Workshop AI a good fit for?",
+ """<p>Owner-led trade, service, construction, industrial and logistics businesses with roughly 10 to 30 staff, where office admin is growing faster than the team can handle it.</p>
+<p>That includes <a href="/ai-for-hvac/">HVAC and refrigeration</a>, <a href="/ai-for-plumbing/">plumbing and gas</a>, <a href="/ai-for-electrical/">electrical</a>, <a href="/ai-for-roofing-sheetmetal/">roofing and sheetmetal</a>, <a href="/ai-for-construction/">builders</a>, <a href="/ai-for-project-contractors/">commercial project contractors</a> and <a href="/ai-for-logistics/">transport and logistics</a>. You don't need a job management system to start: Xero, Microsoft 365 and spreadsheets are a fine starting point.</p>"""),
+
+("faq-where",
+ "Does Workshop AI come to my business, and which areas does it cover?",
+ """<p>Yes. Workshop AI works in person across greater Melbourne and regional Victoria, including Melbourne's east and south-east and regional centres such as Ballarat.</p>
+<p>It's based in Hobsons Bay in Melbourne's west, and works remotely with businesses anywhere in Australia.</p>"""),
+
+("faq-software",
+ "Which software does Workshop AI work with?",
+ f"""<p>The systems trade businesses already run, including {", ".join(_SYSTEMS[:-1])} and {_SYSTEMS[-1]}. Builds connect to your existing job, accounting and email systems rather than replacing them.</p>
+<p>Plain guides: <a href="/simpro-ai/">Simpro</a>, <a href="/servicem8-ai/">ServiceM8</a>, <a href="/aroflo-ai/">AroFlo</a>, <a href="/tradify-ai/">Tradify</a>, <a href="/xero-ai/">Xero</a> and <a href="/microsoft-365-ai/">Microsoft 365</a>.</p>"""),
+
+("faq-cost",
+ "How much does Workshop AI cost?",
+ f"""<p>Fixed prices, agreed before work starts. Claude for Owners is {_price('Claude for Owners')}, Claude for Business {_price('Claude for Business')} and Discovery {_price('Discovery')}. Custom builds are quoted per build, and most first builds cost {_price('Custom Builds')}.</p>
+<p>All prices are in Australian dollars and exclude GST.</p>"""),
+
+("faq-support", _QA["ongoing-support"][0], _QA["ongoing-support"][1]),
+
+("faq-start", _QA["how-to-start"][0], _QA["how-to-start"][1]),
+]
+
+# Company facts page questions: the ones people (and AI assistants) ask to check who we are.
+FACTS_FAQ = [
+("faq-registered",
+ "Is Workshop AI a registered Australian business?",
+ f"""<p>Yes. Workshop AI is {ORG['legal_name']}, an Australian private company, ABN <a href="{ORG['abn_url']}" rel="noopener" target="_blank">{ORG['abn']}</a>, founded in {ORG['founded']} in Melbourne. Justin Watts is a director.</p>
+<p>It's listed on <a href="{ORG['ai_directory_url']}" rel="noopener" target="_blank">the National AI Centre's AI Directory</a>.</p>"""),
+
+("faq-not-workshop-ai-app",
+ "Is Workshop AI connected to workshop.ai or other businesses with similar names?",
+ """<p>No. Workshop AI at workshopai.com.au is an independent Melbourne consultancy. It isn't connected to workshop.ai or to other businesses and apps with similar names.</p>"""),
+
+("faq-software-vendor",
+ "Does Workshop AI sell its own software?",
+ """<p>No. Workshop AI builds on tools such as Claude and connects them to the systems a business already runs. It doesn't sell its own software platform, and nothing it builds depends on a subscription to Workshop AI.</p>"""),
+
+("faq-who-runs",
+ "Who runs Workshop AI?",
+ f"""<p>{JUSTIN_BIO}</p>"""),
+
+("faq-contact",
+ "How do I contact Workshop AI?",
+ f"""<p>Email <a href="mailto:{ORG['email']}">{ORG['email']}</a>, call {ORG['phone_display']}, or <a href="{ORG['booking_url']}" rel="noopener" target="_blank">book a free 30-minute chat</a>.</p>"""),
 ]

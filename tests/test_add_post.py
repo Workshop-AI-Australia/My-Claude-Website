@@ -241,7 +241,7 @@ class BlogSwitch(SiteCase):
             self.assertEqual(page.count(BLOG_HREF), 2, rel)
         self.assertIn("<loc>https://workshopai.com.au/blog/</loc>", self.read("sitemap.xml"))
         index = self.read("blog/index.html")
-        self.assertNotIn('name="robots"', index)
+        self.assertNotIn("noindex", index)
         self.assertIn('<a href="/blog/" aria-current="page">Blog</a><!-- /blog-link -->', index)
         self.assertIn('      <!-- blog-link --><a href="/blog/">Blog</a><!-- /blog-link -->', index)
 

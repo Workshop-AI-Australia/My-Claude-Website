@@ -137,9 +137,7 @@ PAGES = [
 "short": "HVAC and refrigeration",
 "audience": "HVAC, air conditioning and refrigeration businesses",
 "title": "AI for HVAC and refrigeration businesses, Melbourne | Workshop AI",
-"description": ("How HVAC and refrigeration businesses use AI for work orders, maintenance reports, "
-                "refrigerant and cooling tower records and quotes, with a real Melbourne example. "
-                "Works with Simpro, AroFlo and ServiceM8."),
+"description": ("How HVAC and refrigeration businesses use AI for work orders, maintenance reports, refrigerant records and quotes. Works with Simpro, AroFlo and ServiceM8."),
 "eyebrow": "AI for HVAC and refrigeration",
 "h1": "AI for HVAC and refrigeration businesses",
 "lede": ("In an HVAC business, AI earns its keep in the office: turning emailed work orders into jobs, "
@@ -203,9 +201,7 @@ PAGES = [
 "short": "Plumbing and gas",
 "audience": "plumbing and gasfitting businesses",
 "title": "AI for plumbing and gas businesses, Melbourne | Workshop AI",
-"description": ("How plumbing and gas businesses in Victoria use AI for missed calls, quotes, compliance "
-                "certificates, backflow tests and rental gas safety checks, with licensed work kept with "
-                "the licensed plumber."),
+"description": ("How Victorian plumbing and gas businesses use AI for missed calls, quotes, compliance certificates and gas safety checks. Licensed work stays with the plumber."),
 "eyebrow": "AI for plumbing and gas",
 "h1": "AI for plumbing and gas businesses",
 "lede": ("For plumbing and gas businesses, AI helps most with the calls you can't answer, the quotes you "
@@ -261,9 +257,7 @@ PAGES = [
 "short": "Electrical",
 "audience": "electrical contractors",
 "title": "AI for electrical contractors, Melbourne | Workshop AI",
-"description": ("How electrical contractors in Victoria use AI for quotes, builder variations, security of "
-                "payment claims and Certificates of Electrical Safety, with testing and sign-off kept with "
-                "the licensed electrician."),
+"description": ("How Victorian electrical contractors use AI for quotes, variations, payment claims and Certificates of Electrical Safety, with sign-off left to the electrician."),
 "eyebrow": "AI for electrical contractors",
 "h1": "AI for electrical contractors",
 "lede": ("Electrical contractors spend their office hours on quotes, builder emails and variations, "
@@ -317,10 +311,8 @@ PAGES = [
 "slug": "ai-for-construction",
 "short": "Construction and building",
 "audience": "builders and construction companies",
-"title": "AI for builders and construction companies, Melbourne | Workshop AI",
-"description": ("How Victorian builders and construction companies use AI to find answers across job "
-                "files, draft variations, RFIs and site reports, keep SWMS current and prepare security of "
-                "payment claims."),
+"title": "AI for builders and construction firms, Melbourne | Workshop AI",
+"description": ("How Victorian builders use AI to search job files, draft variations, RFIs and site reports, keep SWMS current and prepare security of payment claims."),
 "eyebrow": "AI for builders and construction",
 "h1": "AI for builders and construction companies",
 "lede": ("For builders and construction companies, AI is best at the document load: finding what was "
@@ -377,10 +369,8 @@ PAGES = [
 "slug": "ai-for-logistics",
 "short": "Logistics and transport",
 "audience": "logistics, freight, transport and warehousing businesses",
-"title": "AI for logistics and transport businesses, Melbourne | Workshop AI",
-"description": ("How container transport, freight, distribution and warehousing businesses use AI: run sheet "
-                "costing and driver pay, manifests into bookings and bills, shared inboxes, reports from "
-                "systems with no API, and Chain of Responsibility records. With real examples."),
+"title": "AI for logistics and transport firms, Melbourne | Workshop AI",
+"description": ("How transport, freight and warehousing businesses use AI for run sheet costing, driver pay, manifests into bookings, shared inboxes and reports. Real examples."),
 "eyebrow": "AI for logistics and transport",
 "h1": "AI for logistics and transport businesses",
 "lede": ("In transport and logistics, AI is strongest on the paperwork and messages around the freight: "
@@ -453,10 +443,8 @@ PAGES = [
 "slug": "ai-in-melbournes-west",
 "short": "Melbourne's west",
 "audience": "trade, industrial and logistics businesses in Melbourne's western suburbs",
-"title": "AI consultant in Melbourne's west: Hobsons Bay, Altona, Brooklyn, Derrimut | Workshop AI",
-"description": ("Workshop AI is based in Hobsons Bay and works with trade, industrial and logistics "
-                "businesses across Melbourne's west, from Williamstown and Altona to Brooklyn, "
-                "Derrimut, Truganina and Werribee."),
+"title": "AI consultant, Melbourne's west and Hobsons Bay | Workshop AI",
+"description": ("Workshop AI is based in Hobsons Bay and works with trade, industrial and logistics businesses across Melbourne's west, from Williamstown to Werribee."),
 "eyebrow": "Local to Melbourne's west",
 "h1": "AI help for businesses in Melbourne's west",
 "lede": ("Workshop AI is based in Hobsons Bay. We work with trade, industrial and logistics businesses, and "
@@ -590,10 +578,8 @@ PAGES = [
 "reviewed": "2026-11-20",
 "reviewed_human": "20 November 2026",
 "checked": "November 2026",
-"title": "Using AI with ServiceM8: its own AI, Claude, ChatGPT and the official connector | Workshop AI",
-"description": ("Can AI work with your ServiceM8 data? Yes, and ServiceM8 runs its own connector for Claude "
-                "and ChatGPT. A plain guide to its built-in AI, the connector, the API, what to ask and how "
-                "to start safely."),
+"title": "AI with ServiceM8: its own AI, Claude and ChatGPT | Workshop AI",
+"description": ("Can AI work with your ServiceM8 data? Yes. A plain guide to ServiceM8's own AI, its official connector for Claude and ChatGPT, the API and how to start safely."),
 "eyebrow": "ServiceM8 and AI",
 "h1": "Using AI with ServiceM8",
 "lede": ("Yes, AI can work with your ServiceM8 data, and ServiceM8 makes it easier than most. It has AI "
@@ -660,9 +646,8 @@ PAGES = [
 "reviewed": "2026-11-20",
 "reviewed_human": "20 November 2026",
 "checked": "November 2026",
-"title": "Using AI with Tradify: SmartTools, Claude, ChatGPT and the routes that work today | Workshop AI",
-"description": ("Can AI work with your Tradify data? Partly. A plain guide to Tradify's SmartTools, the routes "
-                "in through Xero, your inbox and exports, what isn't possible yet, and how to start safely."),
+"title": "AI with Tradify: SmartTools, Claude and ChatGPT | Workshop AI",
+"description": ("Can AI work with your Tradify data? Partly. A plain guide to Tradify's SmartTools, the routes in through Xero, email and exports, and how to start safely."),
 "eyebrow": "Tradify and AI",
 "h1": "Using AI with Tradify",
 "lede": ("Partly. Tradify has its own AI, called SmartTools, but we haven't found a public API, a Zapier "
@@ -724,10 +709,8 @@ PAGES = [
 "reviewed": "2026-11-20",
 "reviewed_human": "20 November 2026",
 "checked": "November 2026",
-"title": "Using AI with AroFlo: Lightning, JustAsk, Claude and the AroFlo API | Workshop AI",
-"description": ("Can AI work with your AroFlo data? Yes. A plain guide to AroFlo Lightning and JustAsk, the "
-                "AroFlo API and its daily limits, connectors for Claude and ChatGPT, what to ask and how to "
-                "start safely."),
+"title": "AI with AroFlo: Lightning, JustAsk and Claude | Workshop AI",
+"description": ("Can AI work with your AroFlo data? Yes. A plain guide to AroFlo Lightning and JustAsk, the API and its limits, Claude and ChatGPT, and how to start safely."),
 "eyebrow": "AroFlo and AI",
 "h1": "Using AI with AroFlo",
 "lede": ("Yes, AI can work with your AroFlo data. AroFlo is part of Simpro Group and now shares its AI, "
@@ -792,10 +775,8 @@ PAGES = [
 "checked": "December 2026",
 "short": "Xero and AI",
 "audience": "trade, construction and logistics businesses that run their accounts on Xero",
-"title": "Using AI with Xero: JAX, Claude, ChatGPT and job costing | Workshop AI",
-"description": ("Can AI work with your Xero data? Yes. A plain guide to Xero's own AI (JAX), the Xero connector "
-                "for Claude, the ChatGPT plugin, Xero's official MCP server, what to ask, and how a trade "
-                "business gets job costing out of it."),
+"title": "AI with Xero: JAX, Claude, ChatGPT and job costing | Workshop AI",
+"description": ("Can AI work with your Xero data? Yes. A plain guide to Xero's JAX, the Claude connector, the ChatGPT plugin, Xero's MCP server and getting job costing out."),
 "eyebrow": "Xero and AI",
 "h1": "Using AI with Xero",
 "lede": ("Yes, AI can work with your Xero data, and Xero now supports it officially. There are three routes: "
@@ -857,10 +838,8 @@ PAGES = [
 "checked": "December 2026",
 "short": "Microsoft 365 and AI",
 "audience": "trade, construction and logistics businesses that run on Microsoft 365 and Outlook",
-"title": "Using AI with Microsoft 365 and Outlook: Copilot and Claude | Workshop AI",
-"description": ("How a trade or logistics business on Microsoft 365 uses AI: Copilot inside Outlook and Excel, "
-                "Claude connected to Outlook, OneDrive, SharePoint and Teams, what your IT provider has to "
-                "approve, and how to start safely."),
+"title": "Microsoft 365 and Outlook AI: Copilot and Claude | Workshop AI",
+"description": ("How a business on Microsoft 365 uses AI: Copilot in Outlook and Excel, Claude connected to Outlook, OneDrive and SharePoint, and what IT has to approve."),
 "eyebrow": "Microsoft 365 and AI",
 "h1": "Using AI with Microsoft 365 and Outlook",
 "lede": ("If your business runs on Outlook, Excel and a shared drive, you already have most of what AI needs. "
@@ -914,9 +893,8 @@ PAGES = [
 "slug": "ai-agents",
 "short": "AI agents",
 "audience": "trade, construction and logistics businesses that want a custom AI agent",
-"title": "AI agents for trade, construction and logistics businesses | Workshop AI",
-"description": ("What an AI agent is, what a bounded agent does, the agents Workshop AI has built for "
-                "HVAC and transport businesses, what they cost and where a person stays in charge."),
+"title": "AI agents for trades, builders and logistics | Workshop AI",
+"description": ("What an AI agent is, what a bounded agent does, the agents Workshop AI has built for HVAC and transport businesses, what they cost and who stays in charge."),
 "eyebrow": "Custom AI agents",
 "h1": "AI agents for trade, construction and logistics businesses",
 "lede": ("An AI agent is software that does a defined job for you, start to finish, using your own systems: "
@@ -976,9 +954,7 @@ PAGES = [
 "short": "Roofing and sheetmetal",
 "audience": "roofing, roof plumbing and sheetmetal fabrication businesses",
 "title": "AI for roofing and sheetmetal businesses, Melbourne | Workshop AI",
-"description": ("How roofing, roof plumbing and sheetmetal businesses in Victoria use AI for plan take-offs and "
-                "quotes, flashing and material orders, scheduling and timesheets, job costing with Xero, and "
-                "compliance certificates."),
+"description": ("How Victorian roofing and sheetmetal businesses use AI for plan take-offs, quotes, flashing and material orders, scheduling, timesheets and Xero job costing."),
 "eyebrow": "AI for roofing and sheetmetal",
 "h1": "AI for roofing and sheetmetal businesses",
 "lede": ("A roofing business quotes from plans, orders metal to the millimetre and makes or loses its margin "
@@ -1034,10 +1010,8 @@ PAGES = [
 "slug": "ai-for-project-contractors",
 "short": "Project contractors",
 "audience": "mechanical, electrical, fire, hydraulic and other subcontractors on commercial construction projects",
-"title": "AI for mechanical and commercial project contractors | Workshop AI",
-"description": ("How mechanical, electrical, fire and hydraulic subcontractors use AI on commercial projects: "
-                "tender read-outs, budgets against actuals, labour hours, equipment hire, variations, "
-                "progress claims and site reports."),
+"title": "AI for commercial and mechanical contractors | Workshop AI",
+"description": ("How mechanical, electrical, fire and hydraulic subcontractors use AI on commercial jobs: tenders, budgets against actuals, labour, hire, variations and claims."),
 "eyebrow": "AI for project contractors",
 "h1": "AI for mechanical and commercial project contractors",
 "lede": ("If you win work by tender and deliver it over months, your risk sits in the gap between the budget "
