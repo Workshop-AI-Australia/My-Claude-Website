@@ -17,11 +17,11 @@ Most business owners I talk to are in the same spot. Quotes, proposals, SWMS, fo
 
 So in between builds recently, I put it to the test where the writing would be judged on its own merits. I entered the inaugural Dr Sam Ginsberg OAM Voices of Peace writing competition at Swinburne University, with a 300-word piece written with AI's help.
 
+It won, and the method behind it works just as well for a quote as it does for a competition entry. Here it is, in three steps, with the entry itself at the end so you can judge it for yourself.
+
 ![Justin Watts in a red polo shirt holding a gift-wrapped prize, standing beside Dr Sam Ginsberg OAM in a brown leather jacket and glasses, in front of a dark slatted wall.](assets/photo-01.jpg)
 
 *Dr Sam Ginsberg OAM presenting me with the prize.*
-
-It won, and the method behind it works just as well for a quote as it does for a competition entry. Here it is, in three steps, with the entry itself at the end so you can judge it for yourself.
 
 ### 1. Know who it's for and what it's for
 
