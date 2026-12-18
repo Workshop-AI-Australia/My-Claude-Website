@@ -1118,7 +1118,7 @@ PAGES = [
 "checked": "December 2026",
 "short": "Landscaping",
 "audience": "landscaping, garden maintenance and outdoor construction businesses",
-"title": "AI for landscapers and garden maintenance, Melbourne | Workshop AI",
+"title": "AI for landscaping and garden businesses, Melbourne | Workshop AI",
 "description": ("How Victorian landscaping and garden maintenance businesses use AI for maintenance rounds, rain days, quotes, chemical records and Xero."),
 "eyebrow": "AI for landscaping",
 "h1": "AI for landscaping and garden maintenance businesses",
