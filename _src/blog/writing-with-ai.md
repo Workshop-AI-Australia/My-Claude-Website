@@ -11,7 +11,7 @@ client_permission: na
 
 ![Workshop AI title card reading How to write with AI without it sounding like slop, with the line beneath: Three steps I tested on a writing competition, and how they apply to your quotes, proposals and emails.](assets/img-01.png)
 
-How do you write authentically with AI? I've been mulling that over for a while. As a reader, I've waded through far too much slop. As someone who writes for a living, I'm as tempted by the efficiencies as anyone.
+How do you write authentically with AI? I've been mulling that over for a while. As a reader, I've waded through far too much slop. As someone who does a lot of writing, I'm as tempted by the efficiencies as anyone.
 
 Most business owners I talk to are in the same spot. Quotes, proposals, SWMS, follow-up emails: there's a lot of writing in a trade business, and AI could take a big chunk of the load. The worry is that it comes out sounding like everyone else's, and your customers can tell.
 
