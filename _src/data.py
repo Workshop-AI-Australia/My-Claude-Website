@@ -28,6 +28,8 @@ ORG = {
     "phone_display": "0431 254 769",
     "phone_intl": "+61431254769",
     "booking_url": "https://calendar.app.google/vLCXuaZViuscaWe96",
+    # Other spellings people search, so Google ties "workshopai" to us and not workshop.ai.
+    "alternate_names": ["WorkshopAI", "Workshop AI Australia"],
     "postcode": "3025",
     "base": "Hobsons Bay, in Melbourne's western suburbs, Victoria",
     "suburbs": ["Altona", "Williamstown", "Newport", "Laverton", "Point Cook",
@@ -49,8 +51,14 @@ ORG = {
     # only as "listed on", never endorsed, certified or approved (NAIC stakeholder pack).
     # No NAIC logo: its lockup carries the Commonwealth Coat of Arms.
     "ai_directory_url": "https://aidirectory.industry.gov.au/organisation/workshop-ai-pty-ltd",
-    # Profiles that confirm who we are (Organization sameAs).
-    "same_as": ["https://aidirectory.industry.gov.au/organisation/workshop-ai-pty-ltd"],
+    # Profiles that confirm who we are (Organization sameAs). Only profiles that resolve and say
+    # the same thing. The Business Profile is Kylie's verified one, linked by CID, which stays stable
+    # if its name or URL changes.
+    "same_as": ["https://aidirectory.industry.gov.au/organisation/workshop-ai-pty-ltd",
+                "https://www.linkedin.com/company/workshop-ai-australia/",
+                "https://www.google.com/maps?cid=1992414515400435971",
+                "https://abr.business.gov.au/ABN/View?abn=63698704915",
+                "https://workshopai.substack.com/"],
 }
 
 INDUSTRIES = [
@@ -60,6 +68,7 @@ INDUSTRIES = [
     "Construction and building",
     "Logistics and transport",
     "Roofing and sheetmetal",
+    "Landscaping and garden maintenance",
     "Drafting and surveying",
     "Hospitality and other service businesses",
 ]
@@ -482,36 +491,49 @@ def _price(name):
     return next(p for n, p, *_ in SERVICES if n == name)
 
 
+# "In short": one plain paragraph saying what Workshop AI is, for whom and where. Shown near the top
+# of the home page and the facts page, and used as the summary in llms.txt, so people and AI
+# assistants read the same description everywhere. Keep it in step with ORG["description"].
+IN_SHORT = ("Workshop AI is an AI implementation consultancy for Australian trade, construction and "
+            "logistics businesses, based in Hobsons Bay, Melbourne. It sets up AI tools such as Claude, "
+            "and builds custom AI agents into the job, accounting and email systems a business already "
+            "runs, such as Simpro, ServiceM8 and Xero. It comes to your premises across Melbourne and "
+            "regional Victoria, at fixed prices from A$1,500 plus GST.")
+
 HOME_FAQ = [
 ("faq-what",
  "What does Workshop AI do?",
- """<p>Workshop AI puts AI to work in Australian trade, construction, industrial and logistics businesses. It sets up AI tools such as Claude safely for owners and teams, maps how the business really runs, and builds custom AI agents and automations into the systems the business already uses.</p>
-<p>It's based in Hobsons Bay, Melbourne, works in person across Melbourne and regional Victoria, and has fixed prices from A$1,500.</p>"""),
+ """<p>Workshop AI puts AI to work in Australian trade, construction, industrial and logistics businesses. It sets up AI tools such as Claude safely for owners and teams, maps how the business really runs, and builds custom AI agents into the systems the business already uses: custom agents, not off-the-shelf software.</p>
+<p>It manages the whole implementation, from the first conversation to training your team, so you don't need anyone technical on staff. It's based in Hobsons Bay, Melbourne, comes to your premises across Melbourne and regional Victoria, and has fixed prices from A$1,500 plus GST.</p>"""),
 
 ("faq-agents",
  "Does Workshop AI build custom AI agents, or just give advice?",
- f"""<p>It builds them. Custom builds are AI agents and automations built into the job, file and accounting systems you already run, one defined piece at a time, each with a clear definition of done.</p>
-<p>Each build is quoted as a fixed price before work starts, and most first builds cost {_price('Custom Builds')}. See <a href="/ai-agents/">AI agents</a> for what a bounded agent does and the agents built so far.</p>"""),
+ f"""<p>It builds them. Custom builds are AI agents and automations built into the job, file and accounting systems you already run, one defined piece at a time. They're custom agents made for how your business works, not off-the-shelf software.</p>
+<p>Each build is a fixed price against an agreed spec, with a clear definition of done, quoted before work starts. Most first builds cost {_price('Custom Builds')}. See <a href="/ai-agents/">AI agents</a> for what a bounded agent does and the agents built so far.</p>"""),
 
 ("faq-fit",
  "What kind of business is Workshop AI a good fit for?",
  """<p>Owner-led trade, service, construction, industrial and logistics businesses with roughly 10 to 30 staff, where office admin is growing faster than the team can handle it.</p>
-<p>That includes <a href="/ai-for-hvac/">HVAC and refrigeration</a>, <a href="/ai-for-plumbing/">plumbing and gas</a>, <a href="/ai-for-electrical/">electrical</a>, <a href="/ai-for-roofing-sheetmetal/">roofing and sheetmetal</a>, <a href="/ai-for-construction/">builders</a>, <a href="/ai-for-project-contractors/">commercial project contractors</a> and <a href="/ai-for-logistics/">transport and logistics</a>. You don't need a job management system to start: Xero, Microsoft 365 and spreadsheets are a fine starting point.</p>"""),
+<p>That includes <a href="/ai-for-hvac/">HVAC and refrigeration</a>, <a href="/ai-for-plumbing/">plumbing and gas</a>, <a href="/ai-for-electrical/">electrical</a>, <a href="/ai-for-roofing-sheetmetal/">roofing and sheetmetal</a>, <a href="/ai-for-landscaping/">landscaping and garden maintenance</a>, <a href="/ai-for-construction/">builders</a>, <a href="/ai-for-project-contractors/">commercial project contractors</a> and <a href="/ai-for-logistics/">transport and logistics</a>. You don't need a job management system to start: Xero, Microsoft 365 and spreadsheets are a fine starting point.</p>"""),
 
 ("faq-where",
  "Does Workshop AI come to my business, and which areas does it cover?",
- """<p>Yes. Workshop AI works in person across greater Melbourne and regional Victoria, including Melbourne's east and south-east and regional centres such as Ballarat.</p>
+ """<p>Yes. Workshop AI comes to your premises across greater Melbourne and regional Victoria, including Melbourne's east and south-east and regional centres such as Ballarat. Seeing how the office and the yard really run is part of the job.</p>
 <p>It's based in Hobsons Bay in Melbourne's west, and works remotely with businesses anywhere in Australia.</p>"""),
 
 ("faq-software",
  "Which software does Workshop AI work with?",
  f"""<p>The systems trade businesses already run, including {", ".join(_SYSTEMS[:-1])} and {_SYSTEMS[-1]}. Builds connect to your existing job, accounting and email systems rather than replacing them.</p>
-<p>Plain guides: <a href="/simpro-ai/">Simpro</a>, <a href="/servicem8-ai/">ServiceM8</a>, <a href="/aroflo-ai/">AroFlo</a>, <a href="/tradify-ai/">Tradify</a>, <a href="/xero-ai/">Xero</a> and <a href="/microsoft-365-ai/">Microsoft 365</a>.</p>"""),
+<p>Plain guides: <a href="/simpro-ai/">Simpro</a>, <a href="/servicem8-ai/">ServiceM8</a>, <a href="/aroflo-ai/">AroFlo</a>, <a href="/tradify-ai/">Tradify</a>, <a href="/xero-ai/">Xero</a> and <a href="/microsoft-365-ai/">Microsoft 365</a>. The <a href="/ai-connectors-trade-software/">connector register</a> shows which trade software connects to ChatGPT and Claude today.</p>"""),
 
 ("faq-cost",
  "How much does Workshop AI cost?",
  f"""<p>Fixed prices, agreed before work starts. Claude for Owners is {_price('Claude for Owners')}, Claude for Business {_price('Claude for Business')} and Discovery {_price('Discovery')}. Custom builds are quoted per build, and most first builds cost {_price('Custom Builds')}.</p>
-<p>All prices are in Australian dollars and exclude GST.</p>"""),
+<p>All prices are in Australian dollars and exclude GST. <a href="/ai-implementation-cost/">What AI implementation costs</a> explains what drives the price of a build and the running costs to plan for.</p>"""),
+
+("faq-who-does-work",
+ "Will I deal directly with the people doing the work?",
+ f"""<p>Yes. Workshop AI is a small Melbourne team. Justin Watts, the director, runs the first chat, and you deal directly with the people scoping and building your work, with no account managers in between.</p>"""),
 
 ("faq-support", _QA["ongoing-support"][0], _QA["ongoing-support"][1]),
 

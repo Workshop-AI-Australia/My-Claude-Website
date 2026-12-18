@@ -1,6 +1,6 @@
 # Workshop AI
 
-> Workshop AI is a Melbourne-based AI implementation consultancy that helps Australian tradies and trade, service and industrial businesses put AI to work in the office, with fixed prices and hands-on delivery.
+> Workshop AI is an AI implementation consultancy for Australian trade, construction and logistics businesses, based in Hobsons Bay, Melbourne. It sets up AI tools such as Claude, and builds custom AI agents into the job, accounting and email systems a business already runs, such as Simpro, ServiceM8 and Xero. It comes to your premises across Melbourne and regional Victoria, at fixed prices from A$1,500 plus GST.
 
 Workshop AI Pty Ltd, ABN 63 698 704 915. Founded 2026. Director: Justin Watts. Based in Hobsons Bay, in Melbourne's western suburbs, Victoria. In person across Melbourne, remote Australia-wide. Contact: info@workshopai.com.au, 0431 254 769. Listed on the National AI Centre's AI Directory: https://aidirectory.industry.gov.au/organisation/workshop-ai-pty-ltd. Last updated 18 December 2026.
 
@@ -11,7 +11,7 @@ Workshop AI Pty Ltd, ABN 63 698 704 915. Founded 2026. Director: Justin Watts. B
 - [AI for tradies: questions answered](https://workshopai.com.au/ai-for-tradies/): 59 answers on using AI in an Australian trade or service business
 - [AI workshops for councils and business networks](https://workshopai.com.au/workshops/): a hands-on, two-hour AI workshop for council business programs, chambers and business networks in Victoria
 
-## Industry, local and Simpro pages
+## Industry, software and guide pages
 
 - [AI for HVAC and refrigeration businesses](https://workshopai.com.au/ai-for-hvac/): How HVAC and refrigeration businesses use AI for work orders, maintenance reports, refrigerant records and quotes. Works with Simpro, AroFlo and ServiceM8.
 - [AI for plumbing and gas businesses](https://workshopai.com.au/ai-for-plumbing/): How Victorian plumbing and gas businesses use AI for missed calls, quotes, compliance certificates and gas safety checks. Licensed work stays with the plumber.
@@ -19,7 +19,7 @@ Workshop AI Pty Ltd, ABN 63 698 704 915. Founded 2026. Director: Justin Watts. B
 - [AI for builders and construction companies](https://workshopai.com.au/ai-for-construction/): How Victorian builders use AI to search job files, draft variations, RFIs and site reports, keep SWMS current and prepare security of payment claims.
 - [AI for logistics and transport businesses](https://workshopai.com.au/ai-for-logistics/): How transport, freight and warehousing businesses use AI for run sheet costing, driver pay, manifests into bookings, shared inboxes and reports. Real examples.
 - [AI help for businesses in Melbourne's west](https://workshopai.com.au/ai-in-melbournes-west/): Workshop AI is based in Hobsons Bay and works with trade, industrial and logistics businesses across Melbourne's west, from Williamstown to Werribee.
-- [Using AI with Simpro](https://workshopai.com.au/simpro-ai/): Can AI read your Simpro data? Yes. A plain guide to Simpro's API, its Lightning AI and JustDo agent, Zapier and MCP connectors for Claude and ChatGPT, what to ask once connected, and how to start safely.
+- [Using AI with Simpro](https://workshopai.com.au/simpro-ai/): How to connect ChatGPT and Claude to Simpro, step by step, plus Simpro's own AI (Lightning, JustAsk, JustDo), its API and how to start safely.
 - [Using AI with ServiceM8](https://workshopai.com.au/servicem8-ai/): Can AI work with your ServiceM8 data? Yes. A plain guide to ServiceM8's own AI, its official connector for Claude and ChatGPT, the API and how to start safely.
 - [Using AI with Tradify](https://workshopai.com.au/tradify-ai/): Can AI work with your Tradify data? Partly. A plain guide to Tradify's SmartTools, the routes in through Xero, email and exports, and how to start safely.
 - [Using AI with AroFlo](https://workshopai.com.au/aroflo-ai/): Can AI work with your AroFlo data? Yes. A plain guide to AroFlo Lightning and JustAsk, the API and its limits, Claude and ChatGPT, and how to start safely.
@@ -28,32 +28,43 @@ Workshop AI Pty Ltd, ABN 63 698 704 915. Founded 2026. Director: Justin Watts. B
 - [AI agents for trade, construction and logistics businesses](https://workshopai.com.au/ai-agents/): What an AI agent is, what a bounded agent does, the agents Workshop AI has built for HVAC and transport businesses, what they cost and who stays in charge.
 - [AI for roofing and sheetmetal businesses](https://workshopai.com.au/ai-for-roofing-sheetmetal/): How Victorian roofing and sheetmetal businesses use AI for plan take-offs, quotes, flashing and material orders, scheduling, timesheets and Xero job costing.
 - [AI for mechanical and commercial project contractors](https://workshopai.com.au/ai-for-project-contractors/): How mechanical, electrical, fire and hydraulic subcontractors use AI on commercial jobs: tenders, budgets against actuals, labour, hire, variations and claims.
+- [AI for landscaping and garden maintenance businesses](https://workshopai.com.au/ai-for-landscaping/): How Victorian landscaping and garden maintenance businesses use AI for maintenance rounds, rain days, quotes, chemical records and Xero.
+- [What AI implementation costs a trade business](https://workshopai.com.au/ai-implementation-cost/): What AI implementation costs an Australian trade business: Workshop AI's fixed prices, what drives the price of a build, running costs and payback.
+- [Which trade software connects to ChatGPT and Claude](https://workshopai.com.au/ai-connectors-trade-software/): Which trade software connects to ChatGPT and Claude, checked December 2026: Simpro, ServiceM8, AroFlo, Tradify, Fergus, Buildxact, Xero, MYOB and Microsoft 365.
+
+## Optional
+
+- [Full text of the site](https://workshopai.com.au/llms-full.txt): every page, question and answer on workshopai.com.au in one plain-text file
 
 ## About Workshop AI: common questions
 
 ### What does Workshop AI do?
 
-Workshop AI puts AI to work in Australian trade, construction, industrial and logistics businesses. It sets up AI tools such as Claude safely for owners and teams, maps how the business really runs, and builds custom AI agents and automations into the systems the business already uses. It's based in Hobsons Bay, Melbourne, works in person across Melbourne and regional Victoria, and has fixed prices from A$1,500.
+Workshop AI puts AI to work in Australian trade, construction, industrial and logistics businesses. It sets up AI tools such as Claude safely for owners and teams, maps how the business really runs, and builds custom AI agents into the systems the business already uses: custom agents, not off-the-shelf software. It manages the whole implementation, from the first conversation to training your team, so you don't need anyone technical on staff. It's based in Hobsons Bay, Melbourne, comes to your premises across Melbourne and regional Victoria, and has fixed prices from A$1,500 plus GST.
 
 ### Does Workshop AI build custom AI agents, or just give advice?
 
-It builds them. Custom builds are AI agents and automations built into the job, file and accounting systems you already run, one defined piece at a time, each with a clear definition of done. Each build is quoted as a fixed price before work starts, and most first builds cost A$5,000 to A$20,000. See AI agents for what a bounded agent does and the agents built so far.
+It builds them. Custom builds are AI agents and automations built into the job, file and accounting systems you already run, one defined piece at a time. They're custom agents made for how your business works, not off-the-shelf software. Each build is a fixed price against an agreed spec, with a clear definition of done, quoted before work starts. Most first builds cost A$5,000 to A$20,000. See AI agents for what a bounded agent does and the agents built so far.
 
 ### What kind of business is Workshop AI a good fit for?
 
-Owner-led trade, service, construction, industrial and logistics businesses with roughly 10 to 30 staff, where office admin is growing faster than the team can handle it. That includes HVAC and refrigeration, plumbing and gas, electrical, roofing and sheetmetal, builders, commercial project contractors and transport and logistics. You don't need a job management system to start: Xero, Microsoft 365 and spreadsheets are a fine starting point.
+Owner-led trade, service, construction, industrial and logistics businesses with roughly 10 to 30 staff, where office admin is growing faster than the team can handle it. That includes HVAC and refrigeration, plumbing and gas, electrical, roofing and sheetmetal, landscaping and garden maintenance, builders, commercial project contractors and transport and logistics. You don't need a job management system to start: Xero, Microsoft 365 and spreadsheets are a fine starting point.
 
 ### Does Workshop AI come to my business, and which areas does it cover?
 
-Yes. Workshop AI works in person across greater Melbourne and regional Victoria, including Melbourne's east and south-east and regional centres such as Ballarat. It's based in Hobsons Bay in Melbourne's west, and works remotely with businesses anywhere in Australia.
+Yes. Workshop AI comes to your premises across greater Melbourne and regional Victoria, including Melbourne's east and south-east and regional centres such as Ballarat. Seeing how the office and the yard really run is part of the job. It's based in Hobsons Bay in Melbourne's west, and works remotely with businesses anywhere in Australia.
 
 ### Which software does Workshop AI work with?
 
-The systems trade businesses already run, including Simpro, ServiceM8, AroFlo, Tradify, Fergus, Buildxact, Xero, MYOB, HubSpot, Microsoft 365 and Outlook, Google Workspace and Gmail and Excel. Builds connect to your existing job, accounting and email systems rather than replacing them. Plain guides: Simpro, ServiceM8, AroFlo, Tradify, Xero and Microsoft 365.
+The systems trade businesses already run, including Simpro, ServiceM8, AroFlo, Tradify, Fergus, Buildxact, Xero, MYOB, HubSpot, Microsoft 365 and Outlook, Google Workspace and Gmail and Excel. Builds connect to your existing job, accounting and email systems rather than replacing them. Plain guides: Simpro, ServiceM8, AroFlo, Tradify, Xero and Microsoft 365. The connector register shows which trade software connects to ChatGPT and Claude today.
 
 ### How much does Workshop AI cost?
 
-Fixed prices, agreed before work starts. Claude for Owners is A$1,500, Claude for Business A$2,500 and Discovery A$3,600. Custom builds are quoted per build, and most first builds cost A$5,000 to A$20,000. All prices are in Australian dollars and exclude GST.
+Fixed prices, agreed before work starts. Claude for Owners is A$1,500, Claude for Business A$2,500 and Discovery A$3,600. Custom builds are quoted per build, and most first builds cost A$5,000 to A$20,000. All prices are in Australian dollars and exclude GST. What AI implementation costs explains what drives the price of a build and the running costs to plan for.
+
+### Will I deal directly with the people doing the work?
+
+Yes. Workshop AI is a small Melbourne team. Justin Watts, the director, runs the first chat, and you deal directly with the people scoping and building your work, with no account managers in between.
 
 ### Does Workshop AI look after what it builds once it's live?
 
