@@ -3,34 +3,55 @@
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
+# Search indexes that AI answers are built on. ChatGPT search and Copilot
+# draw on Bing's index.
+User-agent: Bingbot
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# OpenAI: search index, live fetches when a person asks, and training
 User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: GPTBot
 Allow: /
 
+# Anthropic
 User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: Claude-User
 Allow: /
 
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: Perplexity-User
 Allow: /
 
+# Others
 User-agent: Google-Extended
 Allow: /
 
 User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
 Allow: /
 
 Sitemap: https://workshopai.com.au/sitemap.xml

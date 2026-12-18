@@ -9,6 +9,8 @@
  * - never on /for/, /floor-ready/, /proposals/ or /privacy/
  * - never during a visit that landed with utm_medium=email (council and partner emails link to
  *   the homepage and /workshops/, and those readers are judging a workshop; added 30 Nov 2026)
+ * - never during a visit sent by an AI assistant such as ChatGPT, Perplexity or Claude: those visitors
+ *   arrive warm, so nothing gets in the way of booking (added 18 Dec 2026; ai-visit.js sets the flag)
  * GA4 events (30 Nov 2026): popup_view when it shows, newsletter_form_start on the first click into
  * Substack's email box. The signup itself happens inside Substack's frame, which tells this page
  * nothing, so count signups in Substack. Preview mode sends no events.
@@ -43,7 +45,7 @@
     try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* storage blocked */ }
   }
   if (mode === 'reset') {
-    try { localStorage.removeItem(KEY); sessionStorage.removeItem(PV_KEY); sessionStorage.removeItem(EMAIL_KEY); } catch (e) { /* ignore */ }
+    try { localStorage.removeItem(KEY); sessionStorage.removeItem(PV_KEY); sessionStorage.removeItem(EMAIL_KEY); sessionStorage.removeItem('wai_ai_visit'); sessionStorage.removeItem('wai_ai_bar_closed'); } catch (e) { /* ignore */ }
   }
 
   var preview = mode === 'preview';
@@ -69,6 +71,11 @@
     else fromEmail = sessionStorage.getItem(EMAIL_KEY) === '1';
   } catch (e) { /* storage blocked: the tag on this page still counts */ }
   if (!preview && fromEmail) return;
+
+  // Sent by an AI assistant: no popup for the whole visit. ai-visit.js loads first and sets the flag.
+  var fromAi = !!window.__waiAiVisit;
+  try { if (!fromAi) fromAi = !!sessionStorage.getItem('wai_ai_visit'); } catch (e) { /* storage blocked */ }
+  if (!preview && fromAi) return;
 
   var pv = 0;
   try { pv = (parseInt(sessionStorage.getItem(PV_KEY), 10) || 0) + 1; sessionStorage.setItem(PV_KEY, pv); } catch (e) { pv = 1; }

@@ -1,0 +1,1895 @@
+# Workshop AI: full text of workshopai.com.au
+
+> Workshop AI is an AI implementation consultancy for Australian trade, construction and logistics businesses, based in Hobsons Bay, Melbourne. It sets up AI tools such as Claude, and builds custom AI agents into the job, accounting and email systems a business already runs, such as Simpro, ServiceM8 and Xero. It comes to your premises across Melbourne and regional Victoria, at fixed prices from A$1,500 plus GST.
+
+Workshop AI Pty Ltd, ABN 63 698 704 915. Founded 2026. Director: Justin Watts. Based in Hobsons Bay, in Melbourne's western suburbs, Victoria, postcode 3025. Contact: info@workshopai.com.au, 0431 254 769, or book a free 30-minute chat at https://calendar.app.google/vLCXuaZViuscaWe96. Listed on the National AI Centre's AI Directory: https://aidirectory.industry.gov.au/organisation/workshop-ai-pty-ltd. Generated from the site on 18 December 2026.
+
+## Workshop AI: common questions
+
+### What does Workshop AI do?
+
+Workshop AI puts AI to work in Australian trade, construction, industrial and logistics businesses. It sets up AI tools such as Claude safely for owners and teams, maps how the business really runs, and builds custom AI agents into the systems the business already uses: custom agents, not off-the-shelf software.
+
+It manages the whole implementation, from the first conversation to training your team, so you don't need anyone technical on staff. It's based in Hobsons Bay, Melbourne, comes to your premises across Melbourne and regional Victoria, and has fixed prices from A$1,500 plus GST.
+
+### Does Workshop AI build custom AI agents, or just give advice?
+
+It builds them. Custom builds are AI agents and automations built into the job, file and accounting systems you already run, one defined piece at a time. They're custom agents made for how your business works, not off-the-shelf software.
+
+Each build is a fixed price against an agreed spec, with a clear definition of done, quoted before work starts. Most first builds cost A$5,000 to A$20,000. See [AI agents](https://workshopai.com.au/ai-agents/) for what a bounded agent does and the agents built so far.
+
+### What kind of business is Workshop AI a good fit for?
+
+Owner-led trade, service, construction, industrial and logistics businesses with roughly 10 to 30 staff, where office admin is growing faster than the team can handle it.
+
+That includes [HVAC and refrigeration](https://workshopai.com.au/ai-for-hvac/), [plumbing and gas](https://workshopai.com.au/ai-for-plumbing/), [electrical](https://workshopai.com.au/ai-for-electrical/), [roofing and sheetmetal](https://workshopai.com.au/ai-for-roofing-sheetmetal/), [landscaping and garden maintenance](https://workshopai.com.au/ai-for-landscaping/), [builders](https://workshopai.com.au/ai-for-construction/), [commercial project contractors](https://workshopai.com.au/ai-for-project-contractors/) and [transport and logistics](https://workshopai.com.au/ai-for-logistics/). You don't need a job management system to start: Xero, Microsoft 365 and spreadsheets are a fine starting point.
+
+### Does Workshop AI come to my business, and which areas does it cover?
+
+Yes. Workshop AI comes to your premises across greater Melbourne and regional Victoria, including Melbourne's east and south-east and regional centres such as Ballarat. Seeing how the office and the yard really run is part of the job.
+
+It's based in Hobsons Bay in Melbourne's west, and works remotely with businesses anywhere in Australia.
+
+### Which software does Workshop AI work with?
+
+The systems trade businesses already run, including Simpro, ServiceM8, AroFlo, Tradify, Fergus, Buildxact, Xero, MYOB, HubSpot, Microsoft 365 and Outlook, Google Workspace and Gmail and Excel. Builds connect to your existing job, accounting and email systems rather than replacing them.
+
+Plain guides: [Simpro](https://workshopai.com.au/simpro-ai/), [ServiceM8](https://workshopai.com.au/servicem8-ai/), [AroFlo](https://workshopai.com.au/aroflo-ai/), [Tradify](https://workshopai.com.au/tradify-ai/), [Xero](https://workshopai.com.au/xero-ai/) and [Microsoft 365](https://workshopai.com.au/microsoft-365-ai/). The [connector register](https://workshopai.com.au/ai-connectors-trade-software/) shows which trade software connects to ChatGPT and Claude today.
+
+### How much does Workshop AI cost?
+
+Fixed prices, agreed before work starts. Claude for Owners is A$1,500, Claude for Business A$2,500 and Discovery A$3,600. Custom builds are quoted per build, and most first builds cost A$5,000 to A$20,000.
+
+All prices are in Australian dollars and exclude GST. [What AI implementation costs](https://workshopai.com.au/ai-implementation-cost/) explains what drives the price of a build and the running costs to plan for.
+
+### Will I deal directly with the people doing the work?
+
+Yes. Workshop AI is a small Melbourne team. Justin Watts, the director, runs the first chat, and you deal directly with the people scoping and building your work, with no account managers in between.
+
+### Does Workshop AI look after what it builds once it's live?
+
+Yes, if you want us to. Once a build is handed over and your team is trained, you can run it yourselves, or we can stay on to support it, fix things when your other software changes, and build the next piece.
+
+Support is optional and quoted separately. There's no lock-in, and nothing we build depends on a subscription to us.
+
+### How does working with Workshop AI start?
+
+With a free 30-minute chat, in person across Melbourne and regional Victoria, or by video. We talk through how the business runs and tell you which of the five levels you're really on.
+
+If there's a fit, we pick one real problem and fix it end to end before anything bigger is on the table. No lock-in. [Book a time](https://calendar.app.google/vLCXuaZViuscaWe96), email [info@workshopai.com.au](mailto:info@workshopai.com.au) or call Justin on [0431 254 769](tel:+61431254769).
+
+### Is Workshop AI a registered Australian business?
+
+Yes. Workshop AI is Workshop AI Pty Ltd, an Australian private company, ABN [63 698 704 915](https://abr.business.gov.au/ABN/View?abn=63698704915), founded in 2026 in Melbourne. Justin Watts is a director.
+
+It's listed on [the National AI Centre's AI Directory](https://aidirectory.industry.gov.au/organisation/workshop-ai-pty-ltd).
+
+### Is Workshop AI connected to workshop.ai or other businesses with similar names?
+
+No. Workshop AI at workshopai.com.au is an independent Melbourne consultancy. It isn't connected to workshop.ai or to other businesses and apps with similar names.
+
+### Does Workshop AI sell its own software?
+
+No. Workshop AI builds on tools such as Claude and connects them to the systems a business already runs. It doesn't sell its own software platform, and nothing it builds depends on a subscription to Workshop AI.
+
+### Who runs Workshop AI?
+
+Justin Watts is a Director of Workshop AI. He helps trades and small businesses work smarter, finding where AI can take the manual grind off people's plates (the quotes, the double entry, the same questions answered over and over) and freeing them up for higher-value, more meaningful work. He has spent more than 15 years building the systems that growing businesses run on, and the last few applying AI across them, in property tech, finance, health and social enterprise. Whatever the industry or the technology, his approach stays the same: audit how things work now, find the manual steps, design something better, and build it.
+
+### How do I contact Workshop AI?
+
+Email [info@workshopai.com.au](mailto:info@workshopai.com.au), call 0431 254 769, or [book a free 30-minute chat](https://calendar.app.google/vLCXuaZViuscaWe96).
+
+## Services and prices (AUD, excluding GST)
+
+- Claude for Owners: A$1,500. Once off, two one-on-one video sessions. AI set up on the owner's desk first: Claude connected to files, email and calendar, a company-wide Claude Project with the business's context, and a one-page guide to using it safely with client information. Credited in full if the business goes further within 60 days.
+- Claude for Business: A$2,500. Once off, set up and running within a week. The team on Claude properly: set up for nominated staff, connected to everyday tools, a shared company-wide Claude Project, AI standards and governance, a team intro session and a follow-up two weeks later. Credited in full towards Discovery within 60 days.
+- Discovery: A$3,600. Once off, four stages over about a month. A complete picture of how the business really works before any tool is recommended: AI standards and governance, a written AI use policy, a systems audit and confidential team survey, a workflow map, a scored AI Opportunity Map, and a findings report with a recommended pathway.
+- Custom Builds: A$5,000 to A$20,000. Most first builds, quoted as a fixed price before work starts. Custom AI agents and automations built into the job, file and accounting systems the business already runs, one defined piece at a time with a clear definition of done. Each build is quoted as a fixed price before work starts. No lock-in.
+- Document Standard: A$2,000 as an add-on, A$2,750 on its own. Once off, two weeks. Up to four client-facing documents (quotes, reports, letters) built into Claude in the business's own format, wording and branding, with two rounds of revisions. A$2,000 as an add-on or A$2,750 on its own; A$4,000 for Claude for Business and Document Standard booked together.
+
+## The five levels
+
+1. Configure: The right tools in place, used safely and the same way by everyone.
+2. Connect: The tools join up with the software the business already runs, so the business comes out of people's heads into one picture.
+3. Know: The business gains one place to ask about its own goals and performance, and starts getting direction, not just reports.
+4. Act: Bounded AI agents take defined work off people's plates, each doing one job, on rails.
+5. Learn: The system learns from its own record and keeps everything below it working as the business changes.
+
+---
+
+## AI for HVAC and refrigeration businesses
+
+URL: https://workshopai.com.au/ai-for-hvac/  
+Last reviewed: 18 December 2026
+
+In an HVAC business, AI earns its keep in the office: turning emailed work orders into jobs, writing up maintenance reports for commercial clients, keeping refrigerant and cooling tower records in order, and drafting quotes from technicians' notes. Here's where it fits, where it doesn't, and what we built for a Melbourne commercial air conditioning business.
+
+### Five office jobs AI handles well in HVAC
+
+- Work orders. Facility managers, builders and agents send work orders by email in every format: PDFs, portal notifications, a line in the body of an email. AI reads each one, pulls out the site, asset, fault, priority and order number, and sets up the job for a person to check.
+
+- Planned maintenance. Commercial maintenance contracts mean recurring visits across many sites. AI can check the schedule against what each contract promises, flag sites that are overdue, and draft service reports from technicians' notes, readings and photos.
+
+- Customer reporting. Facility managers want regular reports on their plant: what was serviced, readings taken, faults found and what you recommend replacing. AI can produce them from live job data, in your branding, every month.
+
+- Quotes from service notes. A technician's note such as "condenser fan motor seized, unit 3" becomes a clear quote description with your standard inclusions, exclusions and terms. Prices come from your own price book, and a person checks every quote before it goes out.
+
+- Breakdown peaks. When the weather turns, breakdown calls and emails spike. AI can sort the inbox and after-hours messages into breakdowns, routine service and quote requests, so urgent jobs reach a person first.
+
+### What AI can prepare, and what stays with you
+
+HVAC carries more record-keeping than most trades. AI is good at keeping those records complete and on time. It can't hold the licence or make the safety call.
+
+#### Refrigerant records
+
+A business that buys, stores or disposes of refrigerant needs a Refrigerant Trading Authorisation from the [Australian Refrigeration Council](https://arctick.org/information/faqs/rta/). The [authorisation conditions](https://www.arctick.org/business-authorisation/conditions-of-authorisation/) require records of refrigerant bought, recovered, sold and disposed of, equipment checks and maintenance, the technicians who handled your refrigerant and cylinder test dates, supplied within 14 days if ARC asks. Your authorisation number also has to appear on documents such as quotes and invoices.
+
+AI can compile those records from job and stock data each quarter and flag the gaps, such as a job that used refrigerant with no recovery recorded, or a cylinder due for testing. The authorisation holder stays responsible for them.
+
+#### Cooling towers
+
+In Victoria, cooling towers fall under the Public Health and Wellbeing Regulations 2019. According to the [Department of Health](https://health.vic.gov.au/water/section-4-cooling-tower-risk-management-plans-legal-responsibilities), each system needs a risk management plan that is reviewed and independently audited every year, monthly inspections and colony count tests, and Legionella testing every three months, with action required when results exceed set levels.
+
+If you look after cooling towers for clients, AI can track every test due date, read lab results as they arrive, flag any result above an action level the moment it lands, and draft the records for the responsible person to check. The response to a failed test belongs to people, following the site's risk management plan.
+
+#### Essential safety measures and compliance certificates
+
+Owners of buildings other than houses must prepare an annual essential safety measures report, and the [Building and Plumbing Commission](https://www.bpc.vic.gov.au/resource-hub/safety-guides/essential-safety-measures) says an agent such as the maintenance contractor can complete it. Air handling systems used for smoke control and mechanical ventilation with a cooling tower are on the list. AI can assemble your maintenance records into the format each owner needs.
+
+Mechanical services and refrigerated air-conditioning are [plumbing classes in Victoria](https://www.bpc.vic.gov.au/plumbers/plumber-classes-and-categories), so [compliance certificate rules](https://www.bpc.vic.gov.au/plumbers/delivering-safe-and-compliant-plumbing/compliance-certificates) apply: any job over $750 including materials, labour and GST, and any cooling tower work regardless of value. AI can flag which completed jobs need one and pre-fill it. Only the licensed practitioner can issue and lodge it.
+
+### Mattick Air, Melbourne
+
+Mattick Air is a Melbourne commercial air conditioning business. Work orders arrived by email all day in a dozen different formats, and every one was read by a person and retyped into the job system by hand.
+
+Workshop AI built an agent that reads every work order and lands the job ready to go, with a person staying on the trigger. Workshop AI has also built branded monthly reports for Mattick Air's own customers, produced from live Simpro data.
+
+### Works with the HVAC software you already run
+
+Simpro, AroFlo, ServiceM8, Fergus, Tradify and Ascora all sell versions of their job management software to Australian HVAC businesses, several with refrigerant logging and maintenance planning built in. AI doesn't replace them. It reads from them, writes to them where that's safe, and connects them to your email and accounts.
+
+Running Simpro? See [using AI with Simpro](https://workshopai.com.au/simpro-ai/), including what Simpro's own AI does and doesn't cover. There are also guides for [ServiceM8](https://workshopai.com.au/servicem8-ai/), [AroFlo](https://workshopai.com.au/aroflo-ai/) and [Tradify](https://workshopai.com.au/tradify-ai/).
+
+### Questions
+
+#### Can AI read work orders from facility management portals as well as email?
+
+Usually, yes. Most portals send an email or PDF for each new work order, and AI reads those the same way it reads any other email. Where a portal offers an export or API, AI can read from that directly.
+
+Start with a person confirming each job before it's created. Once the extraction is reliable, the person moves to checking exceptions only.
+
+#### Can AI keep our refrigerant records for ARC?
+
+It can do the compiling. AI can pull refrigerant use, recovery and disposal from job and stock records each quarter and flag missing entries, so the records the [authorisation conditions](https://www.arctick.org/business-authorisation/conditions-of-authorisation/) require are ready if ARC asks for them within 14 days.
+
+The authorisation holder is still responsible for the records being accurate, so someone should check each quarter's figures before they're filed.
+
+#### Can AI write our maintenance and service reports?
+
+Yes, as drafts. AI turns a technician's notes, readings and photos into a consistent report in your format, and can roll individual visits into a monthly report for each commercial client.
+
+The technician or a supervisor should check anything that records a fault, a reading or a recommendation before it goes to the client.
+
+#### Should AI decide what to do about a failed cooling tower test?
+
+No. AI should flag the result immediately and start the response steps from the site's risk management plan, but the decisions belong to the people responsible under Victoria's [cooling tower rules](https://health.vic.gov.au/water/section-4-cooling-tower-risk-management-plans-legal-responsibilities).
+
+Where AI earns its keep is cutting the risk of a result sitting unread in an inbox or a test date slipping past.
+
+#### What does it cost to start using AI in an HVAC business?
+
+Workshop AI's Claude for Owners starts at A$1,500 and Claude for Business at A$2,500, both fixed price. Custom builds, such as a work order agent connected to your job system, are scoped and quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+
+---
+
+## AI for plumbing and gas businesses
+
+URL: https://workshopai.com.au/ai-for-plumbing/  
+Last reviewed: 18 December 2026
+
+For plumbing and gas businesses, AI helps most with the calls you can't answer, the quotes you write at night, and the certificates and test reports that pile up after the job. Licensed work and sign-offs stay with the licensed plumber.
+
+### Five office jobs AI handles well in plumbing
+
+- Missed and after-hours calls. An AI assistant can take the caller's name, address, the problem and how urgent it is, then send it to whoever is on call. Burst pipes and suspected gas leaks are set up to go straight to a person.
+
+- Quotes from photos and voice notes. A photo of a failed hot water unit or a voice memo from a blocked drain becomes a clear quote description with your standard inclusions and exclusions. Prices come from your price book, checked by a person.
+
+- Rental gas safety checks. Victorian rental providers must have a [gas safety check every two years](https://www.consumer.vic.gov.au/housing/renting/repairs-alterations-safety-and-pets/gas-electrical-and-water-safety-standards/rental-providers-gas-and-electrical-safety) by a gasfitter licensed or registered for Type A appliance servicing. For plumbers who do this work, AI can manage the cycle: due dates, booking access with tenants and property managers, and sending the report.
+
+- Backflow testing. Testable backflow devices at the meter must be [tested every 12 months](https://yvw.com.au/help-advice/backflow-prevention/testing-and-reporting), with results reported on the water corporation's form, and a failed device must be repaired and retested within [20 business days](https://southeastwater.com.au/content/dam/web/building-and-development/builders-and-plumbers/Backflow%20Test%20Report%20Form.pdf). AI can track due dates, pre-fill the forms from test data and flag failures so the retest is booked.
+
+- Chasing quotes. Hot water and drainage quotes often go quiet while the customer shops around. AI drafts follow-ups in your voice and keeps a list of who needs a call, so fewer quotes stall for want of a reminder.
+
+### What AI can do, and what stays with the licence holder
+
+In Victoria, a [compliance certificate](https://www.bpc.vic.gov.au/plumbers/delivering-safe-and-compliant-plumbing/compliance-certificates) is required for any plumbing job over $750, counting materials, labour and GST. It's required regardless of value for Type A gas appliance installation, relocation or replacement, fuel conversions, consumer gas piping, below-ground sanitary drains and cooling tower work.
+
+Only a licensed plumber can issue one. The customer must get it within five days of the work being completed, and it must be lodged with the Building and Plumbing Commission within five days, through VBA360. Certificates bought from 22 September 2025 expire 12 months after purchase.
+
+That's a lot of five-day deadlines. AI can check every completed job against the rules, list the certificates due each day, pre-fill them from the job record, chase technicians for missing details, and flag unused certificates before they expire. The licensed plumber reviews, signs and lodges. More complex Type B gas work needs [Energy Safe Victoria](https://www.energysafe.vic.gov.au/about-us/our-organisation/working-others/victorian-building-authority)'s acceptance before gas is supplied, and AI can assemble the paperwork for that too.
+
+### Gas hot water questions are coming
+
+The Victorian Government says that from 1 March 2027, gas water heaters in existing homes will need to be [replaced with electric ones at the end of their life](https://www.energy.vic.gov.au/households/electric-and-efficiency-standards-for-buildings), with some exemptions. Customers will ask what that means for them.
+
+AI can help you answer consistently: drafting clear quote options for electric replacements, a short explainer in your own words, and replies to the questions you hear every week. Check the current rules and rebates before anything goes out, because the details and exemptions are set by government and can change.
+
+### A compliance certificate tracker
+
+Every completed job is checked overnight against the certificate rules. Each morning the office gets a short list: certificates due, with the deadline, a pre-filled draft for each, and any job missing details the plumber needs to supply.
+
+It's narrow, it uses data you already have, and it reduces a deadline risk. Once it works, the same pattern extends to backflow due dates and rental gas safety checks.
+
+### Works with the plumbing software you already run
+
+Simpro, ServiceM8, Fergus, Tradify, AroFlo and Ascora all sell to Australian plumbing businesses. Simpro and ServiceM8 both advertise compliance certificates in the app, and Simpro includes backflow testing in its maintenance planning. AI works alongside them rather than replacing them. If you run Simpro, see [using AI with Simpro](https://workshopai.com.au/simpro-ai/). There are also guides for [ServiceM8](https://workshopai.com.au/servicem8-ai/), [AroFlo](https://workshopai.com.au/aroflo-ai/) and [Tradify](https://workshopai.com.au/tradify-ai/).
+
+### Questions
+
+#### Can an AI receptionist handle emergency plumbing calls?
+
+It can take the details and route the call, but emergencies should reach a person straight away. Set it up so a burst pipe, flooding or a suspected gas leak is put through or escalated immediately, never queued.
+
+Tell callers they're speaking with an AI assistant. The [OAIC](https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products) recommends clearly identifying public-facing AI tools as AI.
+
+#### Can AI fill in a plumbing compliance certificate?
+
+It can pre-fill one from the job record and check nothing is missing, which is most of the typing. The licensed plumber must check, issue and lodge it, within the [five-day timeframes](https://www.bpc.vic.gov.au/plumbers/delivering-safe-and-compliant-plumbing/compliance-certificates).
+
+#### Can AI help with backflow test reports?
+
+Yes. AI can keep the register of devices and due dates, pre-fill each water corporation's form from the tester's results, and flag any failed device so the repair and retest happen within the [20 business days](https://southeastwater.com.au/content/dam/web/building-and-development/builders-and-plumbers/Backflow%20Test%20Report%20Form.pdf) allowed. The tester and the licensed plumber still sign.
+
+#### How should we handle customers asking about replacing gas hot water?
+
+Give them a consistent, accurate answer. AI can draft your quote options and a plain-English explainer, but check it against the [government's current rules](https://www.energy.vic.gov.au/households/electric-and-efficiency-standards-for-buildings) and rebate information before sending, and update it when they change.
+
+#### What does it cost to start using AI in a plumbing business?
+
+Workshop AI's Claude for Owners starts at A$1,500 and Claude for Business at A$2,500, both fixed price. Custom builds, such as a certificate tracker connected to your job system, are scoped and quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+
+---
+
+## AI for electrical contractors
+
+URL: https://workshopai.com.au/ai-for-electrical/  
+Last reviewed: 18 December 2026
+
+Electrical contractors spend their office hours on quotes, builder emails and variations, progress claims, and Certificates of Electrical Safety with legal deadlines. AI can draft and track all of it. Testing, certification and sign-off stay with the licensed electrician.
+
+### Five office jobs AI handles well for sparkies
+
+- Quotes and scopes. AI reads specifications, scope documents and builder emails, lists inclusions and exclusions, spots items the scope doesn't cover, and drafts the quote letter. Counting fittings from drawings is still best done in estimating software, and prices come from your own rates.
+
+- Builder instructions and variations. Site instructions arrive by email, text and in conversation. AI captures each one against the job, drafts the variation the same day, and keeps a register so less work gets done and never billed.
+
+- Progress claims. As a subcontractor you're usually covered by Victoria's [security of payment laws](https://www.bpc.vic.gov.au/builders/security-of-payment/overview-of-security-of-payment). AI can draft each month's claim from job data with the wording the Act requires, and track when the builder's payment schedule is due.
+
+- Solar and battery paperwork. Jobs under Solar Victoria programs come with [their own requirements](https://www.solar.vic.gov.au/node/72), including installer accreditation and the customer's QR code. AI can run a checklist on every job so missing paperwork is caught before it holds up the rebate.
+
+- Technical questions from your own documents. AI can answer from your procedures, manufacturer instructions and past jobs, pointing to the document it used, so apprentices get an answer without ringing the boss.
+
+### What AI can prepare, and what stays with the electrician
+
+In Victoria a Certificate of Electrical Safety is a legal document recording the electrical work done, and [Energy Safe](https://www.energysafe.vic.gov.au/certificates-electrical-safety/certificates-electrical-safety-consumers) says failing to meet the certificate requirements is a criminal offence. Certificates are completed electronically through [ESVConnect](https://www.energysafe.vic.gov.au/certificates-electrical-safety/esvconnect-certificates-electrical-safety), and work done for profit is certified under a registered electrical contractor.
+
+[Prescribed work](https://www.energysafe.vic.gov.au/certificates-electrical-safety/obligations-and-guidelines/prescribed-and-non-prescribed-work), which includes consumer mains, solar and battery systems, high-voltage work and hazardous areas, must also be inspected by a licensed electrical inspector before it's connected. For non-prescribed work, copies go to the customer and Energy Safe within a month of completion.
+
+AI can list which completed jobs need a certificate, pre-fill the details from the job record, chase the electrician for anything missing, and track every deadline. It must never invent a test result. The licensed electrician enters the results, completes the certificate and submits it.
+
+### Security of payment claims, on time and in the right form
+
+Under Victoria's Security of Payment Act, a [payment claim](https://www.bpc.vic.gov.au/builders/security-of-payment/making-a-payment-claim-under-the-sop-act) must identify the work, state the amount and say it is a payment claim under the Building and Construction Industry Security of Payment Act 2002. Since [15 April 2026](https://www.bpc.vic.gov.au/builders/security-of-payment/changes-to-the-sop-act/changes-to-the-sop-scheme) you can make one claim a month, served from the last day of the month.
+
+If the builder doesn't give a [payment schedule](https://www.bpc.vic.gov.au/builders/security-of-payment/responding-to-a-payment-claim-under-the-sop-act) within 10 business days, they become liable for the full amount claimed. That makes on-time, correctly worded claims worth real money. AI can draft them from your job data each month and remind you when a schedule is overdue. This is general information, not legal advice.
+
+### A variations and claims register
+
+Every builder email and site instruction is read into one register against the right job. Variations are drafted the same day for you to approve, and at the end of the month the register becomes a draft payment claim with the required wording.
+
+It's narrow, it uses information you already receive, and it cuts the chance of work slipping through unbilled. Once it's working, the same register can track which jobs still need a Certificate of Electrical Safety.
+
+### Works with the software electricians already run
+
+[Simpro](https://www.simprogroup.com/company/about-us) was started in 2002 by an electrical business owner and a software engineering student, and it still sells to electrical contractors, as do AroFlo, Fergus, ServiceM8 and Tradify. AI works with these systems rather than replacing them. If you run Simpro, see [using AI with Simpro](https://workshopai.com.au/simpro-ai/). There are also guides for [ServiceM8](https://workshopai.com.au/servicem8-ai/), [AroFlo](https://workshopai.com.au/aroflo-ai/) and [Tradify](https://workshopai.com.au/tradify-ai/).
+
+### Questions
+
+#### Can AI fill in a Certificate of Electrical Safety?
+
+It can pre-fill the job details and check for gaps, but the licensed electrician must enter the test results, complete it and submit it through [ESVConnect](https://www.energysafe.vic.gov.au/certificates-electrical-safety/esvconnect-certificates-electrical-safety). AI should never generate test results.
+
+#### Can AI quote from electrical drawings?
+
+Partly. AI is good at reading specifications and scope documents, finding gaps and drafting the quote. Counting symbols on drawings is more reliable in estimating software built for takeoffs. Combine the two, and price from your own rates.
+
+#### Can AI write our progress claims to builders?
+
+Yes, as drafts. AI can build each month's claim from job data and include the wording the [Act requires](https://www.bpc.vic.gov.au/builders/security-of-payment/making-a-payment-claim-under-the-sop-act), so claims go out on time and in the right form. Check each claim before it's served. This is general information, not legal advice.
+
+#### Can AI answer technical questions about the Wiring Rules?
+
+Use it carefully. AI tools can be wrong on clause-level detail. Point AI at your own procedures and the manufacturer documents you hold, have it show where each answer came from, and check the standard itself for anything that matters.
+
+#### What does it cost to start using AI in an electrical business?
+
+Workshop AI's Claude for Owners starts at A$1,500 and Claude for Business at A$2,500, both fixed price. Custom builds, such as a variations and claims register connected to your job system, are scoped and quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+
+---
+
+## AI for builders and construction companies
+
+URL: https://workshopai.com.au/ai-for-construction/  
+Last reviewed: 18 December 2026
+
+For builders and construction companies, AI is best at the document load: finding what was agreed across job folders, drafting variations, RFIs and site reports, keeping SWMS current, and getting payment claims and schedules out on time. Site decisions, prices and sign-offs stay with your people.
+
+### Five document jobs AI handles well in construction
+
+- Finding what was agreed. Drawings, RFIs, variations, contracts and emails sit across folders and inboxes. AI can answer "what did we agree about the window change on that job?" and point to the document it came from.
+
+- Variations. For domestic work in Victoria, a variation generally has to be [agreed in writing](https://consumer.vic.gov.au/licensing-and-registration/builders-and-tradespeople/checklists/working-with-your-building-client) on a variation notice, with the new price and completion date, before the work is done. AI drafts the notice from site notes, and a register shows which variations are still waiting on a price or a signature before anyone starts.
+
+- Payment claims and schedules. Whether you're claiming or receiving claims, the [security of payment](https://www.bpc.vic.gov.au/builders/security-of-payment/overview-of-security-of-payment) timeframes are tight. AI can draft claims in the required form and list every claim you've received with the date its payment schedule is due.
+
+- Site diaries, RFIs and defects. A supervisor's voice note and photos become a diary entry, an RFI or a defect item, filed against the job. Defect lists are tracked to close-out, which often decides when you get paid.
+
+- Tenders. AI reads tender documents for scope gaps, special conditions, insurance requirements and deadlines, so they're in front of you when you price.
+
+### Variations, payment claims and SWMS
+
+#### Security of payment
+
+Victoria's security of payment scheme covers most construction contracts, including subcontracts, but not a builder's contract with a home owner. A [payment claim](https://www.bpc.vic.gov.au/builders/security-of-payment/making-a-payment-claim-under-the-sop-act) must identify the work, state the amount and say it's made under the Building and Construction Industry Security of Payment Act 2002. Since [15 April 2026](https://www.bpc.vic.gov.au/builders/security-of-payment/changes-to-the-sop-act/changes-to-the-sop-scheme), claims are monthly, served from the last day of the month, and can be made for up to six months after practical completion.
+
+If you receive a claim, a [payment schedule](https://www.bpc.vic.gov.au/builders/security-of-payment/responding-to-a-payment-claim-under-the-sop-act) is due within 10 business days, or you become liable for the full amount. An AI register of incoming claims with their deadlines is cheap insurance.
+
+#### Domestic building contracts
+
+Changes to Victoria's domestic building contract laws, including a single variation process, were [passed in 2025](https://www.consumer.vic.gov.au/latest-news/new-domestic-building-contract-laws-passed-in-victoria), with the start date set by the government. AI-drafted templates are easy to update when the rules change, provided someone owns that job. Check Consumer Affairs Victoria for when the new rules apply.
+
+#### SWMS
+
+Under Victoria's OHS Regulations, a Safe Work Method Statement must be prepared [before high-risk construction work starts](https://worksafe.vic.gov.au/safe-work-method-statements-swms), such as work with a risk of falling more than two metres, trenches deeper than 1.5 metres, demolition or work involving asbestos. It must be kept for the duration of the work and reviewed when the work changes or after an incident.
+
+AI can draft a SWMS from your templates and the job details, and flag when a change on site means one needs reviewing. The hazard assessment, and the consultation with the workers involved, stay with your people.
+
+This is general information, not legal advice.
+
+### Ask the job
+
+Pick one live project. Give AI read-only access to its folders and the project inbox. Your supervisors and office team can then ask questions in plain English, such as "what's outstanding from the last site meeting?" or "which variations aren't signed yet?", and get answers that link to the source document.
+
+It works best when job files are organised consistently, and setting that up is often half the value. Once one project works, the same setup rolls out to the next.
+
+### Works with the construction software you already run
+
+Software sold to Australian builders includes Buildxact, Databuild and Procore, and Simpro is built for trade contractors. Buildxact covers estimating, variations and invoicing for residential builders, and Procore is aimed at head contractors and subcontractors. AI connects these to your email, folders and accounts rather than replacing them.
+
+### Questions
+
+#### Can AI write a variation notice?
+
+It can draft one from site notes in seconds, with the description, price and change to the completion date. For domestic work the variation generally has to be [agreed in writing before the work is done](https://consumer.vic.gov.au/licensing-and-registration/builders-and-tradespeople/checklists/working-with-your-building-client), so the builder checks the draft and the owner signs it first.
+
+#### Can AI prepare our security of payment claims?
+
+Yes, as drafts. AI can prepare each month's claim from your job data with the [required wording](https://www.bpc.vic.gov.au/builders/security-of-payment/making-a-payment-claim-under-the-sop-act) and keep a register of claims you receive, with the 10-business-day deadline for each payment schedule. Check every claim and schedule before it's served. This is general information, not legal advice.
+
+#### Can AI keep our SWMS up to date when the work changes?
+
+It can flag when it should happen. If site notes or a variation show the work has changed, AI can mark the affected SWMS for review and draft the changes. [WorkSafe Victoria](https://worksafe.vic.gov.au/safe-work-method-statements-swms) requires a SWMS to be reviewed when the work changes, and the review itself needs the people who know the site.
+
+#### Can AI find things across our job folders and emails?
+
+Yes, and it's often the biggest win for builders. With read-only access to a project's folders and inbox, AI can answer questions and link to the drawing, RFI or email the answer came from. It works much better when files are named and filed consistently.
+
+#### What does it cost to start using AI in a construction business?
+
+Workshop AI's Claude for Owners starts at A$1,500 and Claude for Business at A$2,500, both fixed price. Discovery, which maps how the business really runs before anything is built, is A$3,600. Custom builds are scoped and quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+
+---
+
+## AI for logistics and transport businesses
+
+URL: https://workshopai.com.au/ai-for-logistics/  
+Last reviewed: 18 December 2026
+
+In transport and logistics, AI is strongest on the paperwork and messages around the freight: costing run sheets and working out driver and subcontractor pay, turning emailed manifests into bookings and bills, keeping a shared inbox under control, and getting reports out of systems that won't send them on their own. Routing and dispatch decisions are better left to dedicated software and your people.
+
+### What we've built for transport businesses
+
+- Run sheets into driver and subcontractor pay. For a container transport and warehousing business in Melbourne's west, driver run sheets are costed each week against the business's own rate card and rules. Subcontractor pay is worked out, jobs that don't fit a rule are listed on a review page for a person, and the bills are prepared for the accounting system. The rules are the business's own, written down with the person who used to hold them in their head.
+
+- Manifests into bookings and bills. For a Melbourne distribution business, customer manifests arrive by email in each customer's own layout. Each is read, priced by pallet and carton from that customer's rates, and turned into billing lines and a customer email. Anything that can't be checked against the manifest is held for a person.
+
+- A shared inbox with an owner for every email. A transport inbox handled by several people needs a record of who picked up what. An end-of-day sweep lists what is still unanswered, so nothing waits overnight unnoticed.
+
+These are bounded agents: one job each, with a person approving anything that pays someone or goes to a customer. See [how we build agents](https://workshopai.com.au/ai-agents/).
+
+### Five more office jobs AI handles well in logistics
+
+- Bookings from email. Booking requests arrive as emails, spreadsheets and PDFs. AI reads them, sets up the booking in your transport management system for a person to confirm, and asks the customer for anything missing.
+
+- Proof of delivery against invoices. AI checks that every delivered job has a POD attached and that the invoice matches what was delivered, then lists the exceptions for a person to chase.
+
+- Surcharges. Waiting time, detention, tail lifts, futile pick-ups and redeliveries are [common freight surcharges](https://cario.com.au/resources/hidden-freight-costs-where-to-look), and they're easy to miss. AI can read driver notes and POD comments and flag jobs where a surcharge should have been billed.
+
+- Customer updates. Same-day changes, delays and failed deliveries mean a stream of messages. AI drafts them from the job status in your tone, and a person sends or approves.
+
+- Reporting. Late and failed deliveries by customer, lane and reason, written up in plain English each week rather than assembled by hand.
+
+### Records AI can keep in order
+
+The Heavy Vehicle National Law [applies in Victoria](https://ntc.gov.au/laws-and-regulations/heavy-vehicle-national-law), and the amended law [started on 1 August 2026](https://www.nhvr.gov.au/law-policies/heavy-vehicle-national-law-and-regulations), including updated fatigue rules and simpler work diary record-keeping. Under Chain of Responsibility, parties such as employers, operators, schedulers, consignors, loaders and unloaders each have a [primary duty](https://www.nhvr.gov.au/safety-accreditation-compliance/chain-of-responsibility/regulatory-advice/the-primary-duty) to ensure the safety of their transport activities so far as is reasonably practicable. That duty can't be handed to anyone else, including software.
+
+What AI can do is keep the records behind it complete. Fatigue records, such as work diaries for work 100 kilometres or more from base and local records such as daily run sheets, must be [kept for three years](https://www.nhvr.gov.au/safety-accreditation-compliance/fatigue-management/record-keeping-requirements), and the NHVR expects all work records to be [truthful, factual and complete](https://www.nhvr.gov.au/safety-accreditation-compliance/chain-of-responsibility/regulatory-advice/providing-false-or-misleading-information-to-the-nhvr). AI can check run sheets and records for gaps and inconsistencies every day and list them for a person to resolve.
+
+For dangerous goods, the [ADG Code applies in Victoria](https://ablis.business.gov.au/service/vic/australian-code-for-the-transport-of-dangerous-goods-by-road-and-rail-adg-code-/24496) under regulations administered by WorkSafe Victoria. AI can check transport documents against your checklist before the load leaves. It doesn't replace your dangerous goods training or your responsibility.
+
+This is general information, not legal advice.
+
+### Container transport and warehousing
+
+Container carriers work to terminal time slots, free-time windows and empty returns, with penalties when a slot is missed or a box sits too long. Much of that work still runs on people watching screens and inboxes at night and on weekends.
+
+AI is useful around the booking systems: reading delivery requests and notes, checking which containers are ready, preparing the next day's slot plan for a person to book, and sending the end-of-shift report. For a 3PL, the same approach covers receipts, orders and storage charges that arrive as emails and spreadsheets.
+
+### Cost one week of run sheets
+
+Take one past week of run sheets and your rate card. Write the pay and charge rules down with the person who knows them, have AI cost the week, and compare the result with what was actually paid and billed.
+
+It uses data you already have, the answer is in dollars, and the differences show you where the rules are unclear. Finding unbilled surcharges, such as waiting time and futile pick-ups, works the same way.
+
+### Works with the transport software you already run
+
+Systems sold to Australian transport and logistics businesses include CartonCloud, MachShip, Transvirtual, FreightTracker and Teletrac Navman, usually alongside Xero or MYOB for accounts and Microsoft 365 for email. AI reads from and writes to these where they allow it, and connects them to the inboxes where the work actually arrives.
+
+Many transport systems are older and have no open way in. That doesn't stop the work. Where there's no connection, we use the reports, exports and emails the system already produces, and keep everything inside your own Microsoft 365 or Google account.
+
+Based in the west? Workshop AI is in Hobsons Bay, next to the western freight precincts. See [AI help in Melbourne's west](https://workshopai.com.au/ai-in-melbournes-west/).
+
+### Questions
+
+#### Can AI cost driver run sheets and work out subcontractor pay?
+
+Yes. This is work we've built. The pay and charge rules are written down with the person who knows them, each run sheet is costed against those rules, and anything that doesn't fit is listed for a person to review before anyone is paid. Start with one past week and compare the result with what was actually paid.
+
+#### Our transport system has no API. Can AI still help?
+
+Usually, yes. AI can work from the reports and exports your system already produces and from the emails it sends, and can schedule reports the system won't schedule itself. It's slower to set up than a direct connection, and it needs checks that tell you when a report fails to arrive.
+
+#### Can AI manage a shared transport inbox?
+
+It can keep it accountable. AI can sort incoming email by type, show who has picked up what, and list anything still unanswered at the end of the day. Replies that commit the business, such as prices or delivery times, should still be written or approved by a person.
+
+#### Can AI plan our routes?
+
+That's usually a job for dedicated routing and dispatch software, which is built for it. AI is more useful around it: reading bookings in, updating customers, checking PODs and reporting on what went wrong.
+
+#### Can AI read booking emails into our transport management system?
+
+If your system has an API or an import, usually yes. AI reads the email or attachment, builds the booking and a person confirms it. Start with one customer's bookings, measure the accuracy, then widen it.
+
+#### Can AI help with Chain of Responsibility?
+
+It can help with the records, not the duty. AI can check fatigue records and run sheets for gaps, keep documents complete and flag inconsistencies, but the [primary duty](https://www.nhvr.gov.au/safety-accreditation-compliance/chain-of-responsibility/regulatory-advice/the-primary-duty) stays with each party in the chain and can't be delegated.
+
+#### Can AI find surcharges we forgot to bill?
+
+Yes, and it's a good first project. AI compares driver notes and POD comments with invoices and lists jobs where waiting time, tail lifts, futile pick-ups or redeliveries were recorded but not charged.
+
+#### What does it cost to start using AI in a logistics business?
+
+Workshop AI's Claude for Owners starts at A$1,500 and Claude for Business at A$2,500, both fixed price. Custom builds, such as run sheet costing or a manifest reader connected to your systems, are scoped and quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+
+---
+
+## AI help for businesses in Melbourne's west
+
+URL: https://workshopai.com.au/ai-in-melbournes-west/  
+Last reviewed: 18 December 2026
+
+Workshop AI is based in Hobsons Bay. We work with trade, industrial and logistics businesses, and meet in person anywhere across Melbourne's west, from Williamstown, Newport and Altona to Brooklyn, Derrimut, Laverton North, Truganina, Sunshine, Footscray and Werribee.
+
+### A region built on trades, making things and moving freight
+
+The west's economy looks different from the rest of Melbourne, and so does its office work.
+
+- Hobsons Bay alone has [8,709 local businesses and about 47,000 local jobs](https://economy.id.com.au/hobsons-bay). Its largest employers are [construction, manufacturing, and transport, postal and warehousing](https://economy.id.com.au/hobsons-bay/employment-by-industry), and transport, postal and warehousing employs about 11 per cent of local workers, more than twice the Victorian share.
+
+- The Western Industrial Precinct is [one of Melbourne's largest state-significant industrial precincts](https://www.planning.vic.gov.au/__data/assets/pdf_file/0033/637836/western_chapter04_productivity.pdf) and a centre for logistics, with major precincts at Derrimut, Brooklyn and Altona North, and Truganina emerging.
+
+- The [Port of Melbourne](https://www.portofmelbourne.com/?p=9119) handles more than a third of Australia's container trade, and the [West Gate Tunnel](https://www.premier.vic.gov.au/west-gate-tunnel-now-open), open since December 2025, has changed how trucks reach it.
+
+That means a lot of businesses whose office runs on work orders, job sheets, compliance records, bookings and PODs. That's the work AI is good at.
+
+### Hands-on, in person, close by
+
+Being local matters for this kind of work. The first conversation can be at your place, with the people who do the admin, or by video. Once we're working together, we sit with the office team, watch how a job moves from the first email to the final invoice, and find the steps that eat the hours.
+
+From there, the work depends on the business:
+
+- Trades: [HVAC and refrigeration](https://workshopai.com.au/ai-for-hvac/), [plumbing and gas](https://workshopai.com.au/ai-for-plumbing/), [electrical](https://workshopai.com.au/ai-for-electrical/) and [construction](https://workshopai.com.au/ai-for-construction/).
+
+- Freight and warehousing: [logistics and transport](https://workshopai.com.au/ai-for-logistics/).
+
+- Manufacturers and wholesalers: quotes from specifications, purchase orders, supplier documents and quality records.
+
+### Suburbs across the west
+
+Hobsons Bay | Williamstown, Newport, Spotswood, South Kingsville, Altona, Altona North, Altona Meadows, Seaholme, and parts of Laverton and Brooklyn
+
+Wyndham | Laverton North, Truganina (shared with Melton), Point Cook, Hoppers Crossing and Werribee
+
+Brimbank | Sunshine, Derrimut, Deer Park and Ardeer
+
+Maribyrnong | Footscray, Yarraville, Seddon, West Footscray and Braybrook
+
+We also visit businesses anywhere else around Melbourne, and work remotely anywhere in Australia.
+
+### Free and low-cost support in the west
+
+- Digital Solutions. The Australian Government's [Digital Solutions program](https://business.gov.au/expertise-and-advice/digital-solutions-australian-small-business-advisory-services), delivered in Victoria by Melbourne Innovation Centre, offers businesses with fewer than 20 staff free workshops and up to five hours of low-cost one-to-one advice, including on AI.
+
+- Council business programs. Hobsons Bay City Council runs [business workshops and events](https://www.hobsonsbaybusiness.com.au/Do-Business/Workshops-and-Events), which have included an introduction to AI for business. Wyndham City offers [free IGNITE mentoring](https://www.wyndham.vic.gov.au/node/23919) for local businesses.
+
+- LeadWest. [LeadWest](https://leadwest.com.au) is the alliance of Brimbank, Hobsons Bay, Maribyrnong, Melton and Wyndham councils working on the region's economy.
+
+If one of these is the right first step for you, we'll say so.
+
+### Questions
+
+#### Is there an AI consultant near Altona or Williamstown?
+
+Yes. Workshop AI is based in Hobsons Bay, close to Altona, Williamstown, Newport and the western industrial areas, and works with trade, industrial and logistics businesses across Melbourne's west.
+
+#### Do you visit businesses in person?
+
+Yes. We visit businesses anywhere around Melbourne, and the west is home ground. We can meet on site, with the people who do the admin, or by video.
+
+#### Is there free or low-cost AI help for small businesses in the west?
+
+Some. The [Digital Solutions program](https://business.gov.au/expertise-and-advice/digital-solutions-australian-small-business-advisory-services) offers businesses with fewer than 20 staff free workshops and up to five hours of low-cost advice, delivered in Victoria by Melbourne Innovation Centre. Local councils, including [Hobsons Bay](https://www.hobsonsbaybusiness.com.au/Do-Business/Workshops-and-Events), also run business workshops.
+
+#### What kinds of businesses in the west does Workshop AI work with?
+
+Trade, construction, industrial and logistics businesses, typically with about 10 to 30 staff, where the office work is growing faster than the team can keep up with: work orders, quotes, compliance records, bookings and invoices.
+
+
+---
+
+## Using AI with Simpro
+
+URL: https://workshopai.com.au/simpro-ai/  
+Last reviewed: 18 December 2026
+
+Yes, AI can work with your Simpro data. Simpro has an open API, its own AI in the Lightning platform, and third-party connectors that let tools such as Claude and ChatGPT read it, and sometimes write to it. The right route depends on what you want to ask, what you want automated and what you want to spend. Here's a plain guide from a Melbourne team that has built on Simpro.
+
+### How to connect ChatGPT to Simpro
+
+ChatGPT connects to Simpro through an MCP server, the standard way AI assistants use other software. Simpro doesn't offer an official Simpro MCP server yet, so you use a third-party connector that signs in to your Simpro build and gives ChatGPT a web address to talk to. Choose the connector first, because it decides what ChatGPT can see and change: [Tugger gives AI read-only access](https://tuggerapp.com/Blogs/Blog/how-to-connect-simpro-to-ai) to a synced copy of your data, which suits questions and reports, while the Simpro actions [Zapier MCP](https://zapier.com/mcp/simpro) lists mostly create records, such as service jobs, quotes and customers.
+
+#### In ChatGPT
+
+- Set up the connector and copy its MCP server URL.
+
+- Check your plan. [OpenAI lists developer mode](https://developers.openai.com/api/docs/guides/developer-mode) for Plus, Pro, Business, Enterprise and Education accounts on the web. In a Business, Enterprise or Edu workspace, [only an admin or owner](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt) can turn it on.
+
+- In ChatGPT's settings, open Apps and choose Create. Paste the MCP server URL, pick how it signs in, click Scan Tools, then Create.
+
+- Start a new chat, choose the app from the tools menu or mention it by name, and ask a read-only question first.
+
+- Check each change before you confirm it. ChatGPT asks for confirmation based on the app's permissions.
+
+#### In Claude
+
+- Set up the same connector and copy its MCP server URL.
+
+- [Custom connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) work on every Claude plan, including one on the Free plan. On Team and Enterprise, an Owner adds the connector in Organization settings, then each person connects with their own login.
+
+- On your own plan, go to Customize, then Connectors, and click Add custom connector.
+
+- Paste the MCP server URL, choose the sign-in settings, click Add, then Connect.
+
+- Ask a read-only question first, such as which jobs are sitting in Complete but not yet invoiced.
+
+Give the connector its own Simpro credentials, start read-only and keep a person approving anything it creates. Each Zapier MCP tool call uses two tasks from your [Zapier plan](https://zapier.com/mcp/simpro), so check your usage in the first few weeks.
+
+### How AI connects to Simpro
+
+#### 1. Simpro's own AI
+
+Simpro launched [Lightning](https://www.simprogroup.com/company/press/simpro-group-unveils-lightning) in May 2026, describing it as an AI-native operating platform. Its AI, called Cooper, comes with four agents (FieldReady, JobReady, JobScribe and JobBrief), and [JustAsk](https://www.simprogroup.com/lightning) answers plain-English questions about things like technician margins, overdue invoices and customer history. A [July 2026 release](https://www.simprogroup.com/company/press/simpro-group-announces-rain) added an AI scheduler and expanded JustAsk. At launch, Lightning was priced as an extra 15 per cent on existing contracts, rising to 25 per cent after 31 May 2026.
+
+In November 2026 Simpro added [JustDo](https://www.simprogroup.com/features/justdo), an AI office agent inside Simpro Lightning. You type or say what needs doing, or attach an email, photo, PDF or spreadsheet, and it prepares the job, customer or quote for your team to review and approve. Nothing is saved until someone approves it, and it [works within each user's existing permissions](https://www.simprogroup.com/resources/webinars/justdo-anz). Early Access opened on 9 November 2026, with general access rolling out after that, and [IT Brief reports](https://itbrief.com.au/story/simpro-launches-justdo-ai-agent-for-trade-businesses) it runs on credits.
+
+Good for: questions and tasks inside Simpro, with nothing to connect. Limit: it works inside Simpro. JustDo can read an email you hand it, but Simpro's AI doesn't watch your inbox, your accounts or your shared drive.
+
+#### 2. Ready-made connectors
+
+[Zapier](https://zapier.com/apps/simpro/integrations) connects to Simpro with triggers such as new or updated jobs and quotes, and actions such as creating a service job or quote, and [Simpro charges nothing](https://www.simprogroup.com/partners/integration-partners/zapier) for the Zapier connection. Several services also offer MCP connectors, the standard way AI assistants such as Claude and ChatGPT use other software: [Zapier MCP](https://zapier.com/mcp/simpro), [viaSocket](https://viasocket.com/mcp/simpro) and [Tugger](https://marketplace.simprogroup.com/apps/tugger), which is listed on the Simpro Marketplace and [gives AI read-only access](https://tuggerapp.com/Blogs/Blog/how-to-connect-simpro-to-ai) to a synced copy of your data.
+
+Good for: quick wins and simple automations. Limit: you're bound by what each connector exposes, and some connect with write access by default.
+
+#### 3. A custom build on the API
+
+Simpro's [REST API](https://developer.simprogroup.com/apidoc/) can view, create and modify records across customers, sites, jobs, cost centres, recurring jobs, quotes, invoices, schedules, stock, purchase orders and assets, and it can send webhooks when a job changes stage. Simpro's [Australian pricing page](https://www.simprogroup.com/au/pricing) lists Open API on the base plan. Simpro doesn't offer one-on-one API support, and points people to its forum or a partner.
+
+Good for: joining Simpro to email, Xero and documents, branded reporting, and agents that do a defined job. Limit: it needs building and looking after.
+
+### Questions worth asking your Simpro data
+
+- "What's sitting in Complete but not yet invoiced, and for how long?" Simpro's [job stages](https://helpguide.simprogroup.com/Content/Service-and-Enterprise/Managing-Existing-Jobs.htm) run Pending, Progress, Complete, Invoiced and Archived, and Complete means the work is done and waiting to be invoiced.
+
+- "Which quotes in Open or Progress haven't been followed up in a fortnight?" ([Quote stages](https://helpguide.simprogroup.com/Content/Service-and-Enterprise/View-Quotes.htm) run Open, Progress, Complete, Approved and Closed or Archived.)
+
+- "Which recurring jobs fall due next month, and which maintenance customers don't have one set up?"
+
+- "Which cost centres on this project are running over?"
+
+- "Draft this month's maintenance report for this customer, in our branding."
+
+### Read-only first, then earn the right to write
+
+- Start read-only. Let AI look before it's allowed to change anything. Add write access one action at a time, with a person approving.
+
+- Treat API keys like master keys. Simpro's [developer documentation](https://developer.simprogroup.com/apidoc/?page=b0d64c044a432c8e0f9f01e0641d5596) describes an API key as a single access token that never expires. Give each integration its own credentials, limit who holds them, and remove them when they're no longer needed.
+
+- Mind the limits. The API returns [at most 250 records per request](https://developer.simprogroup.com/apidoc/?page=07adc9c3c19b7c17e7309e86c22161a2) and [rejects bursts above 10 requests a second](https://developer.simprogroup.com/apidoc/?page=ed8457e003ba0f6197756eca5a61fde9) to one build, so well-built integrations page through data patiently.
+
+- Keep a person on the trigger. Anything sent to a customer, any price and any job created should have a person approving it until the results have earned trust.
+
+### Mattick Air: monthly reports from live Simpro data
+
+Mattick Air is a Melbourne commercial air conditioning business that runs Simpro. Workshop AI built branded monthly reports for Mattick Air's own customers, produced from live Simpro data, and an agent that reads every emailed work order and lands the job ready to go, with a person staying on the trigger.
+
+### Questions
+
+#### Can Claude or ChatGPT connect directly to Simpro?
+
+Yes, through a connector. Third-party MCP connectors from services such as [Zapier](https://zapier.com/mcp/simpro), [viaSocket](https://viasocket.com/mcp/simpro) and [Tugger](https://marketplace.simprogroup.com/apps/tugger) let Claude and ChatGPT read Simpro data, and some can also create or update records. A custom connection built on Simpro's API gives you full control over what the AI can see and do.
+
+#### Do we need Simpro Lightning to use AI?
+
+No. [Lightning](https://www.simprogroup.com/company/press/simpro-group-unveils-lightning) is Simpro's own route, built in and priced as a percentage on top of your contract. Connectors and custom builds work through Simpro's API instead. Many businesses will use both: Simpro's AI inside Simpro, and a connected assistant for work that spans email, accounts and documents.
+
+#### Is there an official Simpro MCP server?
+
+We haven't found one from Simpro itself as of November 2026. The MCP connectors available come from third parties, including independent open-source projects. Check what each one can read and write before you connect it. The steps to connect one are under [How to connect ChatGPT to Simpro](#connect-chatgpt).
+
+#### What is Simpro JustDo?
+
+[JustDo](https://www.simprogroup.com/blog/manual-data-entry-rekeying-jobs-field-service) is Simpro's AI office agent inside Simpro Lightning, introduced in November 2026. Your team tells it what needs doing, or hands it an email, photo or spreadsheet, and it drafts the job, customer or quote for a person to check. It's built for the re-keying work in the office. A connected assistant such as Claude covers the work that spans email, accounts and documents.
+
+#### Can AI create jobs and quotes in Simpro?
+
+Yes. Simpro's own [JustDo](https://www.simprogroup.com/features/justdo) drafts jobs and quotes for a person to approve, and the [API](https://helpguide.simprogroup.com/Content/Service-and-Enterprise/API-FAQs.htm) and connectors such as [Zapier](https://zapier.com/apps/simpro/integrations) can create them too. Start with AI preparing them for a person to approve, and only let it act on its own once you trust the results.
+
+#### What does it cost to connect AI to Simpro?
+
+It depends on the route. Simpro's Lightning is priced as a percentage of your Simpro contract, ready-made connectors charge their own subscriptions or usage fees, and a custom build costs what it takes to build and run. With Workshop AI, custom builds are scoped and quoted as a fixed-price project (most first builds land between A$5,000 and A$20,000), excluding GST.
+
+
+---
+
+## Using AI with ServiceM8
+
+URL: https://workshopai.com.au/servicem8-ai/  
+Last reviewed: 20 November 2026
+
+Yes, AI can work with your ServiceM8 data, and ServiceM8 makes it easier than most. It has AI built in, its own connector that plugs straight into Claude and ChatGPT, and an open API for anything custom. The catch is that the connector can do more than read, including sending messages to your customers, so it needs setting up with care. Here's a plain guide from a Melbourne team that sets up AI for trade businesses.
+
+### How AI connects to ServiceM8
+
+#### 1. ServiceM8's own AI
+
+ServiceM8 has [AI built into the app](https://www.servicem8.com/ai-job-management-software-for-trade-contractors): a writing helper for emails, texts, quotes and invoice descriptions, AI quoting and an AI invoice generator. Its [September 2025 update](https://www.servicem8.com/september-2025-update) added an Office Agent that handles routine admin such as chasing quotes, drafting replies and flagging overdue tasks, with you approving or declining what it suggests. The same update added a Phone Agent that answers business calls, and a Smart Report Helper that builds a custom report from a plain-English description.
+
+Good for: writing, quoting, calls and reports inside ServiceM8, with nothing to connect. Limit: it sees ServiceM8, not your inbox, your accounts or your shared drive.
+
+#### 2. ServiceM8's own connector
+
+ServiceM8 runs its own MCP server, the standard way AI assistants such as Claude and ChatGPT use other software. You [add it as a connector](https://support.servicem8.com/help-center/tips-trick-more/more/how-to-connect-servicem8-to-chatgpt-with-mcp.md) at api.servicem8.com/mcp and sign in to ServiceM8, with no developer needed. It can search clients and jobs, read job details, diary notes and staff availability, and it can also create jobs from templates, schedule them, change job status and send job-linked emails and SMS. Third-party connectors also exist, including [Zapier MCP](https://zapier.com/mcp/servicem8) and [viaSocket](https://viasocket.com/mcp/servicem8).
+
+Good for: asking questions and doing quick jobs from the AI tool you already use. Limit: the same connector can message your customers, so decide what it's allowed to do before you switch it on.
+
+#### 3. A custom build on the API
+
+ServiceM8's [REST API](https://developer.servicem8.com/docs/authentication) uses an API key, created under Settings, then API Keys, for a business's own integrations, and OAuth for add-ons sold to other businesses. It allows [180 requests a minute and 20,000 a day](https://developer.servicem8.com/docs/http-response-codes), so integrations that sync a lot of history need to pace themselves.
+
+Good for: joining ServiceM8 to email, Xero and documents, and agents that run on a schedule rather than waiting to be asked. Limit: it needs building and looking after.
+
+### Questions worth asking your ServiceM8 data
+
+ServiceM8's four [job statuses](https://support.servicem8.com/help-center/desktop/basics/what-does-job-status-mean.md) are Quote, Work Order, Completed and Unsuccessful, and Completed means the work is finished and the job is ready to invoice. The statuses can't be customised, so ServiceM8 uses [queues](https://support.servicem8.com/questions/jobs/use-queues-track-status-jobs.md) for jobs that are waiting on something.
+
+- "Which jobs are Completed but not yet invoiced, and for how long?"
+
+- "Which jobs are still at Quote after a fortnight, and who were they for?"
+
+- "Which jobs have been sitting in a queue the longest, and what are they waiting on?"
+
+- "What did we mark Unsuccessful last quarter, and is there a pattern in why?"
+
+- "Draft a follow-up email for each quote older than 14 days, for me to check before anything is sent."
+
+### Decide what it may do before you connect it
+
+- Know what the connector can change. ServiceM8's [connector](https://support.servicem8.com/help-center/tips-trick-more/more/how-to-connect-servicem8-to-chatgpt-with-mcp.md) can change job status and send emails and SMS to customers. Your AI tool may ask before running these, depending on its settings, so check them before the first real request.
+
+- On business plans, an owner goes first. On Claude's Team and Enterprise plans, an Owner adds ServiceM8 for the organisation before staff can connect their own accounts.
+
+- Treat API keys like master keys. A private integration connects straight to your account with an [API key](https://developer.servicem8.com/docs/authentication). Give each integration its own key, limit who holds them, and remove them when they're no longer needed.
+
+- Mind the limits. Past [180 requests a minute or 20,000 a day](https://developer.servicem8.com/docs/http-response-codes), the API refuses requests, so well-built integrations pace themselves.
+
+- Keep a person on the trigger. Anything sent to a customer, any price and any job created should have a person approving it until the results have earned trust.
+
+### The connection is quick. The set-up is the work.
+
+Adding ServiceM8's connector is quick. The work is in deciding what it may do, writing the instructions your team will use, and joining ServiceM8 to the parts of the business it can't see, such as the inbox, Xero and shared files. Workshop AI sets that up, then builds on the API where the connector stops.
+
+### Questions
+
+#### Can Claude or ChatGPT connect directly to ServiceM8?
+
+Yes. ServiceM8 runs its own [MCP connector](https://support.servicem8.com/help-center/tips-trick-more/more/how-to-connect-servicem8-to-chatgpt-with-mcp.md), which you add to Claude as a custom connector or to ChatGPT, then sign in with your ServiceM8 account. Third-party connectors from [Zapier](https://zapier.com/mcp/servicem8) and [viaSocket](https://viasocket.com/mcp/servicem8) also work.
+
+#### Is there an official ServiceM8 MCP server?
+
+Yes. ServiceM8 hosts its own, and announced it in its [September 2025 update](https://www.servicem8.com/september-2025-update). A separate [developer MCP server](https://developer.servicem8.com/docs/mcp) helps developers who are building ServiceM8 integrations search its API and documentation.
+
+#### Can AI send emails and texts to our customers from ServiceM8?
+
+Yes, which is why it needs care. The official [connector](https://support.servicem8.com/help-center/tips-trick-more/more/how-to-connect-servicem8-to-chatgpt-with-mcp.md) can compose and send job-linked emails and SMS. Start with AI drafting and a person sending, and only let it send on its own once you trust the results.
+
+#### Do we still need ServiceM8's own AI if we connect Claude or ChatGPT?
+
+They do different jobs. ServiceM8's AI works inside ServiceM8, on its screens and its phone line. A connected assistant works across ServiceM8, your email, accounts and documents. Many businesses will use both.
+
+#### What does it cost to connect AI to ServiceM8?
+
+It depends on the route. ServiceM8's own connector needs no developer, though your AI tool's plan has to allow connectors. Third-party connectors charge their own subscriptions or usage fees, and a custom build costs what it takes to build and run. With Workshop AI, setting Claude up for an owner starts at A$1,500, and custom builds are scoped and quoted as a fixed-price project (most first builds land between A$5,000 and A$20,000), excluding GST.
+
+
+---
+
+## Using AI with Tradify
+
+URL: https://workshopai.com.au/tradify-ai/  
+Last reviewed: 20 November 2026
+
+Partly. Tradify has its own AI, called SmartTools, but we haven't found a public API, a Zapier app or an MCP connector for it, so tools such as Claude and ChatGPT can't plug straight in the way they can with some other job software. There are still useful routes in, through your accounting software, your inbox and Tradify's own exports. Here's a plain guide to what works today.
+
+### How AI can work with Tradify today
+
+#### 1. Tradify's own AI: SmartTools
+
+Tradify's [SmartTools](https://tradifyhq.com/au/features/smarttools) are two features. SmartRead pulls the details off a photo of a supplier bill, so costs land on the job without retyping. SmartWrite fixes spelling, grammar and formatting, writes descriptions from quote and invoice line items, and offers a friendly or professional tone.
+
+Good for: costs and customer-facing wording inside Tradify. Limit: they don't answer questions about the business or work across your other systems.
+
+#### 2. Through your accounting software
+
+Tradify connects to [Xero, MYOB, QuickBooks Online and Sage](https://www.tradifyhq.com/blog/connect-quickbooks-with-job-management-software), and its [Xero connection](https://apps.xero.com/collection/apps-101/app/tradify) shares invoices in both directions. Xero publishes an [official MCP server](https://github.com/XeroAPI/xero-mcp-server), the standard way AI assistants such as Claude and ChatGPT use other software, so once invoices reach Xero, AI can read them there.
+
+Good for: money questions, such as who owes what and which invoices are overdue. Limit: Xero doesn't hold your schedule, job notes or quotes still in progress.
+
+#### 3. Through your inbox
+
+Much of what happens around a Tradify job passes through email: customer enquiries, supplier bills and quote follow-ups. An AI assistant connected to your inbox can sort enquiries, draft replies and pull out bills to snap with SmartRead.
+
+Good for: the admin around Tradify. Limit: someone still enters or checks things in Tradify itself.
+
+#### 4. Through exports
+
+Tradify can [download reports and exports as CSV files](https://help.tradifyhq.com/hc/en-us/sections/47880181274649-Import-Export-and-Download-FAQs). Drop an export into Claude or ChatGPT and ask questions of it.
+
+Good for: monthly reviews and one-off questions. Limit: it's a snapshot, not live, and someone has to run the export.
+
+### Questions worth asking
+
+- Through Xero: "Which invoices are more than 30 days overdue, and who should I call first?"
+
+- From an export: "Which customers have we done the most work for this year, and which have gone quiet?"
+
+- In your inbox: "Which enquiries from this week haven't had a reply yet?"
+
+- In your inbox: "Draft a polite follow-up for each quote I sent more than a fortnight ago, for me to check before anything is sent."
+
+### Keep each system the source of truth for its own data
+
+- Start read-only. Xero's [MCP server](https://github.com/XeroAPI/xero-mcp-server) can create and update invoices and contacts as well as read them. Choose read-only permissions where the connection allows, and add write access one action at a time.
+
+- Watch the Xero sync. Logging back in to Xero from Tradify [re-imports customers, suppliers and price list items](https://help.tradifyhq.com/hc/en-us/articles/360019239014-Integrating-with-Xero), and can overwrite details stored only in Tradify. If AI edits contacts in Xero, those edits can flow back into Tradify.
+
+- Treat exports like customer lists. A CSV export holds customer details. Use AI tools in line with the [OAIC's guidance on commercially available AI products](https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products), and delete files you no longer need.
+
+- Keep a person on the trigger. Anything sent to a customer and any price should have a person approving it until the results have earned trust.
+
+### Questions
+
+#### Can Claude or ChatGPT connect directly to Tradify?
+
+Not directly, as far as we can find in November 2026. We haven't found a public API, a Zapier app or an MCP connector for Tradify. The practical routes are through Xero or another accounting connection, your inbox and CSV exports.
+
+#### Does Tradify have an API?
+
+Not a public one that we've found. Tradify connects to [accounting software](https://www.tradifyhq.com/blog/connect-quickbooks-with-job-management-software) instead. It's part of [The Access Group](https://tradifyhq.com/blog/tradify-joins-access-group), which agreed to acquire it in October 2024. We'll update this page if a public API arrives.
+
+#### What do Tradify's SmartTools do?
+
+Two things. [SmartRead](https://tradifyhq.com/au/features/smarttools) captures costs from a photo of a supplier bill, and SmartWrite writes and tidies customer-facing text, including descriptions built from quote and invoice line items.
+
+#### Should we switch job software to get better AI?
+
+Not for AI alone. Switching job software is a big project, and the routes above cover a lot. If you're already weighing a move for other reasons, add how each option connects to AI to your list. ServiceM8, for example, runs its own connector for Claude and ChatGPT: see [using AI with ServiceM8](https://workshopai.com.au/servicem8-ai/).
+
+#### What does it cost to use AI with Tradify?
+
+SmartTools come with Tradify, so check which of its plans include them. The inbox route needs an AI tool connected to your email. With Workshop AI, setting Claude up for an owner, connected to files, email and calendar, starts at A$1,500, and custom builds are scoped and quoted as a fixed-price project (most first builds land between A$5,000 and A$20,000), excluding GST.
+
+
+---
+
+## Using AI with AroFlo
+
+URL: https://workshopai.com.au/aroflo-ai/  
+Last reviewed: 20 November 2026
+
+Yes, AI can work with your AroFlo data. AroFlo is part of Simpro Group and now shares its AI, called Cooper, through AroFlo Lightning. It also has an open API, though its daily limits shape what you can build on it. Here's a plain guide from a Melbourne team that has built on Simpro Group's software.
+
+### How AI connects to AroFlo
+
+#### 1. AroFlo's own AI: Lightning
+
+AroFlo has been part of [Simpro Group](https://www.simprogroup.com/au/blog/k1-growth-investment) since [November 2021](https://siliconangle.com/2021/11/23/simpro-raises-350m-boost-field-service-management-platform/). In May 2026 Simpro Group launched [Lightning](https://www.simprogroup.com/company/press/simpro-group-unveils-lightning) across its products, including AroFlo Lightning in Australia and New Zealand, with an AI called Cooper at the centre. [JustAsk](https://aroflo.com/lightning) answers plain-English questions about your business, such as [which jobs are running over on labour](https://aroflo.com/blog/aroflo-lightning-ai-field-service-management) or who owes you money.
+
+AroFlo's [pricing page](https://aroflo.com/pricing) lists JustAsk, FieldReady, JobReady, JobScribe and JobBrief among the AI features all plans include. AroFlo also added [AI Rewrite](https://aroflo.com/blog/february-2026-product-updates) in February 2026, which can write an invoice description from the task. Its [RAIN release](https://aroflo.com/rain) lists Smart Import, which brings work orders and quote requests from emails and portals into AroFlo, though AroFlo says the timing may shift. [IT Brief reported](https://itbrief.com.au/story/simpro-launches-justdo-ai-agent-for-trade-businesses) in November 2026 that Simpro Group's JustDo office agent, which drafts jobs and quotes for a person to approve, is rolling out to AroFlo Lightning customers too.
+
+Good for: questions and tasks inside AroFlo, with nothing to connect. Limit: it sees AroFlo, not your inbox, your accounts or your shared drive.
+
+#### 2. Ready-made connectors
+
+AroFlo works with [Zapier](https://zapier.com/templates/details/1b06c7eedde2d2012fdde65e31c3965fbaaa115f813207468c22a8d7e8a6ac21), for example to update a task's details and status from a mobile form. We haven't found an official AroFlo MCP connector for Claude or ChatGPT as of November 2026, though we've seen at least one small community-built one.
+
+Good for: simple automations between AroFlo and other apps. Limit: you're bound by what each connector exposes.
+
+#### 3. A custom build on the API
+
+AroFlo's [API](https://apidocs.aroflo.com/view/metadata/RWgqUe1k) uses HMAC-SHA512 signed requests and returns XML by default, or JSON on request. Its limits are tight: 1 request a second, 60 a minute and 2,000 a day. AroFlo [doesn't offer coding support](https://help.aroflo.com/en_AU/aroflo-api-v30-documentation) for the API, so you'll need a developer or a partner.
+
+Good for: joining AroFlo to email, Xero and documents, branded reporting, and agents that do a defined job. Limit: it needs building around the daily limit, and looking after.
+
+### Questions worth asking your AroFlo data
+
+In AroFlo, jobs are tasks. Setting a task to [Completed](https://help.aroflo.com/office-completing-a-task) means the work is done and it's ready for invoicing or archiving, and the [Completed Tasks list](https://help.aroflo.com/en_AU/office-completed-task-list) shows closed tasks waiting to be invoiced. Quotes carry their own [status and acceptance status](https://help.aroflo.com/x/GY3cAw).
+
+- "Which tasks are Completed but not yet invoiced, and for how long?"
+
+- "Which approved quotes still have no acceptance recorded after a fortnight?"
+
+- "Which work orders came in by email this week that aren't in AroFlo yet?"
+
+- "Which tasks are running over on labour this month?"
+
+- "Draft this month's maintenance summary for this customer, in our branding."
+
+### Read-only first, and design for the daily limit
+
+- Start read-only. Let AI look before it's allowed to change anything. Add write access one action at a time, with a person approving.
+
+- Guard the secret key. Generating a new key means [updating every integration](https://aroflo.helpjuice.com/en_AU/aroflo-api) that uses it, so share it with as few people as possible and keep a record of where it's used.
+
+- Design for 2,000 calls a day. At [2,000 requests a day](https://apidocs.aroflo.com/view/metadata/RWgqUe1k), a build can't ask AroFlo live every time someone has a question. Sync changes on a schedule, work from a copy, and spread large history pulls out.
+
+- Keep a person on the trigger. Anything sent to a customer, any price and any task created should have a person approving it until the results have earned trust.
+
+### Mattick Air, on Simpro
+
+Mattick Air is a Melbourne commercial air conditioning business that runs Simpro, AroFlo's sister product. Workshop AI built branded monthly reports for Mattick Air's own customers from live Simpro data, and an agent that reads every emailed work order and lands the job ready to go, with a person staying on the trigger. AroFlo has its own API, but the same patterns apply.
+
+### Questions
+
+#### Is AroFlo the same as Simpro now?
+
+No. Both belong to Simpro Group, which said at the time of the purchase that [the leadership teams would operate independently](https://www.simprogroup.com/au/blog/k1-growth-investment), and they remain separate products with separate APIs. Since May 2026 they share the same AI layer, [Lightning](https://www.simprogroup.com/company/press/simpro-group-unveils-lightning), and the same AI, Cooper. If you're comparing, see [using AI with Simpro](https://workshopai.com.au/simpro-ai/).
+
+#### Can Claude or ChatGPT connect directly to AroFlo?
+
+Not through an official connector that we've found as of November 2026. A custom connection built on AroFlo's API gives you control over what the AI can see and do, within AroFlo's daily request limit.
+
+#### Do we need AroFlo Lightning to use AI?
+
+No. Lightning is AroFlo's own route, and its [pricing page](https://aroflo.com/pricing) lists JustAsk and several agents among the AI features in all plans. Connectors and custom builds work through the API instead. Many businesses will use both: AroFlo's AI inside AroFlo, and a connected assistant for work that spans email, accounts and documents.
+
+#### Is 2,000 API calls a day enough?
+
+It can be, if the build syncs changes on a schedule and works from a copy rather than calling AroFlo every time someone asks a question. Pulling years of history at once may need spreading over several days. The [limits](https://apidocs.aroflo.com/view/metadata/RWgqUe1k) also cap requests at one a second.
+
+#### What does it cost to connect AI to AroFlo?
+
+It depends on the route. AroFlo lists its Lightning features in its plans, ready-made connectors charge their own subscriptions or usage fees, and a custom build costs what it takes to build and run. With Workshop AI, custom builds are scoped and quoted as a fixed-price project (most first builds land between A$5,000 and A$20,000), excluding GST.
+
+
+---
+
+## Using AI with Xero
+
+URL: https://workshopai.com.au/xero-ai/  
+Last reviewed: 18 December 2026
+
+Yes, AI can work with your Xero data, and Xero now supports it officially. There are three routes: Xero's own assistant inside Xero, a connector that lets Claude or ChatGPT answer questions from your books, and a developer route for custom agents. Which one you need depends on whether you want answers, or work done.
+
+### Three ways AI reaches your Xero data
+
+- JAX, inside Xero. JAX (Just Ask Xero) is [Xero's own AI assistant](https://www.xero.com/us/media-releases/xero-and-anthropic-collaborate/). It works inside Xero on Xero's own tasks.
+
+- The Xero connector for Claude, and the ChatGPT plugin. Xero's integration with Claude [went live in May 2026](https://www.xero.com/us/media-releases/xero-delivers-claude-integration-to-advance-ai-powered-financial-intelligence/), and its [ChatGPT plugin followed in September 2026](https://blog.xero.com/product-updates/claude-for-small-business-chatgpt-ai-integrations-launch/). You [connect Xero from inside Claude](https://central.xero.com/0/article/Connect-Xero-using-the-Xero-connector-in-Claude) and ask questions in plain English. Xero says the Claude connector is [free to add and read-only at launch](https://www.xero.com/my/ai-in-accounting/claude/): it answers questions and can't change your books.
+
+- Xero's MCP server, for custom agents. Xero runs an [official hosted MCP server](https://developer.xero.com/documentation/guides/remote-mcp/overview/), [generally available since October 2026](https://devblog.xero.com/the-xero-remote-mcp-is-now-generally-available-06008f6ab2a7), which lets an AI agent read and write accounting data in an organisation that has approved it, using Xero's normal sign-in and permissions. This is the route for an agent that does work, not just answers.
+
+Products change quickly. Check the linked Xero pages for what each route can do today.
+
+### What a trade business should ask
+
+- Who owes us money, how old is it, and who should we chase this week?
+
+- Which supplier bills are due in the next fortnight, and can we cover them?
+
+- What did we spend on equipment hire last quarter, by supplier and by job?
+
+- Which jobs have costs coded to them but no invoice raised?
+
+- How does this month's wages bill compare with the same month last year?
+
+The answers are only as good as the coding. If bills and wages aren't tracked against jobs, AI can tell you what the business spent, but it can't tell you which job spent it.
+
+### Job costing and profitability from Xero
+
+Most owners we speak with want one thing from their accounts: to see what each job is really costing while it's still running. Xero holds the bills, the payroll and the invoices. The budget usually lives in a spreadsheet or a job system.
+
+A bounded agent can bring the two together every week: read the costs from Xero, compare them with the budget, and report each job's position with the reasons. The figures come from Xero and your budget rules. AI explains them and flags what to check. See [how we build agents](https://workshopai.com.au/ai-agents/) and [AI for project contractors](https://workshopai.com.au/ai-for-project-contractors/).
+
+Getting there usually starts with tidying how costs are coded, using tracking categories or a job reference on every bill. That part isn't glamorous, and nothing else works without it.
+
+### Four rules before you connect your books
+
+- Start read-only. Let AI answer questions for a few weeks before anything is allowed to create or change a record.
+
+- Use business accounts. Connect Xero to a business AI plan under a named person's login, not a shared or personal one.
+
+- Keep a person on payments. AI can prepare a bill run or a batch of invoices. A person approves it.
+
+- Tell your accountant or bookkeeper. They'll want to know what is connected, and they can help fix the coding.
+
+### Questions
+
+#### Can Claude read our Xero data?
+
+Yes. Xero provides a connector for Claude that you [turn on from inside Claude](https://central.xero.com/0/article/Connect-Xero-using-the-Xero-connector-in-Claude), then ask questions about your organisation in plain English. Xero describes it as [read-only at launch](https://www.xero.com/my/ai-in-accounting/claude/), so it can answer but can't change your books.
+
+#### Can ChatGPT read our Xero data?
+
+Yes. Xero's [plugin for ChatGPT went live in September 2026](https://blog.xero.com/product-updates/claude-for-small-business-chatgpt-ai-integrations-launch/), so Xero data can be used inside ChatGPT.
+
+#### Can AI create invoices or bills in Xero?
+
+Through Xero's [official MCP server](https://developer.xero.com/documentation/guides/remote-mcp/overview/), an agent can read and write accounting data in an organisation that has approved it. We'd start any agent on drafts that a person approves, and keep payments with a person.
+
+#### Can AI give us live job costing from Xero?
+
+Yes, if costs are coded to jobs. AI reads bills, payroll and invoices from Xero, compares them with your budgets and reports each job every week. If costs aren't coded to jobs yet, that comes first.
+
+#### Should we use JAX, or connect Xero to Claude?
+
+Both have a place. JAX is built into Xero for Xero's own tasks. Connecting Xero to Claude is useful when the answer needs more than your accounts: your emails, your job folders, your budget sheets and your job system alongside the numbers.
+
+#### What does it cost to set this up?
+
+Workshop AI's Claude for Owners is A$1,500 and Claude for Business is A$2,500, both fixed price, and both include connecting your everyday tools. Custom builds, such as weekly job costing from Xero, are quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+
+---
+
+## Using AI with Microsoft 365 and Outlook
+
+URL: https://workshopai.com.au/microsoft-365-ai/  
+Last reviewed: 18 December 2026
+
+If your business runs on Outlook, Excel and a shared drive, you already have most of what AI needs. You have two main choices: Microsoft's own Copilot inside the Office apps, and an assistant such as Claude connected to your mail and files. Many businesses end up using both, for different jobs.
+
+### Copilot inside Office, or Claude connected to it
+
+- Microsoft 365 Copilot. Copilot is Microsoft's assistant inside Outlook, Word, Excel and Teams. It suits work that starts and ends in those apps, such as summarising a long email thread or drafting a reply. It's licensed per person through your Microsoft plan.
+
+- Claude with the Microsoft 365 connector. Claude's connector lets it [search and work with Outlook email and calendar, OneDrive, SharePoint and Teams](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365), and is available on every Claude plan. It suits work that crosses systems, such as checking an email against a job folder, your accounts and your job system in one go.
+
+We set up whichever fits the job. Data stays inside your own Microsoft 365 account either way.
+
+### How access works with Claude
+
+Each person connects their own work account, and Claude [can reach or change only what that person's Microsoft 365 account can already reach or change](https://claude.com/docs/connectors/microsoft/365-setup). A project manager's Claude sees the project manager's mailbox and folders, not the director's.
+
+For a business, an owner adds the connector in Claude and [a Microsoft administrator approves it](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector). If you have an outside IT provider, they're usually the administrator, so we bring them in at the start.
+
+Reading comes first. [Write tools](https://claude.com/changelog/microsoft-365-connector-write-tools), which let Claude draft and send email, manage calendar events and create or update files, are a separate setting that your administrator chooses to turn on.
+
+### What this does for a trade or logistics office
+
+- Finds things. "What did we agree with the builder about the roof access?" is answered from the email thread and the job folder, with a link to the source.
+
+- Sorts the inbox. Work orders, purchase orders, quote requests and supplier invoices are recognised and filed against the right job.
+
+- Keeps a shared mailbox honest. An end-of-day list of what is still unanswered, and who picked up what.
+
+- Works from Excel. Budget sheets, rate cards and run sheets in Excel can be read, checked and updated by rule, without replacing them.
+
+- Prepares the day. Tomorrow's meetings, the emails that need a reply and the documents behind them, in one summary.
+
+### Tidy folders beat clever tools
+
+AI finds things far more reliably when every job folder is laid out the same way. If your jobs already follow one structure, you're most of the way there. If they don't, agreeing one and applying it to new jobs is the cheapest improvement you can make.
+
+For years of existing files, we build an index agent that refreshes an index of your folders each day, so the assistant goes straight to the right document. See [the agents we've built](https://workshopai.com.au/ai-agents/).
+
+### Questions
+
+#### Can Claude read our Outlook email and files?
+
+Yes. Claude's Microsoft 365 connector [covers Outlook email and calendar, OneDrive, SharePoint and Teams](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365). Each person connects their own work account and Claude sees only what that person can already see.
+
+#### Can Claude send emails from Outlook for us?
+
+Only if your administrator turns on [write tools](https://claude.com/changelog/microsoft-365-connector-write-tools). We leave them off to begin with, then turn on drafting before sending, and keep a person approving anything that goes to a customer.
+
+#### Should we use Copilot or Claude?
+
+Use Copilot for work that lives inside Outlook, Word, Excel and Teams. Use Claude when the job needs your accounts, job system or other tools as well, or when you want an agent built around a specific workflow. They work side by side, and we set up both.
+
+#### Does our IT provider need to be involved?
+
+Yes, briefly. A Microsoft administrator has to [approve the connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) for the business and choose which permissions to allow. We prepare what they need so it takes one short session.
+
+#### Is it safe to connect our mailboxes and files?
+
+It's safe when it's set up deliberately: business plans with data protections, each person signing in as themselves, read access first, and written rules for client information. Every Workshop AI setup includes those.
+
+#### What does it cost to set this up?
+
+Workshop AI's Claude for Business is A$2,500, fixed price, and covers set-up for your team, the Microsoft 365 connection, AI standards and two team sessions. Custom builds on top are quoted as fixed-price projects, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+
+---
+
+## AI agents for trade, construction and logistics businesses
+
+URL: https://workshopai.com.au/ai-agents/  
+Last reviewed: 18 December 2026
+
+An AI agent is software that does a defined job for you, start to finish, using your own systems: reading the work order and setting up the job, costing the run sheets, finding the right file. Workshop AI builds custom agents around how your business already works. We don't sell an off-the-shelf agent, because no two businesses run the same way.
+
+### What an AI agent is, and isn't
+
+A chat assistant such as Claude or ChatGPT answers when you ask. An agent goes a step further: it's given a job, the information it needs and a set of rules, and it does the job without being asked each time. It might run every time an email arrives, at the end of every day or every Monday morning.
+
+An agent isn't a robot employee and it isn't magic. It's only as good as the data it can see and the rules it has been given. An agent pointed at messy data produces confident mess, which is why agents sit at level four of [our five-level path](https://workshopai.com.au/#levels), after the tools are set up and connected.
+
+### Bounded agents: one job, on rails
+
+Every agent we build is a bounded agent. That means three things.
+
+- One job. Each agent does one defined piece of work, with a written definition of done. A second job is a second agent.
+
+- Limited reach. It can read and write only what that job needs. Access starts read-only.
+
+- A person on the trigger. Anything that spends money, changes a price or goes to a customer is approved by a person.
+
+Trust is earned in three steps. First the agent only alerts a person. Then it prepares a draft for a person to approve. Only when the drafts have been right for long enough does it act on its own, and only on the steps you choose.
+
+### Agents we've built
+
+- Work orders into jobs, for Mattick Air. Mattick Air is a Melbourne commercial air conditioning business. Work orders arrived by email all day in a dozen formats and were retyped into the job system by hand. The agent reads every work order and sets the job up ready to go, and a person confirms it. See [AI for HVAC](https://workshopai.com.au/ai-for-hvac/).
+
+- Run sheets into driver pay, for a container transport business. In Melbourne's west, driver run sheets are costed against the business's own rate rules each week, subcontractor pay is worked out, and anything that doesn't fit the rules is listed for a person to review before the bills are raised. See [AI for logistics](https://workshopai.com.au/ai-for-logistics/).
+
+- Manifests into bookings and bills, for a distribution business. Customer manifests arrive by email. Each one is read, priced by pallet and carton from that customer's rates, and turned into billing lines and a customer email. Anything that can't be checked is held for a person.
+
+### What we don't hand to an agent
+
+- Making up numbers. Your rules and your accounting system work out the figures. The agent explains them, flags what looks wrong and suggests what to check.
+
+- Final prices and approvals. An agent can draft a quote from your price book. A person sends it.
+
+- Licensed or safety decisions. Certificates, sign-offs and the response to a failed test belong to the licensed person.
+
+- Jobs nobody can describe. If the team can't explain how the work is done today, an agent won't work it out for them. We map the job first.
+
+### Agents work inside the software you already run
+
+We build on Claude and connect agents to the systems where the work already lives: Xero and MYOB, Microsoft 365 and Outlook, Google Workspace, spreadsheets, and job systems such as [Simpro](https://workshopai.com.au/simpro-ai/), [ServiceM8](https://workshopai.com.au/servicem8-ai/) and [AroFlo](https://workshopai.com.au/aroflo-ai/). Where a system has no way in, we work from the reports, exports and emails it already produces.
+
+### Questions
+
+#### Do you sell ready-made AI agents?
+
+No. Workshop AI builds each agent around one business's own workflow, rules and systems. Ready-made agents suit generic jobs such as answering the phone. The jobs that cost a trade or transport business real money are usually specific to how that business runs, and a generic agent doesn't fit them.
+
+#### How much does a custom AI agent cost?
+
+Each agent is quoted as a fixed price before work starts, against a written definition of done. Most first builds land between A$5,000 and A$20,000, excluding GST. The running cost afterwards is the AI subscription your team already uses plus any hosting, which we set out in the quote.
+
+#### Can an AI agent run without a person checking it?
+
+For some steps, yes, once it has earned it. We start every agent on alerts only, move it to drafts a person approves, and let it act alone only on steps where a mistake is cheap and easy to undo. Money, prices and messages to customers stay with a person.
+
+#### What's the difference between an AI agent and ordinary automation?
+
+Ordinary automation follows fixed steps and breaks when the input changes shape. An agent can read things that arrive in different formats, such as emails, PDFs and photos, and still do the job. Most of what we build is a mix: fixed rules for the calculations, and AI for the reading and writing around them.
+
+#### Which job should our first agent do?
+
+Pick a job that happens every day or every week, follows rules the team can explain, and costs money when it slips. Good first agents read incoming work, check one set of records against another, or chase something that is overdue. We'll tell you in a free chat if your business needs its data connected first.
+
+
+---
+
+## AI for roofing and sheetmetal businesses
+
+URL: https://workshopai.com.au/ai-for-roofing-sheetmetal/  
+Last reviewed: 18 December 2026
+
+A roofing business quotes from plans, orders metal to the millimetre and makes or loses its margin on labour and wastage. AI helps most in the office around that work: drafting take-offs and quotes for an estimator to check, turning a won job into flashing and material orders, and showing what each job is really costing while it's still running.
+
+### Five office jobs AI handles well in roofing and sheetmetal
+
+- Take-offs and quotes. AI reads the roof plan and specification and drafts the take-off: sheet lengths, flashings, gutters, downpipes and fixings. Your estimator checks it against the drawings and prices it from your own rates. Test it on jobs you've already quoted before you trust it on a live one.
+
+- Flashing and material orders. Once a job is won, the same take-off becomes the cutting list for the folder and the order for the supplier, without anyone retyping it. Sketches and site measures sent from a phone can be turned into a clean flashing order for a person to confirm.
+
+- Scheduling and timesheets. Crews, weather and site access change daily. AI can draft tomorrow's run from the job list, send each crew what they need, and collect hours against each job from a text or a voice note.
+
+- Job costing. Hours, supplier invoices in Xero and metal used are compared with what was quoted, job by job, every week, so an overrun shows up while there is still time to act.
+
+- The inbox. Builder emails, plan revisions, purchase orders and variation requests are sorted against the right job, with the changes between plan revisions pointed out.
+
+### Compliance certificates and work at height
+
+In Victoria, roofing (stormwater) is one of the [classes of plumbing work](https://www.bpc.vic.gov.au/plumbers/plumber-classes-and-categories), so the [compliance certificate rules](https://www.bpc.vic.gov.au/plumbers/delivering-safe-and-compliant-plumbing/compliance-certificates) apply to roof plumbing jobs over $750 including materials, labour and GST. AI can flag which finished jobs need a certificate and pre-fill the details. Only the licensed practitioner can issue and lodge it.
+
+Roofing almost always carries a risk of a fall of more than two metres, which makes it high-risk construction work that needs a [safe work method statement](https://worksafe.vic.gov.au/safe-work-method-statements-swms). AI can draft a SWMS from your template for the site in front of you, and flag when the job has changed enough that it needs reviewing. The people doing the work still have to review it and work to it.
+
+This is general information, not legal advice.
+
+### Sheetmetal ordering and material use
+
+If you fold your own flashings or run a sheetmetal shop alongside the roofing crews, the paperwork between the two is where time goes: orders arriving as photos and hand sketches, cutting lists typed up twice, and coil bought job by job.
+
+AI can read incoming orders into one consistent cutting list, group work by material and colour so coil is used across jobs, and tell you what stock a week's orders will need. Working out the best cutting pattern for a sheet is a job for dedicated nesting software. AI's part is getting clean, complete orders into it.
+
+### Test the take-off against jobs you've already won
+
+Take ten jobs you quoted last year. Give AI the same plans your estimator had and compare its take-off with what you quoted and what you actually used.
+
+You'll know within a fortnight how close it gets, which roof types it handles well and where your estimator still needs to do it by hand. It costs little and it uses jobs where you already know the answer.
+
+### Works with what you already run
+
+Most roofing businesses we speak with run on Xero, Outlook or Gmail, spreadsheets and a shared drive of plans, sometimes with a job system such as [Simpro](https://workshopai.com.au/simpro-ai/) or [AroFlo](https://workshopai.com.au/aroflo-ai/). You don't need to change any of it to start. AI connects to what's there.
+
+We come to you: Workshop AI visits businesses in person across Melbourne, including the eastern and south-eastern suburbs, and regional Victoria.
+
+### Questions
+
+#### Can AI do a roof take-off from plans?
+
+It can draft one. AI reads the roof plan, sections and specification and lists sheet lengths, flashings, gutters and downpipes for your estimator to check. Accuracy depends on the quality of the drawings and the type of roof, so test it against past jobs first and keep a person checking every take-off.
+
+#### Can AI write our roofing quotes?
+
+Yes, as drafts. From a checked take-off and your own rates, AI builds the quote in your format with your standard inclusions, exclusions and terms. A person checks the price and sends it.
+
+#### Can AI cut down sheetmetal wastage?
+
+Indirectly. AI gets orders into one clean cutting list and groups them by material and colour, which lets you plan coil across jobs. The cutting pattern itself is better left to nesting software built for it.
+
+#### Can AI show live job costing from Xero?
+
+Yes, if costs are coded to jobs. AI reads supplier bills and payroll from Xero, compares them with the quote and reports each job's position every week. If bills aren't coded to jobs yet, fixing that is the first step.
+
+#### What does it cost to start using AI in a roofing business?
+
+Workshop AI's Claude for Owners starts at A$1,500 and Claude for Business at A$2,500, both fixed price. Custom builds, such as a take-off and quoting agent or weekly job costing from Xero, are scoped and quoted as a fixed-price project, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+
+---
+
+## AI for mechanical and commercial project contractors
+
+URL: https://workshopai.com.au/ai-for-project-contractors/  
+Last reviewed: 18 December 2026
+
+If you win work by tender and deliver it over months, your risk sits in the gap between the budget and what the job is really costing. AI can watch that gap every day across every job: hours against the allowance, hire still on site, variations done but not approved, and claims that don't cover costs.
+
+### Six checks AI can run on every job
+
+- Tender read-out. AI reads the tender documents and lists the scope, exclusions, key dates, special conditions and anything unusual, so the estimator starts from a summary and not from page one.
+
+- Budget against actuals. Purchase orders, supplier bills and payroll from your accounting system are compared with the job budget, line by line, every week.
+
+- Labour hours. Hours used against hours allowed, by stage, with a plain warning when a job is on track to run over.
+
+- Equipment hire. Scissor lifts, booms and cranes are easy to order and easy to forget. AI matches each hire order to its off-hire and tells the project manager what is still on site and what it's costing each day.
+
+- Variations. Work done before a variation is approved is money at risk. AI keeps a register of what has been requested, priced, approved and built, and chases the ones that are open.
+
+- Progress claims. AI drafts each month's claim from the job data and checks whether the claim, after retention, covers what the job has cost so far.
+
+### Payment claims under security of payment
+
+In Victoria, the Building and Plumbing Commission sets out [how to make a payment claim](https://www.bpc.vic.gov.au/builders/security-of-payment/making-a-payment-claim-under-the-sop-act) under the security of payment Act and [how a respondent must reply](https://www.bpc.vic.gov.au/builders/security-of-payment/responding-to-a-payment-claim-under-the-sop-act). Dates matter, and a claim or a payment schedule that goes out late can cost you the right to be paid or to dispute.
+
+AI can prepare each claim on time with the required details, keep a register of claims made and schedules received, and warn you before a deadline. Check every claim before it's served. This is general information, not legal advice.
+
+### Rules do the sums. AI explains them.
+
+Job figures have to be right, so AI doesn't work them out by itself. The numbers come from your budget sheets and your accounting system, using rules you set. AI reads the result, explains why two figures differ, and tells the right person what to check.
+
+This is also how the knowledge in the owner's head gets into the business. The checks an experienced owner runs by instinct on a Monday morning are written down once and then run on every job, every day, so a project manager can act on them.
+
+### The hire sweep
+
+Every afternoon, AI checks the day's hire orders, invoices and emails against what has been off-hired, and sends the project manager a short list: what is on site, how long it has been there and what to send back.
+
+It needs only email and your accounts, it pays for itself the first time it catches a lift left on site, and it shows the team how a bounded agent works before anything bigger is built.
+
+### Works with spreadsheets, Xero and Microsoft 365
+
+Plenty of project contractors run on budget spreadsheets, Xero or MYOB, Outlook and a well-organised set of job folders, with no job management system at all. That's enough to start. AI connects to those and to the folders, and an index agent keeps track of where everything is. See [the agents we've built](https://workshopai.com.au/ai-agents/).
+
+If you tender through a portal or run [Simpro](https://workshopai.com.au/simpro-ai/) or another job system, AI reads from those too.
+
+### Questions
+
+#### Can AI read tender documents for us?
+
+Yes. AI reads the drawings list, specification and contract conditions and produces a read-out of scope, exclusions, dates and unusual terms. An estimator should still read anything the summary flags as unusual, and the pricing stays with your people.
+
+#### Can AI tell us which jobs are losing money?
+
+Yes, if costs are coded to jobs. AI compares budget with purchase orders, bills and payroll and reports each job's position every week, with the reasons. It can't fix source data that isn't there, so cost coding comes first.
+
+#### Can AI track equipment hire so it doesn't get left on site?
+
+Yes, and it's a good first project. AI reads hire orders and invoices from email and accounts, matches them to off-hire confirmations and lists what is still out each day. It works best when hires are ordered by email, so there's a record to read.
+
+#### We run on spreadsheets. Do we need a job system first?
+
+No. Consistent job folders and budget sheets are enough to start, and many of the checks above can run on those plus your accounting system. If a job system would help later, you'll know exactly what you need from it.
+
+#### What does it cost to start?
+
+Workshop AI's Claude for Business is A$2,500, fixed price, and gets the team set up and connected. Custom builds, such as a hire sweep or weekly job costing, are quoted as a fixed-price project with a written definition of done, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+
+---
+
+## AI for landscaping and garden maintenance businesses
+
+URL: https://workshopai.com.au/ai-for-landscaping/  
+Last reviewed: 18 December 2026
+
+A landscaping business runs two kinds of work at once: regular maintenance rounds that live and die on the weather, and design-and-construct jobs that are quoted from a site visit and won or lost on the quote. AI helps most in the office around both: keeping the rounds moving when it rains, turning site notes into quotes, and keeping the records the rules ask for.
+
+### Five office jobs AI handles well in landscaping
+
+- Maintenance rounds and rain days. When a day is washed out, AI redrafts the week's runs from the job list, keeps each site on its usual cycle and drafts a message to every client affected, for someone to check and send.
+
+- Quotes from site visits. Photos, measurements and a voice note from the site become a draft scope and materials list, priced from your own rates, for the person who saw the site to check.
+
+- Supplier orders and invoices. Soil, rock, pavers and plants are ordered against the job, and supplier invoices in Xero are matched back to the job they belong to, so you can see what each job really cost.
+
+- Chemical-use records. A crew member says what was sprayed, where and at what rate, and AI turns it into a complete record on the job, the same day.
+
+- Reports for clients who never see the work. Owners corporations, property managers and commercial clients get a short monthly update with before-and-after photos sorted by site.
+
+### Building contracts, registration and chemical records
+
+Some landscaping counts as domestic building work in Victoria. The [Building and Plumbing Commission's landscaping guidance](https://www.bpc.vic.gov.au/home-owners/home-renovation-and-building-essentials/landscaping) lists verandahs, attached pergolas, decks associated with a home, retaining structures and fencing as generally domestic building work, while planting, garden beds, paving and water features under a contract limited to those generally aren't. Once a contract includes domestic building work and is worth more than $10,000, a registered building practitioner is needed, even if the building part is small, and the work needs a [major domestic building contract](https://www.consumer.vic.gov.au/licensing-and-registration/builders-and-tradespeople/running-your-business/domestic-building-contracts/what-work-requires-a-building-contract). AI can flag quotes that cross that line before they go out.
+
+Spraying herbicide, insecticide or fungicide for a fee needs a [commercial operator licence](https://agriculture.vic.gov.au/farm-management/chemicals/licences-and-permits/commercial-operator-licence-for-contractors) from Agriculture Victoria, unless the business works only in gardens of residential premises and the person has completed a recognised chemical-use course. Users of agricultural chemical products must also [make records of use within 48 hours and keep them for two years](https://agriculture.vic.gov.au/farm-management/chemicals/keeping-records-of-chemical-use/agricultural-chemical-use-records), with some exceptions. AI can turn a voice note from the crew into that record and show which sites are missing one.
+
+This is general information, not legal advice.
+
+### Start with the rain-day reshuffle
+
+Pick the job that hurts most in a wet week. For most maintenance businesses that's the reshuffle: working out which sites slip, what that does to the rest of the week, and telling every client. A first build reads the job list when you mark a day as lost, drafts the new runs and the client messages, and leaves a person to approve and send them.
+
+Measure it simply: the time spent reshuffling in a wet week, before and after, and how many clients ring to ask where the crew is.
+
+### Working with ServiceM8, Tradify, Fergus and Xero
+
+If you run your jobs in ServiceM8, Tradify or Fergus, and your accounts in Xero or MYOB, AI connects to what's already there. ServiceM8 and Fergus run their own connectors for Claude and ChatGPT, and Xero has both. The [connector register](https://workshopai.com.au/ai-connectors-trade-software/) shows where each system stands, and [using AI with ServiceM8](https://workshopai.com.au/servicem8-ai/) has the detail for ServiceM8.
+
+You don't need job software to start. A shared calendar, a spreadsheet of sites and Xero are enough for a first build.
+
+### Questions
+
+#### Can AI reschedule our maintenance rounds when it rains?
+
+Yes, with a person approving. AI can redraft the week's runs from your job list when a day is lost, keep each site on its usual cycle and draft a message to each client affected. Someone checks the new runs and sends the messages, at least until you trust it.
+
+#### Can AI write our landscape quotes?
+
+It can draft them. From site photos, measurements and notes, AI drafts the scope and a materials list priced from your own rates. The person who saw the site checks quantities, access and anything the photos don't show. Test it on jobs you've already quoted before you rely on it.
+
+#### Which landscaping jobs need a registered builder in Victoria?
+
+Work such as verandahs, attached pergolas, decks associated with a home, retaining structures and fencing is generally domestic building work, and a registered building practitioner is needed once the contract is worth more than $10,000, even if the building part is small. Planting, garden beds, paving and water features under a contract limited to those generally aren't. Check the [BPC landscaping guidance](https://www.bpc.vic.gov.au/home-owners/home-renovation-and-building-essentials/landscaping) for your job.
+
+#### Do we need to keep records when we spray?
+
+Generally, yes. In Victoria, users of agricultural chemical products must [make records of use within 48 hours and keep them for two years](https://agriculture.vic.gov.au/farm-management/chemicals/keeping-records-of-chemical-use/agricultural-chemical-use-records), with some exceptions such as home garden products. AI can turn a voice note from the crew into a complete record on the job.
+
+#### Can AI send reports to owners corporations and property managers?
+
+Yes. AI sorts the crew's photos by site and drafts a short monthly update of what was done and what's coming, for a person to check before it goes out. Clients who never see the crew at work get to see the value.
+
+#### What does it cost to start?
+
+Workshop AI's Claude for Owners is A$1,500 and Claude for Business is A$2,500, both fixed price. Custom builds, such as a rain-day reshuffle, are quoted as a fixed price against an agreed spec, and most first builds land between A$5,000 and A$20,000. All prices exclude GST. See [what AI implementation costs](https://workshopai.com.au/ai-implementation-cost/).
+
+
+---
+
+## What AI implementation costs a trade business
+
+URL: https://workshopai.com.au/ai-implementation-cost/  
+Last reviewed: 18 December 2026
+
+Most of what you pay for AI is skilled time: setting the tools up properly, connecting them to your systems and building the pieces that do real work. Here's what Workshop AI charges, what moves the price of a build up or down, and what to budget for once it's running. All prices are in Australian dollars and exclude GST.
+
+### What Workshop AI charges
+
+Every price is fixed and agreed before work starts.
+
+- Claude for Owners, A$1,500. Once off, two one-on-one video sessions. AI set up on the owner's desk first: Claude connected to files, email and calendar, a company-wide Claude Project with the business's context, and a one-page guide to using it safely with client information. Credited in full if the business goes further within 60 days.
+
+- Claude for Business, A$2,500. Once off, set up and running within a week. The team on Claude properly: set up for nominated staff, connected to everyday tools, a shared company-wide Claude Project, AI standards and governance, a team intro session and a follow-up two weeks later. Credited in full towards Discovery within 60 days.
+
+- Discovery, A$3,600. Once off, four stages over about a month. A complete picture of how the business really works before any tool is recommended: AI standards and governance, a written AI use policy, a systems audit and confidential team survey, a workflow map, a scored AI Opportunity Map, and a findings report with a recommended pathway.
+
+- Custom Builds, A$5,000 to A$20,000. Most first builds, quoted as a fixed price before work starts. Custom AI agents and automations built into the job, file and accounting systems the business already runs, one defined piece at a time with a clear definition of done. Each build is quoted as a fixed price before work starts. No lock-in.
+
+- Document Standard, A$2,000 as an add-on, A$2,750 on its own. Once off, two weeks. Up to four client-facing documents (quotes, reports, letters) built into Claude in the business's own format, wording and branding, with two rounds of revisions. A$2,000 as an add-on or A$2,750 on its own; A$4,000 for Claude for Business and Document Standard booked together.
+
+### What moves the price of a build
+
+- How many systems it touches. A build that reads one system costs less than one that reads email, the job system and the accounts and keeps them in step.
+
+- How the software connects. Software with an official connector or a well-documented API is quicker to build on than software that only exports spreadsheets. The [connector register](https://workshopai.com.au/ai-connectors-trade-software/) shows where each trade system stands.
+
+- Reading or writing. An agent that reports is simpler than one that creates jobs, invoices or orders, because anything that writes needs approvals, limits and testing on real cases.
+
+- How tidy the data is. If jobs are coded consistently, a build can trust them. If not, part of the work is agreeing the rules and tidying up first.
+
+- How many people rely on it. A tool for the owner is quicker than one the whole office relies on, with training and handover for each role.
+
+Each build is a fixed price against an agreed spec, with a clear definition of done, so these are worked through before you commit, not discovered halfway.
+
+### Running costs to plan for
+
+- AI subscriptions. Claude, ChatGPT and Microsoft Copilot are billed by their makers, usually per person, per month. Plans and prices change often, so check [Claude's plans](https://claude.com/pricing) and [ChatGPT's plans](https://chatgpt.com/pricing) for current figures.
+
+- Usage for agents. An agent that runs on its own, without a person in a chat, is usually billed by usage through an API account. We estimate it with you before the build and set a spending limit.
+
+- Your software's own AI. Some job systems charge for their built-in AI. [Simpro Lightning](https://www.simprogroup.com/company/press/simpro-group-unveils-lightning), for example, was priced at launch as a percentage on top of the existing contract. Include it if you're comparing routes.
+
+- Support. Optional and quoted separately. You can run what's built yourselves, or have us look after it and fix things when your other software changes. Nothing we build depends on a subscription to Workshop AI.
+
+### How to work out payback
+
+Count the hours first. Take one task, such as re-keying supplier invoices or chasing timesheets, work out the hours a week it takes, and multiply by what those hours cost you, including on-costs.
+
+Example figures, not a client result: 6 hours a week at $55 an hour is $330 a week, or $16,500 a year over 50 weeks. A build quoted at A$10,000 that removes most of that pays for itself inside a year.
+
+Then count what doesn't show up in hours: quotes that go out faster, invoices that stop slipping, and work that no longer depends on one person being in the office. We work this sum through with you in the first chat, using your numbers.
+
+### Questions
+
+#### What's the cheapest way to start with AI?
+
+Claude for Owners, at A$1,500: AI set up properly on the owner's desk first, connected to files, email and calendar, and credited in full if the business goes further within 60 days. If you'd rather try on your own first, the guides on this site are free to read.
+
+#### Why fixed prices rather than hourly rates?
+
+So you know the cost before you commit. Each build is quoted as a fixed price against an agreed spec, with a clear definition of done, before work starts.
+
+#### What's included in a custom build price?
+
+The build itself, testing on real cases, and handover and training for the people who'll use it. Support after that is optional and quoted separately.
+
+#### Are there ongoing fees?
+
+Not from Workshop AI, unless you choose support. AI subscriptions and any usage for agents are billed by the vendors, and you hold those accounts.
+
+#### Do Workshop AI's prices include GST?
+
+No. All prices are in Australian dollars and exclude GST.
+
+
+---
+
+## Which trade software connects to ChatGPT and Claude
+
+URL: https://workshopai.com.au/ai-connectors-trade-software/  
+Last reviewed: 18 December 2026
+
+A plain register of how the job, estimating and accounting software trade businesses run connects to AI assistants, checked in December 2026. Each row says whether ChatGPT and Claude can connect, through whose connector, and what AI the software has built in. Vendors change these often, so check the vendor's page before you rely on a row.
+
+### Trade software and AI, at a glance
+
+Software | ChatGPT | Claude | Built-in AI
+
+[Simpro](https://workshopai.com.au/simpro-ai/) | No official connector found. Third-party connectors such as [Zapier MCP](https://zapier.com/mcp/simpro) and [Tugger](https://marketplace.simprogroup.com/apps/tugger) | The same third-party connectors | [Lightning, with JustAsk](https://www.simprogroup.com/lightning) and [JustDo](https://www.simprogroup.com/features/justdo)
+
+[ServiceM8](https://workshopai.com.au/servicem8-ai/) | [Official MCP connector](https://support.servicem8.com/help-center/tips-trick-more/more/how-to-connect-servicem8-to-chatgpt-with-mcp.md) | Official MCP connector, added as a custom connector | [ServiceM8 AI](https://www.servicem8.com/ai-job-management-software-for-trade-contractors)
+
+[AroFlo](https://workshopai.com.au/aroflo-ai/) | No official connector found. [Zapier](https://zapier.com/templates/details/1b06c7eedde2d2012fdde65e31c3965fbaaa115f813207468c22a8d7e8a6ac21), or a custom build on the [API](https://apidocs.aroflo.com/view/metadata/RWgqUe1k) | The same routes | [Lightning, with JustAsk](https://aroflo.com/lightning)
+
+[Tradify](https://workshopai.com.au/tradify-ai/) | No direct route found. Through Xero, the inbox or CSV exports | The same routes | [SmartTools](https://tradifyhq.com/au/features/smarttools)
+
+Fergus | [Official MCP server](https://help.fergus.com/en/articles/15442174-setting-up-the-fergus-mcp-server-with-chatgpt), added in developer mode | [Official MCP server](https://help.fergus.com/en/articles/15439691-setting-up-the-fergus-mcp-server-with-claude), added as a custom connector | Not checked
+
+Buildxact | No connector found. A custom build on the [developer API](https://developer.buildxact.com/) | The same route | [Blu](https://help.buildxact.com/en/articles/11324156-what-is-blu)
+
+[Xero](https://workshopai.com.au/xero-ai/) | [Official plugin](https://blog.xero.com/product-updates/claude-for-small-business-chatgpt-ai-integrations-launch/) | [Official connector](https://central.xero.com/0/article/Connect-Xero-using-the-Xero-connector-in-Claude), plus an [official MCP server](https://developer.xero.com/documentation/guides/remote-mcp/overview/) for agents | JAX
+
+MYOB | [Official connector, read-only](https://www.myob.com/support/myob-business/product-account/connecting-chatgpt-to-myob) | [Official plugin, read-only, in beta](https://claude.com/connectors/myob) | Not checked
+
+[Microsoft 365](https://workshopai.com.au/microsoft-365-ai/) | [Outlook, Teams and SharePoint apps](https://help.openai.com/en/articles/12512241-outlook-email-and-calendar-connectors-for-chatgpt), with Microsoft admin approval | [Microsoft 365 connector](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365), with Microsoft admin approval | Microsoft 365 Copilot
+
+Checked December 2026. "Not found" means we couldn't find one from the vendor, not that one can't exist. Tell us if a row has changed: [info@workshopai.com.au](mailto:info@workshopai.com.au).
+
+### What the entries mean
+
+- Official connector. Built and run by the software vendor, usually as an MCP server, the standard way AI assistants such as ChatGPT and Claude use other software. You sign in with your own account and keep your normal permissions.
+
+- Third-party connector. Built by someone else on the vendor's API. Often fine, but check what it can read and change, and where your data goes.
+
+- No connector found. AI can still work with the software through your inbox, exports, the accounting system it syncs to, or a custom build on its API.
+
+- Built-in AI. The vendor's own assistant inside the software. It's often the quickest win inside that one system. A connected assistant covers the work that crosses systems.
+
+### Choosing software with AI in mind
+
+Don't switch job software for AI alone. It's a big project, and most systems can be reached some way. If you're choosing anyway, ask each vendor three questions: is there an official connector for ChatGPT and Claude, can it write as well as read, and what does the built-in AI cost on top of the subscription.
+
+Whatever you run, start read-only. Let AI answer questions and draft, keep a person approving anything it creates or sends, and widen its access one action at a time.
+
+### Questions
+
+#### Which job management software works best with AI?
+
+Of the job systems in this register, ServiceM8 and Fergus run their own connectors for both ChatGPT and Claude as of December 2026. Simpro, AroFlo and Tradify can be reached through third-party connectors, exports or the accounting system. The best system is still the one that fits how you run jobs, and AI access is one factor among several.
+
+#### What is an MCP server?
+
+MCP, the Model Context Protocol, is the open standard AI assistants use to connect to other software. A vendor that runs an MCP server lets Claude, ChatGPT and other assistants read, and sometimes change, your data in that system after you sign in.
+
+#### How do I add a connector to Claude?
+
+Where a vendor runs an MCP server, you add it to Claude as a custom connector with its web address, then sign in. [Custom connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) work on every Claude plan. On Team and Enterprise, an owner adds the connector for the organisation first.
+
+#### Do I need a paid ChatGPT plan to use these connectors?
+
+For a custom MCP connector, yes. [OpenAI lists developer mode](https://developers.openai.com/api/docs/guides/developer-mode), which custom connectors need, for Plus, Pro, Business, Enterprise and Education accounts on the web. Ready-made apps, such as Xero's and Microsoft's, depend on your plan and workspace settings, so check the vendor's setup page.
+
+#### Is it safe to connect AI to our job software?
+
+It can be, with the right set-up. Use the vendor's official connector where there is one, start read-only, and keep a person approving anything AI creates or sends. Check what each connector can change before you turn it on: ServiceM8's, for example, can send emails and SMS to customers.
+
+
+---
+
+## AI for tradies: questions answered
+
+URL: https://workshopai.com.au/ai-for-tradies/
+
+### Getting started
+
+#### Where should a tradie start with AI?
+
+Start with the admin job that eats the most office hours and follows the same steps every time, usually reading emails, entering jobs, writing quotes or chasing invoices. Don't start with the flashiest tool.
+
+Write down the three most repetitive admin jobs in your week, how long each takes and who does it. The one with the most hours and the clearest rules is your first project. Fix that end to end, check it saves real time, then move to the next. That's how Workshop AI works with trade businesses: one real problem solved before anything bigger is on the table.
+
+#### What can AI actually do in a trade business today?
+
+AI is reliably good at reading and writing: pulling details out of emails and work orders, drafting quotes and reports, summarising job notes, answering questions about your own documents and filling in forms.
+
+- Reading work orders, supplier quotes and customer emails, and putting the details into your job system
+
+- Turning site notes, photos or a voice memo into a quote description
+
+- Drafting customer emails, follow-ups and invoice reminders in your voice
+
+- Producing branded reports and documents in a consistent format
+
+- Finding information buried in job folders, drawings and contracts
+
+- Answering the phone or texting back when you can't pick up
+
+It's weaker at pricing without your rates, judgement calls it can't check, and anything where a mistake is costly and nobody reviews the output. Keep a person signing off on anything that matters.
+
+#### How do I know if my business is ready for AI?
+
+If work comes in by email and phone, you run a job management or accounting system, and the same admin jobs repeat every week, you're ready for a first step.
+
+Readiness is less about technology and more about consistency. If quoting happens five different ways depending on who does it, AI will speed up the inconsistency. Warning signs that the basics need sorting first: information living in personal inboxes, no shared file structure, and no consistent job numbering. Sorting those out is the first of Workshop AI's five levels, Configure.
+
+#### Our information is all over spreadsheets and emails. Is AI any use yet?
+
+Yes. Reading messy information and putting it into a consistent shape is one of the first places AI helps.
+
+A sensible first project is getting AI to read the emails and spreadsheets you already have and put the details into your job system, rather than asking it to make decisions from scattered data. Once your tools are connected and the business sits in one picture, the bigger gains open up. Workshop AI calls this the Connect level, and nothing above it pays off until it's done.
+
+#### How many Australian businesses are using AI?
+
+About 12% of Australian businesses used AI in 2024-25, according to the [Australian Bureau of Statistics](https://www.abs.gov.au/media-centre/media-releases/business-adoption-artificial-intelligence-accelerates-2024-25) (released June 2026).
+
+Use rises with size: about 35% of large businesses, 22% of medium-sized businesses and about 11% of small and micro businesses. For a 10 to 30 person trade business, that means most competitors aren't using AI in an organised way yet, which makes it a real chance to get ahead on admin speed and response times.
+
+#### Is figuring out AI more work than it saves?
+
+It can be, if you try to learn every tool yourself or start with something too big. The time cost is mostly up front.
+
+Picking a tool, setting it up safely, connecting it to your systems and getting the team using it the same way all take time. Keep the first project small and measurable: one admin task, with the hours it takes before and after. If it isn't saving time within a few weeks, stop or change course. Most owners bring in help not because AI is hard, but because the setup steals hours from running the business.
+
+### Cost and return
+
+#### How much does AI consulting cost for a trade business?
+
+At Workshop AI, fixed prices start at A$1,500 to set AI up on an owner's desk, A$2,500 for a team setup and A$3,600 for a month-long Discovery, each a once-off fee. Custom builds are scoped and quoted as a fixed price per build, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.
+
+Across the market, prices range from short workshops costing a few thousand dollars to enterprise projects running into five and six figures. For a 10 to 30 person business, be wary of anything that needs a large upfront commitment before you've seen a result in your own business.
+
+#### How much does AI cost to run each month?
+
+For most trade businesses the ongoing software cost is modest: business plans for tools like Claude, ChatGPT and Microsoft Copilot are typically priced at tens of dollars per user per month.
+
+The bigger ongoing costs come from usage-based services, such as AI phone answering charged by the minute, and from custom agents that process high volumes. These depend on how much work goes through them, so get an estimate before anything is built. Check current prices directly with the provider, because they change often.
+
+#### Is AI cheaper than hiring a part-time admin person?
+
+Usually it's the wrong comparison. AI takes specific repetitive tasks off your office team. It doesn't replace the person who knows your customers, sorts out the tricky invoice and keeps the office running.
+
+A better question is what your office team could do with the hours AI gives back. The businesses that get most from AI use it so their existing team can handle more work as the business grows, instead of hiring the next admin role straight away.
+
+#### Can we start small with a pilot?
+
+Yes, and you should. Pick one task, agree what "done" looks like and how you'll measure it, and run it for a few weeks before committing to anything bigger.
+
+Workshop AI's entry points are built for this. Claude for Owners (A$1,500) is credited in full if you go further within 60 days. Claude for Business (A$2,500) is credited in full towards Discovery within 60 days. Custom builds are quoted as a fixed price per build, most first builds land between A$5,000 and A$20,000, and there's no lock-in.
+
+#### How do I measure whether AI is working?
+
+Measure how long a task takes and how often it goes wrong, before and after.
+
+Pick one or two numbers per project, such as minutes per quote, time from email to job created, invoices overdue at month end, or missed calls returned within an hour. Record a baseline for two weeks before you start. If the numbers haven't moved within a month, change the approach or stop. Avoid vague measures like "the team likes it".
+
+### Phones, missed calls and customers
+
+#### I'm missing calls while I'm on the tools. Can AI answer them?
+
+Yes. AI phone assistants can answer when you can't, take the caller's details and the job, answer common questions, and pass the job to you or book it in.
+
+The simplest version is a missed-call text back, which replies by SMS when a call goes unanswered. The more advanced version is an AI receptionist that answers with a natural voice. Some job management systems now include these features, so check yours first. Before going live, decide what the assistant is allowed to promise, such as prices and arrival times, and what always goes straight to a person, such as emergencies and complaints.
+
+#### Will customers hang up when they hear an AI voice?
+
+Some will, especially people with an urgent problem. What matters most to a caller is knowing the job has been taken down and someone will get back to them.
+
+Tell callers up front that they're speaking with an AI assistant, keep the call short, and make it easy to reach a person. Send emergencies straight to a human. Trial it with your own customers for a month and watch how many calls end early before deciding.
+
+#### What does an AI receptionist cost?
+
+Most AI phone services charge a monthly fee, a per-minute rate, or both, and pricing changes quickly. Compare on cost per call handled, not the headline price.
+
+Also check whether it books straight into your job system, whether it can hand a caller to a person mid-call, where call recordings and transcripts are stored, and how long setup and testing will take your team.
+
+#### Is it legal to record and transcribe customer calls with AI?
+
+It can be, but recording and transcribing calls is covered by state surveillance laws and federal telecommunications law, and the rules differ between states.
+
+The safe practice is to tell callers at the start that they're speaking with an AI assistant and that the call is recorded, and to cover recordings in your privacy policy. The [OAIC](https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products) also says public-facing AI tools should be clearly identified as AI. Have the wording checked if you're unsure. This is general information, not legal advice.
+
+#### Can AI send automatic texts to customers without breaking spam rules?
+
+Yes, as long as marketing messages follow the Spam Act: you need the person's consent, the message must identify your business with contact details, and every commercial message needs a working unsubscribe option, according to the [ACMA](https://www.acma.gov.au/avoid-sending-spam).
+
+Messages that only give factual information about a job a customer has booked, such as "your technician is on the way", are treated differently from marketing, but should still say who they're from. Anything promoting a service is marketing. This is general information, not legal advice.
+
+### Quotes, invoices and getting paid
+
+#### Can I use ChatGPT or Claude to write quotes?
+
+Yes, for the writing, not the pricing. AI is good at turning job notes, photos and voice memos into a clear, professional scope and quote description. It shouldn't set prices unless it's working from your own price book and rates, and a person should check every quote before it goes out.
+
+The best setup puts AI inside your process: it pulls in your standard inclusions, exclusions and terms, drafts the description, and you check the numbers and send. Workshop AI's Document Standard (A$2,000 as an add-on, A$2,750 on its own) builds up to four of your client-facing documents into Claude in your own format and wording.
+
+#### Can I send a voice note or photos from site and get a quote drafted?
+
+Yes. Current AI tools can transcribe a voice note, read photos and turn them into a draft quote or invoice in your format.
+
+In practice, a tradie records a two-minute voice note on site and a draft quote with scope, inclusions and exclusions is waiting in the office for pricing and sign-off. The draft still needs your prices and a human check before it goes to the customer.
+
+#### Is there AI take-off software that actually works for estimating?
+
+For some trades and drawing types, AI-assisted take-off speeds up counts and measurements, but it isn't reliable enough to trust without checking, especially on complex or poorly drawn plans.
+
+Treat it as a fast first pass that an estimator reviews. Before using it on live tenders, test it on past jobs where you already know the right answer.
+
+#### If an AI-written quote is wrong, who's liable?
+
+In most cases, your business is. The quote goes out under your business name, so the responsibility stays with you, the same as if a junior staff member had drafted it.
+
+That's why AI quoting should be set up so a person checks and approves every quote, the AI works from your own price book and terms, and changes are recorded. Check your contracts and insurance too. This is general information, not legal advice.
+
+#### Can AI follow up quotes that have gone cold?
+
+Yes, and it's one of the simplest wins. AI can spot quotes with no reply after a set number of days, draft a follow-up in your voice that refers to the actual job, and either send it or queue it for your approval.
+
+Many job management systems can trigger the reminder. AI makes the message specific to the job rather than a generic template. Keep it to two or three follow-ups and stop when the customer says no. Quote follow-ups are likely to count as commercial messages under the [Spam Act](https://www.acma.gov.au/avoid-sending-spam), so include your business details and an easy way to opt out.
+
+#### Can AI chase unpaid invoices?
+
+Yes. AI can check which invoices are overdue in your accounting or job system, draft reminders that mention the actual job, firm up the tone over time, and flag the ones that need a phone call.
+
+Xero and most job systems already send automatic reminders. AI adds the judgement layer: a weekly list of who owes what, which customers to ring, and which disputes are real. Keep a person on anything involving a dispute or a payment plan.
+
+#### Can AI do our invoicing from job notes?
+
+Partly. AI can turn completed job notes, timesheets and materials into a draft invoice, or check that everything used on a job has been billed, which catches missed materials and labour.
+
+The invoice itself should still be raised in your accounting or job system so your numbers stay in one place. A good first step is having AI list completed jobs that haven't been invoiced yet.
+
+### Simpro, ServiceM8, Xero and your other software
+
+#### Can ChatGPT or Claude read our Simpro data?
+
+Yes, with the right connection. Simpro has an API, so an AI assistant can be connected to read jobs, quotes, invoices and customers, and answer questions like "what's sitting in complete but not invoiced?"
+
+Workshop AI connected Simpro for Mattick Air, a Melbourne commercial air conditioning business, to produce branded monthly reports for Mattick Air's own customers from live Simpro data. Start read-only: let the AI look before it's allowed to change anything.
+
+#### Does AI work with ServiceM8, AroFlo, Tradify, Fergus, Xero and MYOB?
+
+Mostly, yes. Most job management and accounting systems used by Australian tradies offer an API or integrations that let AI tools read, and sometimes write, data. What's possible depends on the system and your plan.
+
+Before buying anything new, check what your current system already does and what its connections allow. Workshop AI works with the tools trade businesses already run, including Simpro, ServiceM8, AroFlo, Tradify, Fergus, Buildxact, Xero, MYOB, HubSpot, Microsoft 365 and Google Workspace.
+
+#### Do we have to switch software to use AI?
+
+No. In most cases AI should fit around the systems you already run.
+
+Switching job management software is expensive and disruptive, and it's rarely needed to get value from AI. The exception is when your current system has no way to get data in or out, or the business has outgrown it for other reasons.
+
+#### Do Simpro, ServiceM8 or Xero have AI built in already?
+
+Several job management and accounting systems now include AI features, and they change often, so check your own system's latest release notes.
+
+Built-in features are a good first stop because they're already connected to your data. Their limit is that each one only sees its own system. The bigger gains usually come from connecting across systems, for example from email to the job system to the accounts.
+
+### Privacy, security and the law
+
+#### Can I put customer details into ChatGPT?
+
+Not into a personal or free account, and only with care on a paid one. The [OAIC](https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products) recommends that businesses don't enter personal information, especially sensitive information, into publicly available AI tools.
+
+If your team needs to use AI with customer information, use a business plan whose terms stop the provider training on or sharing your data, check those terms first, set clear rules about what can and can't go in, and cover AI in your privacy policy. Every Workshop AI setup includes written rules for using AI safely with client information.
+
+#### Does the Privacy Act apply to my trade business?
+
+It might. The Privacy Act generally covers businesses with an annual turnover over $3 million, plus some smaller ones, such as health service providers, businesses that trade in personal information and Commonwealth contractors, according to the [OAIC](https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/small-business).
+
+A trade business with 10 to 30 staff may well turn over more than $3 million, so check where you sit. If the Act covers you, the [OAIC](https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products) says it applies to all uses of AI involving personal information. Even if you're exempt, careful handling of customer data is good practice and customers expect it. This is general information, not legal advice.
+
+#### Does ChatGPT or Claude train on our business data?
+
+On business and enterprise plans, the major AI providers say they don't use your business data to train their models by default. On personal and free accounts it depends on the provider and your settings, and some providers can use chats you choose to share with them, such as feedback. The terms change.
+
+That's one reason to put your team on business plans with the settings checked, rather than personal accounts. Read the current terms for the plan you're on.
+
+#### Is it safe to give AI access to our drawings, contracts and job files?
+
+It can be, with the right setup: a business plan, access limited to the folders that matter, read-only to start, and no files shared with tools you haven't checked.
+
+The bigger risk usually isn't the AI provider. It's staff pasting files into personal accounts or connecting apps nobody has reviewed. Decide which files the AI can read and who can use it, and keep a record of both.
+
+#### Do we need to update our privacy policy if we use AI?
+
+Probably. The [OAIC](https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products) recommends organisations update their privacy policies and notifications to explain clearly how they use AI, and clearly identify public-facing AI tools, such as chatbots, as AI. Treat AI phone assistants the same way.
+
+Say in plain words what you use AI for, which providers you use, and how customers can ask questions.
+
+#### Our staff are already using ChatGPT on their phones. Is that a problem?
+
+It can be. When staff use personal AI accounts for work, customer details and business documents end up in accounts you don't control, with settings you can't see.
+
+Banning it rarely works. Instead, give everyone a proper business account, a short list of what not to paste in, and a few approved uses that save them time. That's Workshop AI's first level, Configure: the right tools in place, used safely and the same way by everyone.
+
+### Your team
+
+#### Will AI take tradies' jobs?
+
+Not the hands-on work. AI can't service an air conditioner, run cable or lay pipe.
+
+Where it changes things is the office: reading emails, entering jobs, drafting quotes and chasing paperwork. In the trade businesses Workshop AI works with, the usual problem is too much admin for the people available, not too many people. AI helps the existing team keep up as the work grows.
+
+#### How do I bring in AI without staff feeling threatened?
+
+Involve them early, start with tasks they dislike, and be straight about what will and won't change.
+
+Ask the office team which jobs they'd most like off their plate and make one of those the first project. Show them the result, train them properly, and keep a person in charge of every decision that matters. Workshop AI's Discovery includes a confidential team survey for this reason: the people doing the admin usually know exactly where the time goes.
+
+#### Do I have to consult staff before bringing in AI?
+
+If the change is major, you may have to. Under modern awards, an employer that decides to introduce major changes, including changes in technology, that are likely to significantly affect employees must notify them, give them written information and discuss the changes, according to the [Fair Work Ombudsman](https://www.fairwork.gov.au/tools-and-resources/best-practice-guides/consultation-and-cooperation-in-the-workplace). Employee consent isn't required.
+
+Enterprise agreements have their own consultation terms. A tool that saves some typing probably won't trigger this. One that changes people's roles might. This is general information, not legal advice.
+
+#### How long does it take to get a team using AI?
+
+A team can be set up and using a business AI tool within a week, but habits take longer. Plan on a few weeks of follow-up before it's simply how people work.
+
+Workshop AI's Claude for Business is set up and running within a week, with a team intro session and a follow-up two weeks later. Custom builds take longer and are delivered one defined piece at a time.
+
+### Choosing AI tools
+
+#### ChatGPT, Claude, Copilot or Gemini: which should a trade business pay for?
+
+The best choice is the one your whole team uses the same way, on a business plan, connected to your files and email. All four are capable.
+
+Copilot makes sense if your business runs on Microsoft 365, and Gemini if you're on Google Workspace. Workshop AI mostly sets up Claude, because it's strong at reading long documents, writing in your own style and working with connected tools, which suits the document-heavy admin that trade businesses run on. The worst setup is everyone on a different personal account.
+
+#### Is a personal ChatGPT or Claude account OK for work, or do we need business accounts?
+
+For anything involving customer information or business documents, use a business plan.
+
+Business plans give you admin control, shared workspaces and data protections that personal plans don't, and you can switch off someone's access when they leave. A personal account is fine for an owner experimenting with public information.
+
+#### What is an AI agent, and does a trade business need one?
+
+An AI agent is AI set up to do a defined job on its own within limits you set, such as reading every incoming work order and creating the job. Many trade businesses benefit from them, but not as the first step.
+
+Agents work when the tools are connected and the process is clear. Added too early, they automate the mess. In Workshop AI's five-level path, agents come at level four, Act, after Configure, Connect and Know.
+
+### Safety and compliance paperwork
+
+#### Can AI write a SWMS?
+
+AI can draft a Safe Work Method Statement from your templates and the job details, which saves time, but the business doing the work must prepare the SWMS before high-risk construction work starts, in consultation with the workers involved.
+
+Someone who knows the site should review and adjust every AI draft, because generic AI output isn't fit to use unchecked. Use AI for the first draft and for consistency across jobs, not for the hazard assessment itself.
+
+#### Can AI fill in compliance certificates for electrical or plumbing work?
+
+It can pre-fill details from job records and check for missing information, but the licensed person must still check and sign it, and lodge it where the rules require.
+
+Compliance certificates are the licence holder's responsibility. AI can cut the typing and catch gaps. It can't take the accountability.
+
+#### Can AI help our team answer safety and technical questions on site?
+
+Yes, if it answers from your own documents: procedures, manuals, SWMS and manufacturer specifications. A technician can ask on their phone and get an answer that points to the document it came from.
+
+Don't rely on any answer the AI can't point to a source for, and confirm anything safety-critical with a supervisor.
+
+### AI by industry
+
+#### How can an HVAC business use AI?
+
+Common wins for HVAC and refrigeration businesses are reading work orders that arrive by email in many formats and creating the job, producing maintenance and compliance reports for commercial clients, drafting quotes from service notes, and keeping recurring maintenance on track.
+
+For Mattick Air, a Melbourne commercial air conditioning business, Workshop AI built an agent that reads every emailed work order and lands the job ready to go, with a person staying on the trigger, plus branded monthly customer reports built from live Simpro data.
+
+#### How can a plumbing business use AI?
+
+The biggest wins for plumbers are usually after-hours and missed calls, drafting quotes from photos and voice notes, and chasing quotes and invoices.
+
+An AI assistant can take the caller's details, the problem and how urgent it is, then send it to the right person. Emergencies such as burst pipes or suspected gas leaks should always go straight to a person. AI can also prepare job paperwork from your records, while compliance certificates stay with the licensed plumber.
+
+#### How can an electrical contractor use AI?
+
+Electrical contractors use AI to draft quotes from site notes and drawings, read builder and client emails into jobs, keep track of variations, and prepare test and compliance paperwork for the licensed electrician to check.
+
+AI can also answer technical questions from your own manuals and procedures. Certificates and sign-offs stay with the licence holder.
+
+#### How can a builder or construction company use AI?
+
+Builders get the most from AI by finding information across job folders (drawings, RFIs, variations and contracts), drafting variations, RFIs and site reports, checking tender documents, and keeping SWMS consistent.
+
+The biggest win for many builders is being able to ask "what did we agree about this on that job?" and get an answer that points to the document it came from. This works best when job files are organised consistently.
+
+#### How can a logistics or transport business use AI?
+
+Logistics businesses use AI to read booking requests and manifests from emails into their system, handle same-day changes, draft customer updates, check proof-of-delivery paperwork against invoices, and report on late or failed deliveries.
+
+Route optimisation itself is usually better handled by dedicated routing software. AI is strongest on the paperwork and communication around it.
+
+#### How can a manufacturing or industrial business use AI?
+
+Industrial businesses use AI for the paperwork around the work: reading requests for quotes and purchase orders, drafting quotes from specifications, matching supplier documents to orders, and keeping quality, maintenance and compliance records consistent.
+
+The pattern is the same as in the trades: start with the office job that repeats most, connect AI to the systems you already use, and keep a person signing off.
+
+#### Can AI help restaurants and service businesses too?
+
+Yes. The same patterns apply: bookings and enquiries, rostering admin, supplier invoices, stock and ordering paperwork, and customer messages.
+
+Workshop AI works mostly with trades, construction and logistics, and also with hospitality and other service businesses where the office load looks similar.
+
+### Getting found and marketing
+
+#### Why doesn't my business show up when people ask ChatGPT or Google's AI?
+
+AI assistants recommend businesses they can find clear, consistent and checkable information about. Common gaps are no Google Business Profile, a website that doesn't say plainly what you do and where, few reviews, and few mentions on other sites.
+
+The fixes: state on your website who you serve, where, and what it costs; keep your business name, location and phone number the same everywhere; build up genuine reviews; and answer the questions your customers actually ask, on your own site.
+
+#### Can AI reply to our Google reviews?
+
+Yes. AI can draft replies in your voice quickly, which makes it easier to reply to every review. Read each one before posting, because a generic reply to a detailed complaint does more harm than no reply.
+
+Never use AI to write fake reviews. Fake reviews are misleading under the Australian Consumer Law and breach platform rules.
+
+### Getting help, and working with Workshop AI
+
+#### Do I need an AI consultant, or can I do it myself?
+
+You can do a lot yourself: sign up to a business plan, learn the basics and try it on your own admin.
+
+Bring in help when you want the whole team set up safely and consistently, when AI needs connecting to your job and accounting systems, or when you don't have the hours to work it out. A good consultant leaves you able to run things without them.
+
+#### Are AI consultants worth it, or a scam?
+
+Some are worth it and some aren't. The warning signs are big upfront fees before you've seen anything work, slide decks instead of working software, buzzwords you can't repeat to your team, lock-in contracts and vague outcomes.
+
+Ask for fixed prices, a clear definition of done, a real example from a business like yours, and month-to-month terms.
+
+#### Is there government funding or free help for AI in a small business?
+
+There is some low-cost help. The Australian Government's [Digital Solutions program](https://business.gov.au/expertise-and-advice/digital-solutions-australian-small-business-advisory-services) offers small businesses with fewer than 20 employees up to five hours of one-to-one advice for a small fee, and AI is one of its topics.
+
+In Victoria it's delivered by Melbourne Innovation Centre. Check business.gov.au for current details. Business Victoria and local councils also run programs from time to time. Ask your accountant how AI spending is treated for tax.
+
+#### What does Workshop AI do?
+
+Workshop AI is a Melbourne AI implementation consultancy for Australian tradies and trade, service and industrial businesses.
+
+It sets up AI tools such as Claude safely for owners and teams, maps how the business really runs, and builds custom AI agents and automations into the systems the business already uses, such as Simpro, ServiceM8 and Xero. Prices are fixed and start at A$1,500 (ex GST). See the [company facts](https://workshopai.com.au/facts/) for the full picture.
+
+#### Where is Workshop AI based, and do you work outside Melbourne?
+
+Workshop AI is based in Hobsons Bay in Melbourne's western suburbs, close to Altona, Williamstown, Newport, Laverton and the western industrial areas.
+
+We visit businesses in person across greater Melbourne, east and west, and in regional Victoria, including Ballarat. We deliver remotely anywhere in Australia.
+
+#### Does Workshop AI look after what it builds once it's live?
+
+Yes, if you want us to. Once a build is handed over and your team is trained, you can run it yourselves, or we can stay on to support it, fix things when your other software changes, and build the next piece.
+
+Support is optional and quoted separately. There's no lock-in, and nothing we build depends on a subscription to us.
+
+#### How does working with Workshop AI start?
+
+With a free 30-minute chat, in person across Melbourne and regional Victoria, or by video. We talk through how the business runs and tell you which of the five levels you're really on.
+
+If there's a fit, we pick one real problem and fix it end to end before anything bigger is on the table. No lock-in. [Book a time](https://calendar.app.google/vLCXuaZViuscaWe96), email [info@workshopai.com.au](mailto:info@workshopai.com.au) or call Justin on [0431 254 769](tel:+61431254769).

@@ -78,6 +78,9 @@ SIMPRO_JUSTDO = "https://www.simprogroup.com/features/justdo"
 SIMPRO_JUSTDO_BLOG = "https://www.simprogroup.com/blog/manual-data-entry-rekeying-jobs-field-service"
 SIMPRO_JUSTDO_WEBINAR = "https://www.simprogroup.com/resources/webinars/justdo-anz"
 ITBRIEF_JUSTDO = "https://itbrief.com.au/story/simpro-launches-justdo-ai-agent-for-trade-businesses"
+# Read November 2026, for the ChatGPT and Claude connection steps
+OPENAI_MCP_APPS = "https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt"
+CLAUDE_CONNECTORS = "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
 
 # Sources for the ServiceM8, Tradify and AroFlo pages, read November 2026
 SM8_AI = "https://www.servicem8.com/ai-job-management-software-for-trade-contractors"
@@ -129,6 +132,29 @@ CLAUDE_M365_SETUP = "https://support.claude.com/en/articles/12542951-set-up-the-
 CLAUDE_M365_ORG = "https://claude.com/docs/connectors/microsoft/365-setup"
 CLAUDE_M365_WRITE = "https://claude.com/changelog/microsoft-365-connector-write-tools"
 
+
+# Sources for the landscaping, cost and connector register pages, read December 2026
+BPC_LANDSCAPING = "https://www.bpc.vic.gov.au/home-owners/home-renovation-and-building-essentials/landscaping"
+CAV_CONTRACT_WORK = ("https://www.consumer.vic.gov.au/licensing-and-registration/builders-and-tradespeople/"
+                     "running-your-business/domestic-building-contracts/what-work-requires-a-building-contract")
+AGVIC_COL = "https://agriculture.vic.gov.au/farm-management/chemicals/licences-and-permits/commercial-operator-licence-for-contractors"
+AGVIC_RECORDS = ("https://agriculture.vic.gov.au/farm-management/chemicals/keeping-records-of-chemical-use/"
+                 "agricultural-chemical-use-records")
+FERGUS_CHATGPT = "https://help.fergus.com/en/articles/15442174-setting-up-the-fergus-mcp-server-with-chatgpt"
+FERGUS_CLAUDE = "https://help.fergus.com/en/articles/15439691-setting-up-the-fergus-mcp-server-with-claude"
+BUILDXACT_BLU = "https://help.buildxact.com/en/articles/11324156-what-is-blu"
+BUILDXACT_API = "https://developer.buildxact.com/"
+MYOB_CHATGPT = "https://www.myob.com/support/myob-business/product-account/connecting-chatgpt-to-myob"
+MYOB_CLAUDE = "https://claude.com/connectors/myob"
+OPENAI_OUTLOOK = "https://help.openai.com/en/articles/12512241-outlook-email-and-calendar-connectors-for-chatgpt"
+CLAUDE_PRICING = "https://claude.com/pricing"
+CHATGPT_PRICING = "https://chatgpt.com/pricing"
+OPENAI_DEV_MODE = "https://developers.openai.com/api/docs/guides/developer-mode"
+
+# The cost page lists the services straight from data.py, so the prices can't drift.
+from data import SERVICES  # noqa: E402
+_SERVICE_ITEMS = "\n".join(f"<li><strong>{n}, {p}.</strong> {u}. {summ}</li>" for n, p, _num, u, summ in SERVICES)
+
 PAGES = [
 
 # ============================================================== HVAC
@@ -137,9 +163,7 @@ PAGES = [
 "short": "HVAC and refrigeration",
 "audience": "HVAC, air conditioning and refrigeration businesses",
 "title": "AI for HVAC and refrigeration businesses, Melbourne | Workshop AI",
-"description": ("How HVAC and refrigeration businesses use AI for work orders, maintenance reports, "
-                "refrigerant and cooling tower records and quotes, with a real Melbourne example. "
-                "Works with Simpro, AroFlo and ServiceM8."),
+"description": ("How HVAC and refrigeration businesses use AI for work orders, maintenance reports, refrigerant records and quotes. Works with Simpro, AroFlo and ServiceM8."),
 "eyebrow": "AI for HVAC and refrigeration",
 "h1": "AI for HVAC and refrigeration businesses",
 "lede": ("In an HVAC business, AI earns its keep in the office: turning emailed work orders into jobs, "
@@ -203,9 +227,7 @@ PAGES = [
 "short": "Plumbing and gas",
 "audience": "plumbing and gasfitting businesses",
 "title": "AI for plumbing and gas businesses, Melbourne | Workshop AI",
-"description": ("How plumbing and gas businesses in Victoria use AI for missed calls, quotes, compliance "
-                "certificates, backflow tests and rental gas safety checks, with licensed work kept with "
-                "the licensed plumber."),
+"description": ("How Victorian plumbing and gas businesses use AI for missed calls, quotes, compliance certificates and gas safety checks. Licensed work stays with the plumber."),
 "eyebrow": "AI for plumbing and gas",
 "h1": "AI for plumbing and gas businesses",
 "lede": ("For plumbing and gas businesses, AI helps most with the calls you can't answer, the quotes you "
@@ -261,9 +283,7 @@ PAGES = [
 "short": "Electrical",
 "audience": "electrical contractors",
 "title": "AI for electrical contractors, Melbourne | Workshop AI",
-"description": ("How electrical contractors in Victoria use AI for quotes, builder variations, security of "
-                "payment claims and Certificates of Electrical Safety, with testing and sign-off kept with "
-                "the licensed electrician."),
+"description": ("How Victorian electrical contractors use AI for quotes, variations, payment claims and Certificates of Electrical Safety, with sign-off left to the electrician."),
 "eyebrow": "AI for electrical contractors",
 "h1": "AI for electrical contractors",
 "lede": ("Electrical contractors spend their office hours on quotes, builder emails and variations, "
@@ -317,10 +337,8 @@ PAGES = [
 "slug": "ai-for-construction",
 "short": "Construction and building",
 "audience": "builders and construction companies",
-"title": "AI for builders and construction companies, Melbourne | Workshop AI",
-"description": ("How Victorian builders and construction companies use AI to find answers across job "
-                "files, draft variations, RFIs and site reports, keep SWMS current and prepare security of "
-                "payment claims."),
+"title": "AI for builders and construction firms, Melbourne | Workshop AI",
+"description": ("How Victorian builders use AI to search job files, draft variations, RFIs and site reports, keep SWMS current and prepare security of payment claims."),
 "eyebrow": "AI for builders and construction",
 "h1": "AI for builders and construction companies",
 "lede": ("For builders and construction companies, AI is best at the document load: finding what was "
@@ -377,10 +395,8 @@ PAGES = [
 "slug": "ai-for-logistics",
 "short": "Logistics and transport",
 "audience": "logistics, freight, transport and warehousing businesses",
-"title": "AI for logistics and transport businesses, Melbourne | Workshop AI",
-"description": ("How container transport, freight, distribution and warehousing businesses use AI: run sheet "
-                "costing and driver pay, manifests into bookings and bills, shared inboxes, reports from "
-                "systems with no API, and Chain of Responsibility records. With real examples."),
+"title": "AI for logistics and transport firms, Melbourne | Workshop AI",
+"description": ("How transport, freight and warehousing businesses use AI for run sheet costing, driver pay, manifests into bookings, shared inboxes and reports. Real examples."),
 "eyebrow": "AI for logistics and transport",
 "h1": "AI for logistics and transport businesses",
 "lede": ("In transport and logistics, AI is strongest on the paperwork and messages around the freight: "
@@ -453,10 +469,8 @@ PAGES = [
 "slug": "ai-in-melbournes-west",
 "short": "Melbourne's west",
 "audience": "trade, industrial and logistics businesses in Melbourne's western suburbs",
-"title": "AI consultant in Melbourne's west: Hobsons Bay, Altona, Brooklyn, Derrimut | Workshop AI",
-"description": ("Workshop AI is based in Hobsons Bay and works with trade, industrial and logistics "
-                "businesses across Melbourne's west, from Williamstown and Altona to Brooklyn, "
-                "Derrimut, Truganina and Werribee."),
+"title": "AI consultant, Melbourne's west and Hobsons Bay | Workshop AI",
+"description": ("Workshop AI is based in Hobsons Bay and works with trade, industrial and logistics businesses across Melbourne's west, from Williamstown to Werribee."),
 "eyebrow": "Local to Melbourne's west",
 "h1": "AI help for businesses in Melbourne's west",
 "lede": ("Workshop AI is based in Hobsons Bay. We work with trade, industrial and logistics businesses, and "
@@ -516,13 +530,11 @@ PAGES = [
 "slug": "simpro-ai",
 "short": "Simpro and AI",
 "audience": "trade businesses that run Simpro",
-"reviewed": "2026-11-20",
-"reviewed_human": "20 November 2026",
+"reviewed": "2026-12-18",
+"reviewed_human": "18 December 2026",
 "checked": "October and November 2026",
-"title": "Using AI with Simpro: Claude, ChatGPT and Simpro's own AI | Workshop AI",
-"description": ("Can AI read your Simpro data? Yes. A plain guide to Simpro's API, its Lightning AI and JustDo agent, Zapier "
-                "and MCP connectors for Claude and ChatGPT, what to ask once connected, and how to start "
-                "safely."),
+"title": "AI with Simpro: Claude, ChatGPT and Simpro's own AI | Workshop AI",
+"description": ("How to connect ChatGPT and Claude to Simpro, step by step, plus Simpro's own AI (Lightning, JustAsk, JustDo), its API and how to start safely."),
 "eyebrow": "Simpro and AI",
 "h1": "Using AI with Simpro",
 "lede": ("Yes, AI can work with your Simpro data. Simpro has an open API, its own AI in the Lightning "
@@ -530,7 +542,34 @@ PAGES = [
          "sometimes write to it. The right route depends on what you want to ask, what you want "
          "automated and what you want to spend. Here's a plain guide from a Melbourne team that has built "
          "on Simpro."),
+"section_faqs": ["connect-chatgpt"],   # also listed as a question in the FAQPage structured data
 "sections": [
+("connect-chatgpt", "Step by step", "How to connect ChatGPT to Simpro", f"""
+<p>ChatGPT connects to Simpro through an MCP server, the standard way AI assistants use other software. Simpro doesn't offer an official Simpro MCP server yet, so you use a third-party connector that signs in to your Simpro build and gives ChatGPT a web address to talk to. Choose the connector first, because it decides what ChatGPT can see and change: {L(TUGGER_BLOG, 'Tugger gives AI read-only access')} to a synced copy of your data, which suits questions and reports, while the Simpro actions {L(ZAPIER_MCP, 'Zapier MCP')} lists mostly create records, such as service jobs, quotes and customers.</p>
+<div class="pair">
+<div class="card">
+<h3>In ChatGPT</h3>
+<ol>
+<li>Set up the connector and copy its MCP server URL.</li>
+<li>Check your plan. {L(OPENAI_DEV_MODE, 'OpenAI lists developer mode')} for Plus, Pro, Business, Enterprise and Education accounts on the web. In a Business, Enterprise or Edu workspace, {L(OPENAI_MCP_APPS, 'only an admin or owner')} can turn it on.</li>
+<li>In ChatGPT's settings, open Apps and choose Create. Paste the MCP server URL, pick how it signs in, click Scan Tools, then Create.</li>
+<li>Start a new chat, choose the app from the tools menu or mention it by name, and ask a read-only question first.</li>
+<li>Check each change before you confirm it. ChatGPT asks for confirmation based on the app's permissions.</li>
+</ol>
+</div>
+<div class="card">
+<h3>In Claude</h3>
+<ol>
+<li>Set up the same connector and copy its MCP server URL.</li>
+<li>{L(CLAUDE_CONNECTORS, 'Custom connectors')} work on every Claude plan, including one on the Free plan. On Team and Enterprise, an Owner adds the connector in Organization settings, then each person connects with their own login.</li>
+<li>On your own plan, go to Customize, then Connectors, and click Add custom connector.</li>
+<li>Paste the MCP server URL, choose the sign-in settings, click Add, then Connect.</li>
+<li>Ask a read-only question first, such as which jobs are sitting in Complete but not yet invoiced.</li>
+</ol>
+</div>
+</div>
+<p class="note">Give the connector its own Simpro credentials, start read-only and keep a person approving anything it creates. Each Zapier MCP tool call uses two tasks from your {L(ZAPIER_MCP, 'Zapier plan')}, so check your usage in the first few weeks.</p>
+"""),
 ("three-routes", "Three routes", "How AI connects to Simpro", f"""
 <h3>1. Simpro's own AI</h3>
 <p>Simpro launched {L(SIMPRO_LIGHTNING_PR, 'Lightning')} in May 2026, describing it as an AI-native operating platform. Its AI, called Cooper, comes with four agents (FieldReady, JobReady, JobScribe and JobBrief), and {L(SIMPRO_LIGHTNING, 'JustAsk')} answers plain-English questions about things like technician margins, overdue invoices and customer history. A {L(SIMPRO_RAIN_PR, 'July 2026 release')} added an AI scheduler and expanded JustAsk. At launch, Lightning was priced as an extra 15 per cent on existing contracts, rising to 25 per cent after 31 May 2026.</p>
@@ -572,7 +611,7 @@ PAGES = [
 ("need-lightning", "Do we need Simpro Lightning to use AI?",
  f"""<p>No. {L(SIMPRO_LIGHTNING_PR, 'Lightning')} is Simpro's own route, built in and priced as a percentage on top of your contract. Connectors and custom builds work through Simpro's API instead. Many businesses will use both: Simpro's AI inside Simpro, and a connected assistant for work that spans email, accounts and documents.</p>"""),
 ("official-mcp", "Is there an official Simpro MCP server?",
- """<p>We haven't found one from Simpro itself as of November 2026. The MCP connectors available come from third parties, including independent open-source projects. Check what each one can read and write before you connect it.</p>"""),
+ """<p>We haven't found one from Simpro itself as of November 2026. The MCP connectors available come from third parties, including independent open-source projects. Check what each one can read and write before you connect it. The steps to connect one are under <a href="#connect-chatgpt">How to connect ChatGPT to Simpro</a>.</p>"""),
 ("simpro-justdo", "What is Simpro JustDo?",
  f"""<p>{L(SIMPRO_JUSTDO_BLOG, 'JustDo')} is Simpro's AI office agent inside Simpro Lightning, introduced in November 2026. Your team tells it what needs doing, or hands it an email, photo or spreadsheet, and it drafts the job, customer or quote for a person to check. It's built for the re-keying work in the office. A connected assistant such as Claude covers the work that spans email, accounts and documents.</p>"""),
 ("ai-create-jobs", "Can AI create jobs and quotes in Simpro?",
@@ -590,10 +629,8 @@ PAGES = [
 "reviewed": "2026-11-20",
 "reviewed_human": "20 November 2026",
 "checked": "November 2026",
-"title": "Using AI with ServiceM8: its own AI, Claude, ChatGPT and the official connector | Workshop AI",
-"description": ("Can AI work with your ServiceM8 data? Yes, and ServiceM8 runs its own connector for Claude "
-                "and ChatGPT. A plain guide to its built-in AI, the connector, the API, what to ask and how "
-                "to start safely."),
+"title": "AI with ServiceM8: its own AI, Claude and ChatGPT | Workshop AI",
+"description": ("Can AI work with your ServiceM8 data? Yes. A plain guide to ServiceM8's own AI, its official connector for Claude and ChatGPT, the API and how to start safely."),
 "eyebrow": "ServiceM8 and AI",
 "h1": "Using AI with ServiceM8",
 "lede": ("Yes, AI can work with your ServiceM8 data, and ServiceM8 makes it easier than most. It has AI "
@@ -660,9 +697,8 @@ PAGES = [
 "reviewed": "2026-11-20",
 "reviewed_human": "20 November 2026",
 "checked": "November 2026",
-"title": "Using AI with Tradify: SmartTools, Claude, ChatGPT and the routes that work today | Workshop AI",
-"description": ("Can AI work with your Tradify data? Partly. A plain guide to Tradify's SmartTools, the routes "
-                "in through Xero, your inbox and exports, what isn't possible yet, and how to start safely."),
+"title": "AI with Tradify: SmartTools, Claude and ChatGPT | Workshop AI",
+"description": ("Can AI work with your Tradify data? Partly. A plain guide to Tradify's SmartTools, the routes in through Xero, email and exports, and how to start safely."),
 "eyebrow": "Tradify and AI",
 "h1": "Using AI with Tradify",
 "lede": ("Partly. Tradify has its own AI, called SmartTools, but we haven't found a public API, a Zapier "
@@ -724,10 +760,8 @@ PAGES = [
 "reviewed": "2026-11-20",
 "reviewed_human": "20 November 2026",
 "checked": "November 2026",
-"title": "Using AI with AroFlo: Lightning, JustAsk, Claude and the AroFlo API | Workshop AI",
-"description": ("Can AI work with your AroFlo data? Yes. A plain guide to AroFlo Lightning and JustAsk, the "
-                "AroFlo API and its daily limits, connectors for Claude and ChatGPT, what to ask and how to "
-                "start safely."),
+"title": "AI with AroFlo: Lightning, JustAsk and Claude | Workshop AI",
+"description": ("Can AI work with your AroFlo data? Yes. A plain guide to AroFlo Lightning and JustAsk, the API and its limits, Claude and ChatGPT, and how to start safely."),
 "eyebrow": "AroFlo and AI",
 "h1": "Using AI with AroFlo",
 "lede": ("Yes, AI can work with your AroFlo data. AroFlo is part of Simpro Group and now shares its AI, "
@@ -792,10 +826,8 @@ PAGES = [
 "checked": "December 2026",
 "short": "Xero and AI",
 "audience": "trade, construction and logistics businesses that run their accounts on Xero",
-"title": "Using AI with Xero: JAX, Claude, ChatGPT and job costing | Workshop AI",
-"description": ("Can AI work with your Xero data? Yes. A plain guide to Xero's own AI (JAX), the Xero connector "
-                "for Claude, the ChatGPT plugin, Xero's official MCP server, what to ask, and how a trade "
-                "business gets job costing out of it."),
+"title": "AI with Xero: JAX, Claude, ChatGPT and job costing | Workshop AI",
+"description": ("Can AI work with your Xero data? Yes. A plain guide to Xero's JAX, the Claude connector, the ChatGPT plugin, Xero's MCP server and getting job costing out."),
 "eyebrow": "Xero and AI",
 "h1": "Using AI with Xero",
 "lede": ("Yes, AI can work with your Xero data, and Xero now supports it officially. There are three routes: "
@@ -857,10 +889,8 @@ PAGES = [
 "checked": "December 2026",
 "short": "Microsoft 365 and AI",
 "audience": "trade, construction and logistics businesses that run on Microsoft 365 and Outlook",
-"title": "Using AI with Microsoft 365 and Outlook: Copilot and Claude | Workshop AI",
-"description": ("How a trade or logistics business on Microsoft 365 uses AI: Copilot inside Outlook and Excel, "
-                "Claude connected to Outlook, OneDrive, SharePoint and Teams, what your IT provider has to "
-                "approve, and how to start safely."),
+"title": "Microsoft 365 and Outlook AI: Copilot and Claude | Workshop AI",
+"description": ("How a business on Microsoft 365 uses AI: Copilot in Outlook and Excel, Claude connected to Outlook, OneDrive and SharePoint, and what IT has to approve."),
 "eyebrow": "Microsoft 365 and AI",
 "h1": "Using AI with Microsoft 365 and Outlook",
 "lede": ("If your business runs on Outlook, Excel and a shared drive, you already have most of what AI needs. "
@@ -914,9 +944,8 @@ PAGES = [
 "slug": "ai-agents",
 "short": "AI agents",
 "audience": "trade, construction and logistics businesses that want a custom AI agent",
-"title": "AI agents for trade, construction and logistics businesses | Workshop AI",
-"description": ("What an AI agent is, what a bounded agent does, the agents Workshop AI has built for "
-                "HVAC and transport businesses, what they cost and where a person stays in charge."),
+"title": "AI agents for trades, builders and logistics | Workshop AI",
+"description": ("What an AI agent is, what a bounded agent does, the agents Workshop AI has built for HVAC and transport businesses, what they cost and who stays in charge."),
 "eyebrow": "Custom AI agents",
 "h1": "AI agents for trade, construction and logistics businesses",
 "lede": ("An AI agent is software that does a defined job for you, start to finish, using your own systems: "
@@ -976,9 +1005,7 @@ PAGES = [
 "short": "Roofing and sheetmetal",
 "audience": "roofing, roof plumbing and sheetmetal fabrication businesses",
 "title": "AI for roofing and sheetmetal businesses, Melbourne | Workshop AI",
-"description": ("How roofing, roof plumbing and sheetmetal businesses in Victoria use AI for plan take-offs and "
-                "quotes, flashing and material orders, scheduling and timesheets, job costing with Xero, and "
-                "compliance certificates."),
+"description": ("How Victorian roofing and sheetmetal businesses use AI for plan take-offs, quotes, flashing and material orders, scheduling, timesheets and Xero job costing."),
 "eyebrow": "AI for roofing and sheetmetal",
 "h1": "AI for roofing and sheetmetal businesses",
 "lede": ("A roofing business quotes from plans, orders metal to the millimetre and makes or loses its margin "
@@ -1034,10 +1061,8 @@ PAGES = [
 "slug": "ai-for-project-contractors",
 "short": "Project contractors",
 "audience": "mechanical, electrical, fire, hydraulic and other subcontractors on commercial construction projects",
-"title": "AI for mechanical and commercial project contractors | Workshop AI",
-"description": ("How mechanical, electrical, fire and hydraulic subcontractors use AI on commercial projects: "
-                "tender read-outs, budgets against actuals, labour hours, equipment hire, variations, "
-                "progress claims and site reports."),
+"title": "AI for commercial and mechanical contractors | Workshop AI",
+"description": ("How mechanical, electrical, fire and hydraulic subcontractors use AI on commercial jobs: tenders, budgets against actuals, labour, hire, variations and claims."),
 "eyebrow": "AI for project contractors",
 "h1": "AI for mechanical and commercial project contractors",
 "lede": ("If you win work by tender and deliver it over months, your risk sits in the gap between the budget "
@@ -1086,11 +1111,197 @@ PAGES = [
  """<p>Workshop AI's Claude for Business is A$2,500, fixed price, and gets the team set up and connected. Custom builds, such as a hire sweep or weekly job costing, are quoted as a fixed-price project with a written definition of done, and most first builds land between A$5,000 and A$20,000. All prices exclude GST.</p>"""),
 ],
 },
+
+# ============================================================== Landscaping and garden maintenance
+{
+"slug": "ai-for-landscaping",
+"checked": "December 2026",
+"short": "Landscaping",
+"audience": "landscaping, garden maintenance and outdoor construction businesses",
+"title": "AI for landscapers and garden maintenance, Melbourne | Workshop AI",
+"description": ("How Victorian landscaping and garden maintenance businesses use AI for maintenance rounds, rain days, quotes, chemical records and Xero."),
+"eyebrow": "AI for landscaping",
+"h1": "AI for landscaping and garden maintenance businesses",
+"lede": ("A landscaping business runs two kinds of work at once: regular maintenance rounds that live and die "
+         "on the weather, and design-and-construct jobs that are quoted from a site visit and won or lost on the "
+         "quote. AI helps most in the office around both: keeping the rounds moving when it rains, turning site "
+         "notes into quotes, and keeping the records the rules ask for."),
+"sections": [
+("where-time-goes", "Where the time goes", "Five office jobs AI handles well in landscaping", """
+<ul>
+<li><strong>Maintenance rounds and rain days.</strong> When a day is washed out, AI redrafts the week's runs from the job list, keeps each site on its usual cycle and drafts a message to every client affected, for someone to check and send.</li>
+<li><strong>Quotes from site visits.</strong> Photos, measurements and a voice note from the site become a draft scope and materials list, priced from your own rates, for the person who saw the site to check.</li>
+<li><strong>Supplier orders and invoices.</strong> Soil, rock, pavers and plants are ordered against the job, and supplier invoices in Xero are matched back to the job they belong to, so you can see what each job really cost.</li>
+<li><strong>Chemical-use records.</strong> A crew member says what was sprayed, where and at what rate, and AI turns it into a complete record on the job, the same day.</li>
+<li><strong>Reports for clients who never see the work.</strong> Owners corporations, property managers and commercial clients get a short monthly update with before-and-after photos sorted by site.</li>
+</ul>
+"""),
+("rules", "The rules AI helps you keep", "Building contracts, registration and chemical records", f"""
+<p>Some landscaping counts as domestic building work in Victoria. The {L(BPC_LANDSCAPING, "Building and Plumbing Commission's landscaping guidance")} lists verandahs, attached pergolas, decks associated with a home, retaining structures and fencing as generally domestic building work, while planting, garden beds, paving and water features under a contract limited to those generally aren't. Once a contract includes domestic building work and is worth more than $10,000, a registered building practitioner is needed, even if the building part is small, and the work needs a {L(CAV_CONTRACT_WORK, 'major domestic building contract')}. AI can flag quotes that cross that line before they go out.</p>
+<p>Spraying herbicide, insecticide or fungicide for a fee needs a {L(AGVIC_COL, 'commercial operator licence')} from Agriculture Victoria, unless the business works only in gardens of residential premises and the person has completed a recognised chemical-use course. Users of agricultural chemical products must also {L(AGVIC_RECORDS, 'make records of use within 48 hours and keep them for two years')}, with some exceptions. AI can turn a voice note from the crew into that record and show which sites are missing one.</p>
+<p>This is general information, not legal advice.</p>
+"""),
+("first-project", "A sensible first project", "Start with the rain-day reshuffle", """
+<p>Pick the job that hurts most in a wet week. For most maintenance businesses that's the reshuffle: working out which sites slip, what that does to the rest of the week, and telling every client. A first build reads the job list when you mark a day as lost, drafts the new runs and the client messages, and leaves a person to approve and send them.</p>
+<p>Measure it simply: the time spent reshuffling in a wet week, before and after, and how many clients ring to ask where the crew is.</p>
+"""),
+("software", "Your software", "Working with ServiceM8, Tradify, Fergus and Xero", """
+<p>If you run your jobs in ServiceM8, Tradify or Fergus, and your accounts in Xero or MYOB, AI connects to what's already there. ServiceM8 and Fergus run their own connectors for Claude and ChatGPT, and Xero has both. The <a href="/ai-connectors-trade-software/">connector register</a> shows where each system stands, and <a href="/servicem8-ai/">using AI with ServiceM8</a> has the detail for ServiceM8.</p>
+<p>You don't need job software to start. A shared calendar, a spreadsheet of sites and Xero are enough for a first build.</p>
+"""),
+],
+"faqs": [
+("landscaping-rain", "Can AI reschedule our maintenance rounds when it rains?",
+ """<p>Yes, with a person approving. AI can redraft the week's runs from your job list when a day is lost, keep each site on its usual cycle and draft a message to each client affected. Someone checks the new runs and sends the messages, at least until you trust it.</p>"""),
+("landscaping-quotes", "Can AI write our landscape quotes?",
+ """<p>It can draft them. From site photos, measurements and notes, AI drafts the scope and a materials list priced from your own rates. The person who saw the site checks quantities, access and anything the photos don't show. Test it on jobs you've already quoted before you rely on it.</p>"""),
+("landscaping-registered-builder", "Which landscaping jobs need a registered builder in Victoria?",
+ f"""<p>Work such as verandahs, attached pergolas, decks associated with a home, retaining structures and fencing is generally domestic building work, and a registered building practitioner is needed once the contract is worth more than $10,000, even if the building part is small. Planting, garden beds, paving and water features under a contract limited to those generally aren't. Check the {L(BPC_LANDSCAPING, 'BPC landscaping guidance')} for your job.</p>"""),
+("landscaping-chemical-records", "Do we need to keep records when we spray?",
+ f"""<p>Generally, yes. In Victoria, users of agricultural chemical products must {L(AGVIC_RECORDS, 'make records of use within 48 hours and keep them for two years')}, with some exceptions such as home garden products. AI can turn a voice note from the crew into a complete record on the job.</p>"""),
+("landscaping-reports", "Can AI send reports to owners corporations and property managers?",
+ """<p>Yes. AI sorts the crew's photos by site and drafts a short monthly update of what was done and what's coming, for a person to check before it goes out. Clients who never see the crew at work get to see the value.</p>"""),
+("landscaping-cost", "What does it cost to start?",
+ """<p>Workshop AI's Claude for Owners is A$1,500 and Claude for Business is A$2,500, both fixed price. Custom builds, such as a rain-day reshuffle, are quoted as a fixed price against an agreed spec, and most first builds land between A$5,000 and A$20,000. All prices exclude GST. See <a href="/ai-implementation-cost/">what AI implementation costs</a>.</p>"""),
+],
+},
+
+# ============================================================== What AI implementation costs
+{
+"slug": "ai-implementation-cost",
+"checked": "December 2026",
+"short": "What AI costs",
+"audience": "trade, construction and logistics businesses budgeting for AI",
+"title": "What AI implementation costs a trade business | Workshop AI",
+"description": ("What AI implementation costs an Australian trade business: Workshop AI's fixed prices, what drives the price of a build, running costs and payback."),
+"eyebrow": "AI implementation cost",
+"h1": "What AI implementation costs a trade business",
+"lede": ("Most of what you pay for AI is skilled time: setting the tools up properly, connecting them to your "
+         "systems and building the pieces that do real work. Here's what Workshop AI charges, what moves the "
+         "price of a build up or down, and what to budget for once it's running. All prices are in Australian "
+         "dollars and exclude GST."),
+"sections": [
+("prices", "Fixed prices", "What Workshop AI charges", f"""
+<p>Every price is fixed and agreed before work starts.</p>
+<ul>
+{_SERVICE_ITEMS}
+</ul>
+"""),
+("what-drives-cost", "Custom builds", "What moves the price of a build", """
+<ul>
+<li><strong>How many systems it touches.</strong> A build that reads one system costs less than one that reads email, the job system and the accounts and keeps them in step.</li>
+<li><strong>How the software connects.</strong> Software with an official connector or a well-documented API is quicker to build on than software that only exports spreadsheets. The <a href="/ai-connectors-trade-software/">connector register</a> shows where each trade system stands.</li>
+<li><strong>Reading or writing.</strong> An agent that reports is simpler than one that creates jobs, invoices or orders, because anything that writes needs approvals, limits and testing on real cases.</li>
+<li><strong>How tidy the data is.</strong> If jobs are coded consistently, a build can trust them. If not, part of the work is agreeing the rules and tidying up first.</li>
+<li><strong>How many people rely on it.</strong> A tool for the owner is quicker than one the whole office relies on, with training and handover for each role.</li>
+</ul>
+<p>Each build is a fixed price against an agreed spec, with a clear definition of done, so these are worked through before you commit, not discovered halfway.</p>
+"""),
+("running-costs", "After it's live", "Running costs to plan for", f"""
+<ul>
+<li><strong>AI subscriptions.</strong> Claude, ChatGPT and Microsoft Copilot are billed by their makers, usually per person, per month. Plans and prices change often, so check {L(CLAUDE_PRICING, "Claude's plans")} and {L(CHATGPT_PRICING, "ChatGPT's plans")} for current figures.</li>
+<li><strong>Usage for agents.</strong> An agent that runs on its own, without a person in a chat, is usually billed by usage through an API account. We estimate it with you before the build and set a spending limit.</li>
+<li><strong>Your software's own AI.</strong> Some job systems charge for their built-in AI. {L(SIMPRO_LIGHTNING_PR, 'Simpro Lightning')}, for example, was priced at launch as a percentage on top of the existing contract. Include it if you're comparing routes.</li>
+<li><strong>Support.</strong> Optional and quoted separately. You can run what's built yourselves, or have us look after it and fix things when your other software changes. Nothing we build depends on a subscription to Workshop AI.</li>
+</ul>
+"""),
+("payback", "Is it worth it?", "How to work out payback", """
+<p>Count the hours first. Take one task, such as re-keying supplier invoices or chasing timesheets, work out the hours a week it takes, and multiply by what those hours cost you, including on-costs.</p>
+<p class="note">Example figures, not a client result: 6 hours a week at $55 an hour is $330 a week, or $16,500 a year over 50 weeks. A build quoted at A$10,000 that removes most of that pays for itself inside a year.</p>
+<p>Then count what doesn't show up in hours: quotes that go out faster, invoices that stop slipping, and work that no longer depends on one person being in the office. We work this sum through with you in the first chat, using your numbers.</p>
+"""),
+],
+"faqs": [
+("cost-cheapest-start", "What's the cheapest way to start with AI?",
+ """<p>Claude for Owners, at A$1,500: AI set up properly on the owner's desk first, connected to files, email and calendar, and credited in full if the business goes further within 60 days. If you'd rather try on your own first, the guides on this site are free to read.</p>"""),
+("cost-fixed-price", "Why fixed prices rather than hourly rates?",
+ """<p>So you know the cost before you commit. Each build is quoted as a fixed price against an agreed spec, with a clear definition of done, before work starts.</p>"""),
+("cost-included", "What's included in a custom build price?",
+ """<p>The build itself, testing on real cases, and handover and training for the people who'll use it. Support after that is optional and quoted separately.</p>"""),
+("cost-ongoing-fees", "Are there ongoing fees?",
+ """<p>Not from Workshop AI, unless you choose support. AI subscriptions and any usage for agents are billed by the vendors, and you hold those accounts.</p>"""),
+("cost-gst", "Do Workshop AI's prices include GST?",
+ """<p>No. All prices are in Australian dollars and exclude GST.</p>"""),
+],
+},
+
+# ============================================================== Connector register
+{
+"slug": "ai-connectors-trade-software",
+"checked": "December 2026",
+"short": "Connector register",
+"audience": "trade businesses connecting job and accounting software to AI",
+"title": "Trade software that connects to ChatGPT and Claude | Workshop AI",
+"description": ("Which trade software connects to ChatGPT and Claude, checked December 2026: Simpro, ServiceM8, AroFlo, Tradify, Fergus, Buildxact, Xero, MYOB and Microsoft 365."),
+"eyebrow": "Connector register, December 2026",
+"h1": "Which trade software connects to ChatGPT and Claude",
+"lede": ("A plain register of how the job, estimating and accounting software trade businesses run connects to "
+         "AI assistants, checked in December 2026. Each row says whether ChatGPT and Claude can connect, through "
+         "whose connector, and what AI the software has built in. Vendors change these often, so check the "
+         "vendor's page before you rely on a row."),
+"sections": [
+("register", "The register", "Trade software and AI, at a glance", f"""
+<div class="table-scroll"><table class="facts register">
+<thead><tr><th scope="col">Software</th><th scope="col">ChatGPT</th><th scope="col">Claude</th><th scope="col">Built-in AI</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="/simpro-ai/">Simpro</a></th><td>No official connector found. Third-party connectors such as {L(ZAPIER_MCP, 'Zapier MCP')} and {L(TUGGER, 'Tugger')}</td><td>The same third-party connectors</td><td>{L(SIMPRO_LIGHTNING, 'Lightning, with JustAsk')} and {L(SIMPRO_JUSTDO, 'JustDo')}</td></tr>
+<tr><th scope="row"><a href="/servicem8-ai/">ServiceM8</a></th><td>{L(SM8_MCP, 'Official MCP connector')}</td><td>Official MCP connector, added as a custom connector</td><td>{L(SM8_AI, 'ServiceM8 AI')}</td></tr>
+<tr><th scope="row"><a href="/aroflo-ai/">AroFlo</a></th><td>No official connector found. {L(ZAPIER_AROFLO, 'Zapier')}, or a custom build on the {L(AROFLO_API_DOCS, 'API')}</td><td>The same routes</td><td>{L(AROFLO_LIGHTNING, 'Lightning, with JustAsk')}</td></tr>
+<tr><th scope="row"><a href="/tradify-ai/">Tradify</a></th><td>No direct route found. Through Xero, the inbox or CSV exports</td><td>The same routes</td><td>{L(TRADIFY_SMART, 'SmartTools')}</td></tr>
+<tr><th scope="row">Fergus</th><td>{L(FERGUS_CHATGPT, 'Official MCP server')}, added in developer mode</td><td>{L(FERGUS_CLAUDE, 'Official MCP server')}, added as a custom connector</td><td>Not checked</td></tr>
+<tr><th scope="row">Buildxact</th><td>No connector found. A custom build on the {L(BUILDXACT_API, 'developer API')}</td><td>The same route</td><td>{L(BUILDXACT_BLU, 'Blu')}</td></tr>
+<tr><th scope="row"><a href="/xero-ai/">Xero</a></th><td>{L(XERO_CHATGPT_BLOG, 'Official plugin')}</td><td>{L(XERO_CLAUDE_HELP, 'Official connector')}, plus an {L(XERO_REMOTE_MCP, 'official MCP server')} for agents</td><td>JAX</td></tr>
+<tr><th scope="row">MYOB</th><td>{L(MYOB_CHATGPT, 'Official connector, read-only')}</td><td>{L(MYOB_CLAUDE, 'Official plugin, read-only, in beta')}</td><td>Not checked</td></tr>
+<tr><th scope="row"><a href="/microsoft-365-ai/">Microsoft 365</a></th><td>{L(OPENAI_OUTLOOK, 'Outlook, Teams and SharePoint apps')}, with Microsoft admin approval</td><td>{L(CLAUDE_M365_CONNECT, 'Microsoft 365 connector')}, with Microsoft admin approval</td><td>Microsoft 365 Copilot</td></tr>
+</tbody>
+</table></div>
+<p class="note">Checked December 2026. "Not found" means we couldn't find one from the vendor, not that one can't exist. Tell us if a row has changed: <a href="mailto:info@workshopai.com.au">info@workshopai.com.au</a>.</p>
+"""),
+("how-to-read", "Reading the register", "What the entries mean", """
+<ul>
+<li><strong>Official connector.</strong> Built and run by the software vendor, usually as an MCP server, the standard way AI assistants such as ChatGPT and Claude use other software. You sign in with your own account and keep your normal permissions.</li>
+<li><strong>Third-party connector.</strong> Built by someone else on the vendor's API. Often fine, but check what it can read and change, and where your data goes.</li>
+<li><strong>No connector found.</strong> AI can still work with the software through your inbox, exports, the accounting system it syncs to, or a custom build on its API.</li>
+<li><strong>Built-in AI.</strong> The vendor's own assistant inside the software. It's often the quickest win inside that one system. A connected assistant covers the work that crosses systems.</li>
+</ul>
+"""),
+("choosing", "What it means for you", "Choosing software with AI in mind", """
+<p>Don't switch job software for AI alone. It's a big project, and most systems can be reached some way. If you're choosing anyway, ask each vendor three questions: is there an official connector for ChatGPT and Claude, can it write as well as read, and what does the built-in AI cost on top of the subscription.</p>
+<p>Whatever you run, start read-only. Let AI answer questions and draft, keep a person approving anything it creates or sends, and widen its access one action at a time.</p>
+"""),
+],
+"faqs": [
+("register-best", "Which job management software works best with AI?",
+ """<p>Of the job systems in this register, ServiceM8 and Fergus run their own connectors for both ChatGPT and Claude as of December 2026. Simpro, AroFlo and Tradify can be reached through third-party connectors, exports or the accounting system. The best system is still the one that fits how you run jobs, and AI access is one factor among several.</p>"""),
+("register-mcp", "What is an MCP server?",
+ """<p>MCP, the Model Context Protocol, is the open standard AI assistants use to connect to other software. A vendor that runs an MCP server lets Claude, ChatGPT and other assistants read, and sometimes change, your data in that system after you sign in.</p>"""),
+("register-claude", "How do I add a connector to Claude?",
+ f"""<p>Where a vendor runs an MCP server, you add it to Claude as a custom connector with its web address, then sign in. {L(CLAUDE_CONNECTORS, 'Custom connectors')} work on every Claude plan. On Team and Enterprise, an owner adds the connector for the organisation first.</p>"""),
+("register-chatgpt-plan", "Do I need a paid ChatGPT plan to use these connectors?",
+ f"""<p>For a custom MCP connector, yes. {L(OPENAI_DEV_MODE, 'OpenAI lists developer mode')}, which custom connectors need, for Plus, Pro, Business, Enterprise and Education accounts on the web. Ready-made apps, such as Xero's and Microsoft's, depend on your plan and workspace settings, so check the vendor's setup page.</p>"""),
+("register-safe", "Is it safe to connect AI to our job software?",
+ """<p>It can be, with the right set-up. Use the vendor's official connector where there is one, start read-only, and keep a person approving anything AI creates or sends. Check what each connector can change before you turn it on: ServiceM8's, for example, can send emails and SMS to customers.</p>"""),
+],
+},
 ]
 
 
 # Titles for the sources list at the foot of each page
 SOURCE_TITLES = {
+    BPC_LANDSCAPING: "Landscaping",
+    CAV_CONTRACT_WORK: "What work requires a building contract?",
+    AGVIC_COL: "Commercial operator licence for contractors",
+    AGVIC_RECORDS: "Agricultural chemical use records",
+    FERGUS_CHATGPT: "Setting up the Fergus MCP Server with ChatGPT",
+    FERGUS_CLAUDE: "Setting up the Fergus MCP Server with Claude",
+    BUILDXACT_BLU: "What is Blu?",
+    BUILDXACT_API: "Buildxact developer portal",
+    MYOB_CHATGPT: "Connecting ChatGPT to MYOB",
+    MYOB_CLAUDE: "MYOB plugin for Claude",
+    OPENAI_OUTLOOK: "Outlook Email and Calendar apps in ChatGPT",
+    CLAUDE_PRICING: "Plans and pricing",
+    CHATGPT_PRICING: "ChatGPT pricing",
+    OPENAI_DEV_MODE: "ChatGPT developer mode",
     XERO_CLAUDE_HELP: "Connect Xero to Claude",
     XERO_CLAUDE_PAGE: "Get clear answers on your Xero finances from Claude",
     XERO_ANTHROPIC_PR: "Xero and Anthropic collaborate (27 March 2026)",

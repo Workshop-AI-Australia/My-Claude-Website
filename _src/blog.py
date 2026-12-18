@@ -468,9 +468,7 @@ def page_head(title, description, path, jsonld, og_type="website", image=None, i
     url = f"{SITE}{path}"
     img = image or build.OG_IMAGE
     alt = image_alt or "Workshop AI"
-    extra = []
-    if robots:
-        extra.append(f'<meta name="robots" content="{robots}" />')
+    extra = [f'<meta name="robots" content="{robots or build.ROBOTS}" />']
     if published:
         extra.append(f'<meta property="article:published_time" content="{published}" />')
         extra.append(f'<meta property="article:modified_time" content="{modified or published}" />')
@@ -557,7 +555,9 @@ def render_post(post):
 <p class="back"><a href="{BLOG_PATH}">&larr; All posts</a></p>
 </main>
 """
-    head = page_head(f"{post['title']} | Workshop AI", post["description"], path, build.graph(nodes),
+    # Brand suffix only while the title stays inside the 65 characters Google shows
+    full = f"{post['title']} | Workshop AI"
+    head = page_head(full if len(full) <= 65 else post["title"], post["description"], path, build.graph(nodes),
                      og_type="article", image=hero_abs, image_alt=hero_alt, published=post["date"],
                      modified=post["updated"], robots="noindex, nofollow" if post["sample"] else None)
     return head + body + build.FOOTER + build.END
@@ -585,7 +585,8 @@ def render_index(posts):
               "isPartOf": {"@id": build.WEBSITE_ID}, "inLanguage": "en-AU",
               "blogPost": [{"@type": "Article", "@id": f"{post_url(p['slug'])}#article",
                             "headline": p["title"], "url": post_url(p["slug"]),
-                            "datePublished": p["date"]} for p in posts]}]
+                            "datePublished": p["date"]} for p in posts]},
+             build.breadcrumb(url, "Blog")]
     body = f"""<body>
 {build.nav(BLOG_PATH)}<header class="page-hero">
   <div class="wrap">
@@ -603,7 +604,7 @@ def render_index(posts):
 </main>
 """
     # Unlisted until the first post: kept out of search results while it says "No posts yet."
-    head = page_head("Blog | Workshop AI", BLOG_DESCRIPTION, BLOG_PATH, build.graph(nodes),
+    head = page_head("Blog: AI in trade businesses | Workshop AI", BLOG_DESCRIPTION, BLOG_PATH, build.graph(nodes),
                      robots=None if posts else "noindex")
     return head + body + build.FOOTER + build.END
 
